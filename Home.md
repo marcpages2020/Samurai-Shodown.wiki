@@ -1,1 +1,1 @@
-Welcome to the Samurai-Shodown wiki!
+Welcome to the Samurai Shodown wiki!
