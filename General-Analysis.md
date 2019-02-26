@@ -7,7 +7,7 @@
 
 # **Genre**
 
-[Samurai Shodown](https://en.wikipedia.org/wiki/Samurai_Shodown) is a [fighting game](https://en.wikipedia.org/wiki/Fighting_game), this means that the player controls a character who engages in close combat with an opponent that is controlled by an IA or by another player. This type of games typically have some rounds that take place in an arena. Most of these games have different characters with different special abilities/attacks that the player must master in order to beat the opponent. Furthermore, the player has the option to block attacks, counter-attack and do combos, but only if he does the movement perfectly timed with the other movements. Fighting games require the player to be really focused on the game and know all the attacks of each character.   
+[Samurai Shodown](https://en.wikipedia.org/wiki/Samurai_Shodown_(video_game)) is a [fighting game](https://en.wikipedia.org/wiki/Fighting_game), this means that the player controls a character who engages in close combat with an opponent that is controlled by an IA or by another player. This type of games typically have some rounds that take place in an arena. Most of these games have different characters with different special abilities/attacks that the player must master in order to beat the opponent. Furthermore, the player has the option to block attacks, counter-attack and do combos, but only if he does the movement perfectly timed with the other movements. Fighting games require the player to be really focused on the game and know all the attacks of each character.   
 
 ![](https://i.ytimg.com/vi/3co8wB6ojQM/maxresdefault.jpg)
 ![](https://i.ytimg.com/vi/9d_gLHnn28s/hqdefault.jpg)
@@ -72,4 +72,11 @@ There are some similar fighting games, but the ones that are more alike Samurai 
 * **Storage:** Removable memory card of 2KB for saving the game.
 
 # **History of the game**
+
+Samurai Shodown was released in 1993 by SNK for arcade (only in Japan and North America) and few month later for Neo Geo (Worldwide). One year later, was released for Neo-Geo CD. 
+
+SNK is a Japanese video game hardware and software company that was founded in 1978 by [Eikichi Kawasaki](https://snk.fandom.com/wiki/Eikichi_Kawasaki). SNK is the creator of Neo Geo. 
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/SNK_logo.svg/1280px-SNK_logo.svg.png)
+
 
