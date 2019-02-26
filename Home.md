@@ -1,9 +1,8 @@
 # Anything Studio Project I: Samurai Shodown
-## Screenshot
 ##  Samurai Shodown
 Samurai Shodown (also known as Samurai Spirits in Japan) is a fighting game developed by SNK and released in 1993 for the Neo Geo and was later adapted to other consoles such as the SNES, Sega Mega Drive, Sega CD, Playstation 2 and the XBOX among many others. 
 The objective of the game is to beat your enemy before the time is over, in the case the time is over and both players are still alive, the player who has more health will be the winner of the round. 
-
+## Screenshot
 ### Team members 
 Oriol Capdevila
 * Responsability 
