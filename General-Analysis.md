@@ -17,3 +17,8 @@ There are some similar fighting games, but the ones that are more alike Samurai 
 * **[Fatal Fury King of Fighters](https://es.wikipedia.org/wiki/Fatal_Fury_(serie)#Historia_(juegos)):** This game was released in 1991 by [SNK](https://en.wikipedia.org/wiki/SNK) for the [Neo Geo](https://en.wikipedia.org/wiki/Neo_Geo_(system)). Fatal Fury as well as Samurai Shodown is a fighting game that has a similar plot because both the player participates in a tournament that must win.  
 
 ![](https://i.ytimg.com/vi/fzxWM8TJIKU/hqdefault.jpg)
+
+* **[Street Fighter II](https://en.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior):** This game was developed for [Capcom](https://en.wikipedia.org/wiki/Capcom) in 1991 for arcades. The game achieved World Fame and popularized the fighting game genre and nowadays this game appears on several lists of the greatest video games of all time. 
+
+![](https://i.blogs.es/f476ec/streetfighter/450_1000.jpg)
+![](http://wiki.shoryuken.com/images/b/bf/Sf2fight.png)
