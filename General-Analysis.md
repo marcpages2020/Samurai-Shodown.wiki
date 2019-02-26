@@ -2,6 +2,7 @@
 
 1. [Genre](#genre)
 2. [Similar Games](#similar-games)
+3. [Technical Profile](#technical-profile)
 
 # **Genre**
 
