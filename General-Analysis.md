@@ -75,8 +75,10 @@ There are some similar fighting games, but the ones that are more alike Samurai 
 
 Samurai Shodown was released in 1993 by SNK for arcade (only in Japan and North America) and few month later for Neo Geo (Worldwide). One year later, was released for Neo-Geo CD. 
 
-SNK is a Japanese video game hardware and software company that was founded in 1978 by [Eikichi Kawasaki](https://snk.fandom.com/wiki/Eikichi_Kawasaki). SNK is the creator of Neo Geo. 
+SNK is a Japanese video game hardware and software company that was founded in 1978 by [Eikichi Kawasaki](https://snk.fandom.com/wiki/Eikichi_Kawasaki). Also, SNK is the creator of Neo Geo. 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/SNK_logo.svg/1280px-SNK_logo.svg.png)
+
+
 
 
