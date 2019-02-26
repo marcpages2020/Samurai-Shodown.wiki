@@ -1,7 +1,7 @@
 **Page Index**
 
 1. [Genre](#)
-2. [Similar Games](#2)
+2. [Similar Games](##)
 
 # **Genre**
 
