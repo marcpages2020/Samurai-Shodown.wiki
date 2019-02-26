@@ -55,3 +55,5 @@ There are some similar fighting games, but the ones that are more alike Samurai 
 * **Power:** The source was a separate DC 5V (older systems) and DC 9V (newer systems) adapter. The consumption was 8W (older systems) and 5W (newer systems).
 
 * **Dimensions:** The console was 325 mm (width) x 237 mm (depth) x 60 mm (height) and the controller 280 mm (width) x 190 mm (depth) x 95 mm (height).   
+
+* **Storage:** Removable memory card of 2KB for saving the game.
