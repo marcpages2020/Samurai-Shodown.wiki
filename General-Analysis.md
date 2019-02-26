@@ -38,7 +38,7 @@ There are some similar fighting games, but the ones that are more alike Samurai 
 
 * **Display:** 
 
-         **Display resolution:** 320x224
+      **Display resolution:** 320x224
 
 
 
