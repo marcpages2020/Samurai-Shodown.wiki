@@ -52,5 +52,5 @@ There are some similar fighting games, but the ones that are more alike Samurai 
 
    **Maximum Sprites per scanline:** 96
 
-
+* **Sounds:** The sound CPU was a [Z80](https://en.wikipedia.org/wiki/Zilog_Z80)
 
