@@ -63,3 +63,5 @@ There are some similar fighting games, but the ones that are more alike Samurai 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Neo_Geo_full_on.png/180px-Neo_Geo_full_on.png)
 
 * **Storage:** Removable memory card of 2KB for saving the game.
+
+# **History of the game**
