@@ -34,4 +34,10 @@ There are some similar fighting games, but the ones that are more alike Samurai 
 
 * **Processor:** The main processor was a [Motorola 68000](https://en.wikipedia.org/wiki/Motorola_68000) with 12 MHz, the co-processor was the [Zilog Z80](https://en.wikipedia.org/wiki/Zilog_Z80) with 4 MHz and the sound-chip was the [Yamaha YM2610](https://en.wikipedia.org/wiki/Yamaha_YM2608) with 15 sound channels (7 digital, 4 FM synthesis, 3 PSG, and 1 Noise Channel).
 
-* **Memory:**
+* **Memory:** The memory RAM was divided for: 64KB were for the main processor, 74KB for the main video memory and 2KB for the sound.
+
+* **Display:** 
+
+***
+
+
