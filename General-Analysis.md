@@ -39,11 +39,17 @@ There are some similar fighting games, but the ones that are more alike Samurai 
 * **Display:** 
 
    **Display resolution:** 320x224
+
    **Color Palette:** 65,536
+
    **Maximum Colors On-Screen:** 4,096
+
    **Maximum Sprites On-Screen:** 380
+
    **Minimum Sprite Size:** 1x2
+
    **Maximum Sprite Size:** 16x512
+
    **Maximum Sprites per scanline:** 96
 
 
