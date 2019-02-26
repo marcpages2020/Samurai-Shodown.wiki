@@ -4,3 +4,8 @@
 
 ![](https://i.ytimg.com/vi/3co8wB6ojQM/maxresdefault.jpg)
 ![](https://i.ytimg.com/vi/9d_gLHnn28s/hqdefault.jpg)
+
+The first apperance of fighting games is found in boxing games that evolved towards battles between characters. [Sega](https://en.wikipedia.org/wiki/Sega) released in 1976 the [Heavyweight Champ](https://en.wikipedia.org/wiki/Heavyweight_Champ#Gameplay) that is considered the first fighting game in which the player fights against another player in a black and white screen. 
+
+![](https://upload.wikimedia.org/wikipedia/en/9/96/Heavyweight_Champ_screenshot.jpg)
+![](https://upload.wikimedia.org/wikipedia/en/9/9a/Heavyweight_Champ_arcade_flyer.jpg)
