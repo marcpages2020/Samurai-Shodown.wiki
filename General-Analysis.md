@@ -1,3 +1,8 @@
+# Page Index
+
+1. [Genre](#)
+2. [Similar Games](#)
+
 # **Genre**
 
 [Samurai Shodown](https://en.wikipedia.org/wiki/Samurai_Shodown) is a [fighting game](https://en.wikipedia.org/wiki/Fighting_game), this means that the player controls a character who engages in close combat with an opponent that is controlled with an IA or by another player. This type of games tipically have some rounds that take place in an arena. Most of these games have different characters with different special abilities/attacks that the player must master in order to beat the opponent. Furthermore, the player has the option to block attacks, counter-attack and do combos, but only if he does the movement perfectly timed with the other movements. Fighting games require the player to be really focused on the game and know all the attacks of each character.   
@@ -66,4 +71,3 @@ There are some similar fighting games, but the ones that are more alike Samurai 
 
 # **History of the game**
 
-[Genre](#)
