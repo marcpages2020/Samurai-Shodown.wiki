@@ -11,3 +11,7 @@ The first apperance of fighting games is found in boxing games that evolved towa
 ![](https://upload.wikimedia.org/wikipedia/en/9/96/Heavyweight_Champ_screenshot.jpg)
 
 ## **Similar Games**
+
+There are some similar fighting games, but the ones that are more alike Samurai Shodown are: 
+
+* **Fatal Fury:** This game 
