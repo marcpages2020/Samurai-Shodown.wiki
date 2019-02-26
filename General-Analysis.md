@@ -7,7 +7,7 @@
 
 # **Genre**
 
-[Samurai Shodown](https://en.wikipedia.org/wiki/Samurai_Shodown) is a [fighting game](https://en.wikipedia.org/wiki/Fighting_game), this means that the player controls a character who engages in close combat with an opponent that is controlled with an IA or by another player. This type of games tipically have some rounds that take place in an arena. Most of these games have different characters with different special abilities/attacks that the player must master in order to beat the opponent. Furthermore, the player has the option to block attacks, counter-attack and do combos, but only if he does the movement perfectly timed with the other movements. Fighting games require the player to be really focused on the game and know all the attacks of each character.   
+[Samurai Shodown](https://en.wikipedia.org/wiki/Samurai_Shodown) is a [fighting game](https://en.wikipedia.org/wiki/Fighting_game), this means that the player controls a character who engages in close combat with an opponent that is controlled by an IA or by another player. This type of games typically have some rounds that take place in an arena. Most of these games have different characters with different special abilities/attacks that the player must master in order to beat the opponent. Furthermore, the player has the option to block attacks, counter-attack and do combos, but only if he does the movement perfectly timed with the other movements. Fighting games require the player to be really focused on the game and know all the attacks of each character.   
 
 ![](https://i.ytimg.com/vi/3co8wB6ojQM/maxresdefault.jpg)
 ![](https://i.ytimg.com/vi/9d_gLHnn28s/hqdefault.jpg)
@@ -45,7 +45,7 @@ There are some similar fighting games, but the ones that are more alike Samurai 
 ![](https://upload.wikimedia.org/wikipedia/commons/4/40/Z84C0010FEC_LQFP.png)
 ![](https://upload.wikimedia.org/wikipedia/commons/6/63/YM2610.jpg)
 
-* **Memory:** The memory RAM was divided for: 64KB were for the main processor, 74KB for the main video memory and 2KB for the sound.
+* **Memory:** The RAM memory was divided in: 64KB for the main processor, 74KB for the main video memory and 2KB for the sound.
 
 * **Display:** 
 
