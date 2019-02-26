@@ -1,4 +1,4 @@
-# Page Index
+**Page Index**
 
 1. [Genre](#)
 2. [Similar Games](#)
