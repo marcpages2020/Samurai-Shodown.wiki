@@ -1,3 +1,3 @@
-#Narrative Structure
+# Narrative Structure
 
 The story of "Samurai Shodown" begins in Shimabara (Japan), where the whole country is under repeated outbreaks of war, lots of plagues of unknown origin and strange phenomena. Although everyone was desperate and nobody has enough strength to face it, one 'man' called Tokisada Amakusa tried to become the leader of a rebellion but the Shogun Tokugawa's army killed him in order not to have problems. Many years later, a god called Ambrosia revived him with Shinzo Hattori's body and with the only purpose of helping him create the chaos in the world.
