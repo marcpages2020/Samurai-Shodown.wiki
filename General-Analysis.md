@@ -15,3 +15,5 @@ The first apperance of fighting games is found in boxing games that evolved towa
 There are some similar fighting games, but the ones that are more alike Samurai Shodown are: 
 
 * **[Fatal Fury King of Fighters](https://es.wikipedia.org/wiki/Fatal_Fury_(serie)#Historia_(juegos)):** This game was released in 1991 by [SNK](https://en.wikipedia.org/wiki/SNK) for the [Neo Geo](https://en.wikipedia.org/wiki/Neo_Geo_(system)). Fatal Fury as well as Samurai Shodown is a fighting game that has a similar plot because both the player participates in a tournament that must win.  
+
+![](https://i.ytimg.com/vi/fzxWM8TJIKU/hqdefault.jpg)
