@@ -56,4 +56,6 @@ There are some similar fighting games, but the ones that are more alike Samurai 
 
 * **Dimensions:** The console was 325 mm (width) x 237 mm (depth) x 60 mm (height) and the controller 280 mm (width) x 190 mm (depth) x 95 mm (height).   
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Neo_Geo_full_on.png/180px-Neo_Geo_full_on.png)
+
 * **Storage:** Removable memory card of 2KB for saving the game.
