@@ -27,3 +27,6 @@ There are some similar fighting games, but the ones that are more alike Samurai 
 
 ![](https://images.gog.com/afa3762f2882f50d6d9fac5127e7714db86084b9a5b98ed9e57c4ab42c50d907_product_card_v2_mobile_slider_639.jpg)
 ![](https://images.complex.com/complex/image/upload/c_limit,w_680/fl_lossy,pg_1,q_auto/rds0yxfd2dy7ah1ynn3f.jpg)
+
+## **Technical Profile**
+
