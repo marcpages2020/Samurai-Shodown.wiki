@@ -22,3 +22,5 @@ There are some similar fighting games, but the ones that are more alike Samurai 
 
 ![](https://i.blogs.es/f476ec/streetfighter/450_1000.jpg)
 ![](http://wiki.shoryuken.com/images/b/bf/Sf2fight.png)
+
+* **[Mortal Kombat](https://en.wikipedia.org/wiki/Mortal_Kombat_(1992_video_game)):** This game is an arcade fighting game published by [Midway](https://en.wikipedia.org/wiki/Midway_Games) and released in 1992 by [Acclaim Entertainment](https://en.wikipedia.org/wiki/Acclaim_Entertainment). As all the other fighting games, the player has an objective that can only be achieved fighting. In Fatay Fury, the player saves Earthrealm. This game added something special, finishing moves called [fatality](https://en.wikipedia.org/wiki/Fatality_(Mortal_Kombat)). They ara a very litle cinematic that show the kill. 
