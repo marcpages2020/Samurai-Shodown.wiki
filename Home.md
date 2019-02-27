@@ -7,24 +7,24 @@ The objective of the game is to beat your enemy before the time is over, in the 
 
 ***
 
-### Team members 
-Oriol Capdevila
+## Team members 
+ **Oriol Capdevila**
 * Responsability 
 * [OriolCS2](https://github.com/OriolCS2)
 
-Pablo Galve 
+ **Pablo Galve** 
 * Responsability 
 * [pablogalve](https://github.com/pablogalve)
 
-Silvino Medina
+ **Silvino Medina**
 * Responsability
 * [silvino00](https://github.com/silvino00)
 
-Marc Pagès
+ **Marc Pagès**
 * Responsability
 * [marcpages2020](https://github.com/marcpages2020)
 
-### Index 
+## Index 
 1. [General Analysis](https://github.com/marcpages2020/Samurai-Shodown/wiki/General-Analysis)
 2. [Design](https://github.com/marcpages2020/Samurai-Shodown/wiki/Design)
 3. [UI](https://github.com/marcpages2020/Samurai-Shodown/wiki/UI)
