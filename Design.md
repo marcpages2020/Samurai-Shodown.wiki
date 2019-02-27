@@ -7,4 +7,9 @@ The plan of Tokisada Amakusa was to use the spiritual force of the stone "Palenq
 
 # Analysis of each level
 
+## Gameplay
+The aim of the player in Samurai Shodown is to win two rounds out of a maximum of three to win the game. The game can be played in two modes, solo and multiplayer. In solo mode the player must choose a character and win duels against the other characters of the game untill having defeated them all. In multiplayer mode both players must choose a character and fight in a duel one against the other. 
+## Characters
 
+## Controls
+The controls for the original version of the game in the Neo Geo consisted in using the D-Pad to control the movement of the character and the A,B,C and D buttons to perform attacks. The four action buttons can be combined with the D-Pad to do attacks with little variations and if the player is close enough he can perform a hold which will throw the other player in the air leaving him defenseless for a couple of seconds.  
