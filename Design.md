@@ -7,7 +7,7 @@ The plan of Tokisada Amakusa was to use the spiritual force of the stone "Palenq
 
 # Characters Storyline
 Apart from the general story of the game, each warrior has its own story and its own motivation to kill the others and improve.
-### Haohmaru
+## Haohmaru
 Haohmaru is known as the main character of the videogame series, and although it is something relevant, is a character that still appears in all the Samurai Shodown games. He is considered a swordsman with a samurai spirit inside him.
 
 When he was a child, with just 15 years old, and with no experience at all, he challenged Jubei Yagyu to a duel and lost, but because of his confidence and dare Jubei took him to gain proper trainig with a former master swordsman called Nicotine Caffeine. While he was living with him, he met another orphan student that became a very good fried of him and both where supervised by Nicotine. After lots of years of training, Nicotine decided to test them by fighting with a group of other fighters to achive the treasured sword called Fugudoku. So, Haohmaru was the winner and after Genjuro left the place he was rewarded with the sword and continued improving his sword skills challenging warriors around world.
@@ -20,6 +20,10 @@ Nakoruru is a 15 year old girl from Kamui Kotan, Japan. She lives there with her
 ![nakoruru](https://user-images.githubusercontent.com/47534017/53487790-cb2bf980-3a8c-11e9-8f6e-cfd7d3fbe5cb.png)
 
 ## Wan-fu
+Wan-fu is one of the only characters that has a joke ending, because he breaks the fourth wall and admits that there is no ending to his story. 
+He is from China and belongs to a very powerfull family that work as a general in the Qing Dynasty. Wan-fu's aim is to unify China by recruiting all the warriors that are gathering in Japan. After Amakusa's defeat, a prophet appears and inform him about the existance of the "Seed of Destruction" which allow the person who have it to control the whole world. So, now the dream of Wan-fu of unifying China is not only a dream, it is something that can become real.
+
+![wan-fu2](https://user-images.githubusercontent.com/47743896/53489084-77231400-3a90-11e9-8c15-bb9086d52e5c.png)
 
 ## Tam Tam 
 Tam Tam is the greatest warrior of his village, Green Hell. The mask he wears gives him divine powers he can use to fight fiercely against his enemies. 
