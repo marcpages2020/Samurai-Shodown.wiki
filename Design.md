@@ -17,7 +17,7 @@ When he was a child, with just 15 years old, and with no experience at all, he c
 ## Nakoruru
 Nakoruru is a 15 year old girl from Kamui Kotan, Japan. She lives there with her grandparents and her sister Rimururu until one day Mamahaha flies in holding her father's sword, then she decides to abandon the forest to go find her father sensing that he might be in danger. When she reaches Hinowa she tells Gaoh that he is hurting the planet with his war. Then Gaoh says that many people's death is implied in the creation of a new country. Gaoh is defeated by Yoshitora Tokugawa and the goddess Kamui appears before Nakoruru and tells offers her to be her successor because her father was the last Ainu warrior and he had been killed. She asks what would happen if she denied to be an Ainu warrior and Kamui tells her that another maiden will be chosen. Nakoruru is afraid of the possibility of Rimururu being chosen as a warrior and accepts to become a Kamui Warrior.  
  
-![nakoruru](https://user-images.githubusercontent.com/47534017/53487790-cb2bf980-3a8c-11e9-8f6e-cfd7d3fbe5cb.png)
+![nakoruru](https://user-images.githubusercontent.com/47534017/53528561-3ce66080-3aea-11e9-8fe3-8bfe18145cd8.png)
 
 ## Ukyo Tachibana
 Ukyo is originally based on the famed swordsman, Sasaki Kojiro, on of Miyamoto Musashi's most famous rivals.
@@ -50,6 +50,12 @@ Son of a kind sheriff who was shot by a criminal while covering Galford with his
 
 ![galford](https://user-images.githubusercontent.com/47534017/53497521-a2176300-3aa4-11e9-9cfe-bfdf78f75037.png)
 
+## Kyoshiro Senryo
+
+Kyoshiro is a master of kabuki, a classical japanese dance-drama, and he uses his artistic skills to perform a singular style of fighting. He travels across many places trying to spread his art and trying to improve it. 
+
+![kyoshiro](https://user-images.githubusercontent.com/47534017/53529326-89cb3680-3aec-11e9-88ed-8fe54aedb33c.png)
+
 ## Endings
 
 ## Gameplay
@@ -57,4 +63,4 @@ The aim of the player in Samurai Shodown is to win two rounds out of a maximum o
 ## Characters
 
 ## Controls
-The controls for the original version of the game in the Neo Geo consisted in using the D-Pad to control the movement of the character and the A,B,C and D buttons to perform attacks. The four action buttons can be combined with the D-Pad to do attacks with little variations and if the player is close enough he can perform a hold which will throw the other player in the air leaving him defenseless for a couple of seconds.  
+The controls for the original version of the game in the Neo Geo consisted in using the D-Pad to control the movement of the character, the A,B,C and D buttons to perform attacks a start button to let the game begin. 
