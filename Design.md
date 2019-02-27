@@ -12,6 +12,8 @@ Haohmaru is known as the main character of the videogame series, and although it
 
 When he was a child, with just 15 years old, and with no experience at all, he challenged Jubei Yagyu to a duel and lost, but because of his confidence and dare Jubei took him to gain proper trainig with a former master swordsman called Nicotine Caffeine. While he was living with him, he met another orphan student that became a very good fried of him and both where supervised by Nicotine. After lots of years of training, Nicotine decided to test them by fighting with a group of other fighters to achive the treasured sword called Fugudoku. So, Haohmaru was the winner and after Genjuro left the place he was rewarded with the sword and continued improving his sword skills challenging warriors around world.
 
+![haohmaru2](https://user-images.githubusercontent.com/47743896/53487597-4345ef80-3a8c-11e9-8f10-79f6f97b329f.png)
+
 ###Wan-fu
 
 ### Ukyo Tachibana
