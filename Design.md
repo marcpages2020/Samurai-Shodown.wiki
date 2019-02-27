@@ -63,4 +63,4 @@ The aim of the player in Samurai Shodown is to win two rounds out of a maximum o
 ## Characters
 
 ## Controls
-The controls for the original version of the game in the Neo Geo consisted in using the D-Pad to control the movement of the character, the A,B,C and D buttons to perform attacks a start button to let the game begin. 
+The controls for the original version of the game in the Neo Geo consisted in using the D-Pad to control the movement of the character, the A,B,C and D buttons to perform attacks and a Start button to let the game begin. 
