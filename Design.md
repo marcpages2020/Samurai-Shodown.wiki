@@ -28,6 +28,10 @@ Ukyo is an expert iaijutsu swordsman with tuberculosis. There are tons of women 
 
 ![ss_ukyo](https://user-images.githubusercontent.com/30580652/53488118-adab5f80-3a8d-11e9-9951-2b03d4800fce.png)
 
+### Charlotte
+She is a minor french noble who prefers the company of commoners. She is a proud woman, perceived to be a bit manly from those os her home country as she talks in the same manner as a soldier. She is gentle and generous wanderer who truly loves her countrymen. 
+She has four powers: Multiple attacks, energy projectile, sense and energy attacks.
+Common with most fencers, most of her slashing attacks revolve around stabbing from a distance, avoiding body contact as much as possible. Her most powerful strike is a three-point slash, forming a triangle when completely drawn.
 
 ## Endings
 
