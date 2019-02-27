@@ -19,7 +19,13 @@ Nakoruru is a 15 year old girl from Kamui Kotan, Japan. She lives there with her
  
 ![nakoruru](https://user-images.githubusercontent.com/47534017/53487790-cb2bf980-3a8c-11e9-8f6e-cfd7d3fbe5cb.png)
 
-###Wan-fu
+### Wan-fu
+
+### Tam Tam 
+Tam Tam is the greatest warrior of his village, Green Hell. The mask he wears gives him divine powers he can use to fight fiercely against his enemies. 
+One day the elders tell him that the sacred artifact of the village, the Palenke Stone has been stolen what makes him start a journey to get it back. 
+
+![tam tam](https://user-images.githubusercontent.com/47534017/53488836-be5cd500-3a8f-11e9-8a20-073d44d89e33.png)
 
 ### Ukyo Tachibana
 Ukyo is originally based on the famed swordsman, Sasaki Kojiro, on of Miyamoto Musashi's most famous rivals.
