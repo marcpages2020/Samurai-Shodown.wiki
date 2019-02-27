@@ -5,7 +5,9 @@ The plan of Tokisada Amakusa was to use the spiritual force of the stone "Palenq
 
 ![amakusa3](https://user-images.githubusercontent.com/47743896/53480778-2b666f80-3a7c-11e9-8793-adc93a41caa6.png)
 
-# Analysis of each level
+## Storyline
+## Characters Storyline
+## Endings
 
 ## Gameplay
 The aim of the player in Samurai Shodown is to win two rounds out of a maximum of three to win the game. The game can be played in two modes, solo and multiplayer. In solo mode the player must choose a character and win duels against the other characters of the game untill having defeated them all. In multiplayer mode both players must choose a character and fight in a duel one against the other. 
