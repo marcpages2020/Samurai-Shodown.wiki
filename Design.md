@@ -33,6 +33,8 @@ She is a minor french noble who prefers the company of commoners. She is a proud
 She has four powers: Multiple attacks, energy projectile, sense and energy attacks.
 Common with most fencers, most of her slashing attacks revolve around stabbing from a distance, avoiding body contact as much as possible. Her most powerful strike is a three-point slash, forming a triangle when completely drawn.
 
+![descarga](https://user-images.githubusercontent.com/30580652/53488580-09c2b380-3a8f-11e9-9252-ada72372041c.png)
+
 ## Endings
 
 ## Gameplay
