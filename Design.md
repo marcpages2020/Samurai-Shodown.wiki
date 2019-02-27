@@ -19,6 +19,13 @@ Nakoruru is a 15 year old girl from Kamui Kotan, Japan. She lives there with her
  
 ![nakoruru](https://user-images.githubusercontent.com/47534017/53487790-cb2bf980-3a8c-11e9-8f6e-cfd7d3fbe5cb.png)
 
+## Ukyo Tachibana
+Ukyo is originally based on the famed swordsman, Sasaki Kojiro, on of Miyamoto Musashi's most famous rivals.
+
+Ukyo is an expert iaijutsu swordsman with tuberculosis. There are tons of women chasing for his affections, but he only has room for his lone confidante, Kei Odagiri. He doesn't wantto develop further feeling for her due to his limited lifespan and her noble status, but continues to fight for her to show his love. He hears news that the ultimate flower resides in Makai and decides to present it to Kei in gratitude. He continues to fight for Kei throughout the series until she marries another man.
+
+![ss_ukyo](https://user-images.githubusercontent.com/30580652/53488118-adab5f80-3a8d-11e9-9951-2b03d4800fce.png)
+
 ## Wan-fu
 Wan-fu is one of the only characters that has a joke ending, because he breaks the fourth wall and admits that there is no ending to his story. 
 He is from China and belongs to a very powerfull family that work as a general in the Qing Dynasty. Wan-fu's aim is to unify China by recruiting all the warriors that are gathering in Japan. After Amakusa's defeat, a prophet appears and inform him about the existance of the "Seed of Destruction" which allow the person who have it to control the whole world. So, now the dream of Wan-fu of unifying China is not only a dream, it is something that can become real.
@@ -30,13 +37,6 @@ Tam Tam is the greatest warrior of his village, Green Hell. The mask he wears gi
 One day the elders tell him that the sacred artifact of the village, the Palenke Stone has been stolen what makes him start a journey to get it back. 
 
 ![tam tam](https://user-images.githubusercontent.com/47534017/53488836-be5cd500-3a8f-11e9-8a20-073d44d89e33.png)
-
-## Ukyo Tachibana
-Ukyo is originally based on the famed swordsman, Sasaki Kojiro, on of Miyamoto Musashi's most famous rivals.
-
-Ukyo is an expert iaijutsu swordsman with tuberculosis. There are tons of women chasing for his affections, but he only has room for his lone confidante, Kei Odagiri. He doesn't wantto develop further feeling for her due to his limited lifespan and her noble status, but continues to fight for her to show his love. He hears news that the ultimate flower resides in Makai and decides to present it to Kei in gratitude. He continues to fight for Kei throughout the series until she marries another man.
-
-![ss_ukyo](https://user-images.githubusercontent.com/30580652/53488118-adab5f80-3a8d-11e9-9951-2b03d4800fce.png)
 
 ## Charlotte
 She is a minor french noble who prefers the company of commoners. She is a proud woman, perceived to be a bit manly from those os her home country as she talks in the same manner as a soldier. She is gentle and generous wanderer who truly loves her countrymen. 
