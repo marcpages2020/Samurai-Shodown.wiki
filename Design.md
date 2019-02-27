@@ -5,3 +5,4 @@ The plan of Tokisada Amakusa was to use the spiritual force of the stone "Palenq
 
 ![amakusa3](https://user-images.githubusercontent.com/47743896/53480778-2b666f80-3a7c-11e9-8793-adc93a41caa6.png)
 
+# Analysis of each level
