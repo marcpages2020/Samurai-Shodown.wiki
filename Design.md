@@ -15,6 +15,8 @@ When he was a child, with just 15 years old, and with no experience at all, he c
 ###Wan-fu
 
 ### Ukyo Tachibana
+Ukyo is originally based on the famed swordsman, Sasaki Kojiro, on of Miyamoto Musashi's most famous rivals.
+
 Ukyo is an expert iaijutsu swordsman with tuberculosis. There are tons of women chasing for his affections, but he only has room for his lone confidante, Kei Odagiri. He doesn't wantto develop further feeling for her due to his limited lifespan and her noble status, but continues to fight for her to show his love. He hears news that the ultimate flower resides in Makai and decides to present it to Kei in gratitude. He continues to fight for Kei throughout the series until she marries another man.
 
 
