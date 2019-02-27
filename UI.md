@@ -23,6 +23,10 @@ Now, it's time for the battle: En garde, duel 1, begin!
 During the game we can see a 99 second countdown indicating the time left before the game ends automatically. There's also a lifespan bar for each player where we can see the life that they have left. We can also see an orange gradient KO symbol in the middle of the screen. Once a player's health start to decrease, the KO symbol starts to blink, alternating the orange gradient and white colors. At the bottom of the screen, we see the energy levels that every player has.
 # FOTO
 
+After each round, appears the points gained during that round.
+
+# FOTO
+
 Once you beat all the enemies and the final boss, all the credits appear on screen and finally the Game Over screen ends the game. 
 # FOTO
 The game over screen also appears in the case that you get beaten by an enemy before ending the game.
