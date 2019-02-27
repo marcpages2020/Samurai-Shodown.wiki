@@ -5,7 +5,7 @@ The plan of Tokisada Amakusa was to use the spiritual force of the stone "Palenq
 
 ![amakusa3](https://user-images.githubusercontent.com/47743896/53480778-2b666f80-3a7c-11e9-8793-adc93a41caa6.png)
 
-## Characters Storyline
+# Characters Storyline
 Apart from the general story of the game, each warrior has its own story and its own motivation to kill the others and improve.
 ### Haohmaru
 Haohmaru is known as the main character of the videogame series, and although it is something relevant, is a character that still appears in all the Samurai Shodown games. He is considered a swordsman with a samurai spirit inside him.
@@ -14,27 +14,27 @@ When he was a child, with just 15 years old, and with no experience at all, he c
 
 ![haohmaru3](https://user-images.githubusercontent.com/47743896/53488075-8f456400-3a8d-11e9-93bb-ada2b0c60cb0.png)
 
-### Nakoruru
+## Nakoruru
 Nakoruru is a 15 year old girl from Kamui Kotan, Japan. She lives there with her grandparents and her sister Rimururu until one day Mamahaha flies in holding her father's sword, then she decides to abandon the forest to go find her father sensing that he might be in danger. When she reaches Hinowa she tells Gaoh that he is hurting the planet with his war. Then Gaoh says that many people's death is implied in the creation of a new country. Gaoh is defeated by Yoshitora Tokugawa and the goddess Kamui appears before Nakoruru and tells offers her to be her successor because her father was the last Ainu warrior and he had been killed. She asks what would happen if she denied to be an Ainu warrior and Kamui tells her that another maiden will be chosen. Nakoruru is afraid of the possibility of Rimururu being chosen as a warrior and accepts to become a Kamui Warrior.  
  
 ![nakoruru](https://user-images.githubusercontent.com/47534017/53487790-cb2bf980-3a8c-11e9-8f6e-cfd7d3fbe5cb.png)
 
-### Wan-fu
+## Wan-fu
 
-### Tam Tam 
+## Tam Tam 
 Tam Tam is the greatest warrior of his village, Green Hell. The mask he wears gives him divine powers he can use to fight fiercely against his enemies. 
 One day the elders tell him that the sacred artifact of the village, the Palenke Stone has been stolen what makes him start a journey to get it back. 
 
 ![tam tam](https://user-images.githubusercontent.com/47534017/53488836-be5cd500-3a8f-11e9-8a20-073d44d89e33.png)
 
-### Ukyo Tachibana
+## Ukyo Tachibana
 Ukyo is originally based on the famed swordsman, Sasaki Kojiro, on of Miyamoto Musashi's most famous rivals.
 
 Ukyo is an expert iaijutsu swordsman with tuberculosis. There are tons of women chasing for his affections, but he only has room for his lone confidante, Kei Odagiri. He doesn't wantto develop further feeling for her due to his limited lifespan and her noble status, but continues to fight for her to show his love. He hears news that the ultimate flower resides in Makai and decides to present it to Kei in gratitude. He continues to fight for Kei throughout the series until she marries another man.
 
 ![ss_ukyo](https://user-images.githubusercontent.com/30580652/53488118-adab5f80-3a8d-11e9-9951-2b03d4800fce.png)
 
-### Charlotte
+## Charlotte
 She is a minor french noble who prefers the company of commoners. She is a proud woman, perceived to be a bit manly from those os her home country as she talks in the same manner as a soldier. She is gentle and generous wanderer who truly loves her countrymen. 
 She has four powers: Multiple attacks, energy projectile, sense and energy attacks.
 Common with most fencers, most of her slashing attacks revolve around stabbing from a distance, avoiding body contact as much as possible. Her most powerful strike is a three-point slash, forming a triangle when completely drawn.
