@@ -14,6 +14,11 @@ When he was a child, with just 15 years old, and with no experience at all, he c
 
 ![haohmaru2](https://user-images.githubusercontent.com/47743896/53487597-4345ef80-3a8c-11e9-8f10-79f6f97b329f.png)
 
+### Nakoruru
+Nakoruru is a 15 year old girl from Kamui Kotan, Japan. She lives there with her grandparents and her sister Rimururu until one day Mamahaha flies in holding her father's sword, then she decides to abandon the forest to go find her father sensing that he might be in danger. When she reaches Hinowa she tells Gaoh that he is hurting the planet with his war. Then Gaoh says that many people's death is implied in the creation of a new country. Gaoh is defeated by Yoshitora Tokugawa and the goddess Kamui appears before Nakoruru and tells offers her to be her successor because her father was the last Ainu warrior and he had been killed. She asks what would happen if she denied to be an Ainu warrior and Kamui tells her that another maiden will be chosen. Nakoruru is afraid of the possibility of Rimururu being chosen as a warrior and accepts to become a Kamui Warrior.  
+ 
+![nakoruru](https://user-images.githubusercontent.com/47534017/53487790-cb2bf980-3a8c-11e9-8f6e-cfd7d3fbe5cb.png)
+
 ###Wan-fu
 
 ### Ukyo Tachibana
