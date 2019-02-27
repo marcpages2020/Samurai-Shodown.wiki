@@ -45,6 +45,11 @@ Common with most fencers, most of her slashing attacks revolve around stabbing f
 
 ![descarga](https://user-images.githubusercontent.com/30580652/53488580-09c2b380-3a8f-11e9-9252-ada72372041c.png)
 
+## Galford
+Son of a kind sheriff who was shot by a criminal while covering Galford with his body, he dedicates his life to acomplish his father's last wish: to become strong. He took the bullet which ended his father's life and carried it with him and left his home to become a sailor. He heared about the ninjas and decided to learn more about them. While learning his ninjato, Justice Blade, he fuses the bullet that killed his father into the metal and carved the names of their relatives on his blade. 
+
+![galford](https://user-images.githubusercontent.com/47534017/53497521-a2176300-3aa4-11e9-9cfe-bfdf78f75037.png)
+
 ## Endings
 
 ## Gameplay
