@@ -5,8 +5,15 @@ The plan of Tokisada Amakusa was to use the spiritual force of the stone "Palenq
 
 ![amakusa3](https://user-images.githubusercontent.com/47743896/53480778-2b666f80-3a7c-11e9-8793-adc93a41caa6.png)
 
-## Storyline
 ## Characters Storyline
+Apart from the general story of the game, each warrior has its own story and its own motivation to kill the others and improve.
+### Haohmaru
+Haohmaru is known as the main character of the videogame series, and although it is something relevant, is a character that still appears in all the Samurai Shodown games. He is considered a swordsman with a samurai spirit inside him.
+When he was a child, with just 15 years old, and with no experience at all, he challenged Jubei Yagyu to a duel and lost, but because of his confidence and dare Jubei took him to gain proper trainig with a former master swordsman called Nicotine Caffeine. While he was living with him, he met another orphan student that became a very good fried of him and both where supervised by Nicotine. After lots of years of training, Nicotine decided to test them by fighting with a group of other fighters to achive the treasured sword called Fugudoku. So, Haohmaru was the winner and after Genjuro left the place he was rewarded with the sword and continued improving his sword skills challenging warriors around world.
+
+
+
+
 ## Endings
 
 ## Gameplay
