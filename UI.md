@@ -12,7 +12,10 @@ In the next screen, there is a character selection tool with 12 different option
 Before the battle, the selected characters appear on screen and they laugh at the other player.
 # FOTO
 
+## Gameplay
 Now, it's time for the battle: En garde, duel 1, begin!
+# FOTO
 
+During the game we can see a 99 second countdown indicating the time left before the game ends automatically. There's also a lifespan bar for each player where we can see the life that they have left. We can also see an orange gradient KO symbol in the middle of the screen. Once a player's health start to decrease, the KO symbol starts to blink, alternating the orange gradient and white colors. At the bottom of the screen, we see the energy levels that every player has.
 # FOTO
 
