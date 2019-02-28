@@ -4,6 +4,7 @@
 2. [Charcters Storyline](#characters-storyline)
    * [Haohmaru](#haohmaru)
    * [Nakoruru](#nakoruru)
+   * [Ukyo Tachibana](#ukyo-tachibana)
 3. [Technical Profile](#technical-profile)
 4. [History of the game](#history-of-the-game)
 
