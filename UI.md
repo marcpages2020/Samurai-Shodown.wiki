@@ -17,11 +17,19 @@ After that, appears on screen is the menu, where it shows the title of the game 
 
 Then, appears the tutorial to know how to play the game.
 
-
-
+![](https://1.bp.blogspot.com/-gBb1IYu2GoE/XHepxPr8ZUI/AAAAAAAAB5g/Q89cpnSteR8tDMxg6Lhpyv-wQ7CvXxl3ACLcBGAs/s1600/samsho006.png)
+![](https://4.bp.blogspot.com/-fJwfoy4tX6U/XHepxMAyKNI/AAAAAAAAB5k/nye-5rcUPxcgCWyUR5zuQV7oaTAeu2Y5QCLcBGAs/s1600/samsho007.png)
+![](https://4.bp.blogspot.com/-b1OGcajeoUs/XHepxGxIV_I/AAAAAAAAB5c/_u5bb2K1rZguXR6VGcNNDysdPJL1R9SRwCLcBGAs/s1600/samsho008.png)
+![](https://1.bp.blogspot.com/-HYb1gY4V244/XHepx7cP0VI/AAAAAAAAB5o/u2ZRigtA_CYLvvUzlz0aT6m9huhg0ytZgCLcBGAs/s1600/samsho009.png)
+![](https://4.bp.blogspot.com/-0CCZJ5y7Pl4/XHepyBowqYI/AAAAAAAAB5s/vWCe6Q-Lor0D4fGfkossALIWhnzhpSAqgCLcBGAs/s1600/samsho010.png)
+![](https://4.bp.blogspot.com/-wd4y3ywnbV8/XHepyQE4xzI/AAAAAAAAB5w/KPDCFvmjF14c36nIe8sPvPv1FrHHUtpkgCLcBGAs/s1600/samsho011.png)
+![](https://3.bp.blogspot.com/-LgqNSt28KP4/XHepyhW17CI/AAAAAAAAB50/O1wWK-5nepgcSqlGtAK32SqlyTlLA9nuACLcBGAs/s1600/samsho012.png)
+![](https://4.bp.blogspot.com/-lSSEk6qg-ik/XHepy_bEmBI/AAAAAAAAB54/f4jObYYtJAQg5Nb4mKlugumPrsuRboisgCLcBGAs/s1600/samsho013.png)
+![](https://2.bp.blogspot.com/-Xy7lcx6Nf1U/XHepzFWYBqI/AAAAAAAAB58/VgBWArsNNOo1conclVaC4ozouOucbWXkwCLcBGAs/s1600/samsho014.png)
 
 In the next screen, there is a character selection tool with 12 different options where both players select the character they want to use.
-# FOTO
+
+![](https://3.bp.blogspot.com/-yRTab-5cgVw/XHepzb-uVkI/AAAAAAAAB6A/Oe1hAqzzg8Alxsa0ANvnW9IjzHyJ-JX9wCLcBGAs/s1600/samsho015.png)
 
 Before the battle, the selected characters appear on screen and they laugh at the other player.
 # FOTO
