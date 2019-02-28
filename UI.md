@@ -1,7 +1,8 @@
 # Game Workflow
 ## Start and Main Menu
 The first thing you see when you enter the game, is the NEO-GEO logo and the version of the machine you are using.
-# FOTO
+
+![](http://www.videogameconsolelibrary.com/images/1990s/90_SNK_Neo_Geo/NG_BIOS.jpg)
 
 Just after the Neo Geo logo, appear the SNK logo and a text that talks about samurais' life.
 
