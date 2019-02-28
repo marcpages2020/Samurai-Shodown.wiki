@@ -4,6 +4,7 @@
    * [Start and Main Menu](#start-and-main-menu)
    * [Tutorial](#tutorial)
    * [Character Selection](#character-selection)
+   * [In-Game](#in-game)
 2. [HUD Analysis](#hud-analysis)
 
 # Workflow
@@ -49,7 +50,7 @@ Before the battle, the selected characters appear on screen and they laugh at th
 ![](https://3.bp.blogspot.com/-KEDCAeRbcvU/XHerBqUXU8I/AAAAAAAAB6g/IH-51_qxRvIDxNX8YkJGib5pQT3gPQYlwCLcBGAs/s1600/samsho016.png)
 ![](https://2.bp.blogspot.com/-cZjsl9vxm9A/XHerBhDPBcI/AAAAAAAAB6k/eVbVAxWh9ewgO_DnRpb8EFQbGJgs_shbQCLcBGAs/s1600/samsho017.png)
 
-## Gameplay
+## In-Game
 Now, it's time for the battle: En garde, duel 1, begin!
 
 ![](https://2.bp.blogspot.com/-nesyudwwywA/XHerBj1sKxI/AAAAAAAAB6o/INeRoaxvS2s7PxYBWK0qjtxRZeaGH4qEgCLcBGAs/s1600/samsho018.png)
