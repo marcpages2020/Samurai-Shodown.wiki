@@ -1,4 +1,12 @@
 # Anything Studio Project I: Samurai Shodown
+
+## **Page Index**
+
+1. [Samurai Shodown](##samurai-shodown)
+2. [Team Members](##team-members)
+3. [Team Foto](##team-photo)
+4. [Wiki Index](##wiki-index)
+
 ##  Samurai Shodown
 Samurai Shodown (also known as Samurai Spirits in Japan) is a fighting game developed by SNK and released in 1993 for the Neo Geo, later adapted to other consoles such as the SNES, Sega Mega Drive, Sega CD, Playstation 2 and the XBOX among many others. 
 The objective of the game is to beat your enemy before the time is over, in the case the time is over and both players are still alive, the player who has more health will be the winner of the round. The player who wins two rounds will be the winner of the game. 
@@ -7,7 +15,7 @@ The objective of the game is to beat your enemy before the time is over, in the 
 
 ***
 
-## Team members 
+## Team Members 
  **Oriol Capdevila**
 * Responsability 
 * [OriolCS2](https://github.com/OriolCS2)
@@ -24,11 +32,11 @@ The objective of the game is to beat your enemy before the time is over, in the 
 * Responsability
 * [marcpages2020](https://github.com/marcpages2020)
 
-## Team Foto
+## Team Photo
 
 #FOTO
 
-## Index 
+## Wiki Index 
 1. [General Analysis](https://github.com/marcpages2020/Samurai-Shodown/wiki/General-Analysis)
 2. [Design](https://github.com/marcpages2020/Samurai-Shodown/wiki/Design)
 3. [UI](https://github.com/marcpages2020/Samurai-Shodown/wiki/UI)
