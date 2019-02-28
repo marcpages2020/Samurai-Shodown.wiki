@@ -5,7 +5,7 @@
 1. [Samurai Shodown](#samurai-shodown)
 2. [Team Members](#team-members)
 3. [Team Foto](#team-photo)
-4. [Wiki Index](#main-wiki-index)
+4. [Main Wiki Index](#main-wiki-index)
 
 ##  Samurai Shodown
 Samurai Shodown (also known as Samurai Spirits in Japan) is a fighting game developed by SNK and released in 1993 for the Neo Geo, later adapted to other consoles such as the SNES, Sega Mega Drive, Sega CD, Playstation 2 and the XBOX among many others. 
