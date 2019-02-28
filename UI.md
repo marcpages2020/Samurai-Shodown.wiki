@@ -6,7 +6,9 @@ The first thing you see when you enter the game, is the NEO-GEO logo and the ver
 
 Just after the Neo Geo logo, appear the SNK logo and a text that talks about samurais' life.
 
-# FOTO
+![](https://4.bp.blogspot.com/-UxNmv4VQlVE/XHeoQ7plDxI/AAAAAAAAB40/NqLwAMcq43MrPxHvyA-R5zUapqD0oOz1wCLcBGAs/s1600/samsho001.png)
+![](https://1.bp.blogspot.com/-BG30fmJfwLc/XHeoQwPhtrI/AAAAAAAAB48/Zci9GVjZbS8t0U3vm8Xq0-xdJv8uqUUsACLcBGAs/s1600/samsho002.png)
+![](https://4.bp.blogspot.com/-mmiIx6J-V7Q/XHeoQ83wsQI/AAAAAAAAB44/g2NHdMNvnMA1-eBWsGB5RKlQIKkPbQAlACLcBGAs/s1600/samsho003.png)
 
 After that, appears on screen is the menu, where it shows the title of the game with a sword slaying the word "samurai", a blinking text saying "Push 1P Start" to attract the player's attention in order to start the game. There's also a 30 seconds timer, so it shows a gameplay in case the timer goes to 0. That gameplay is used to show the player what the game is about and (hopefully) make him want to play. 
 
