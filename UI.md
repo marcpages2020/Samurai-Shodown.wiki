@@ -1,4 +1,14 @@
-# Game Workflow
+## **Page Index**
+
+1. [Workflow](#workflow)
+   * [Start and Main Menu](#start-and-main-menu)
+2. [Team Members](#team-members)
+3. [Team Foto](#team-photo)
+4. [Main Wiki Index](#main-wiki-index)
+
+
+# Workflow
+
 ## Start and Main Menu
 The first thing you see when you enter the game, is the NEO-GEO logo and the version of the machine you are using.
 
