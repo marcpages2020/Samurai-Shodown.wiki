@@ -6,6 +6,7 @@
    * [Nakoruru](#nakoruru)
    * [Ukyo Tachibana](#ukyo-tachibana)
    * [Wan-fu](#wan-fu)
+   * [Tam Tam](#tam-tam)
 3. [Technical Profile](#technical-profile)
 4. [History of the game](#history-of-the-game)
 
