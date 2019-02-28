@@ -4,6 +4,7 @@
    * [Start and Main Menu](#start-and-main-menu)
    * [Tutorial](#tutorial)
    * [Character Selection](#character-selection)
+2. [HUD Analysis](#hud-analysis)
 
 # Workflow
 
@@ -64,3 +65,5 @@ Once you beat all the enemies and the final boss, all the credits appear on scre
 # FOTO
 The game over screen also appears in the case that you get beaten by an enemy before ending the game.
 # FOTO
+
+# HUD Analysis
