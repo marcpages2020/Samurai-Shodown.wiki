@@ -55,9 +55,6 @@ Now, it's time for the battle: En garde, duel 1, begin!
 
 ![](https://2.bp.blogspot.com/-nesyudwwywA/XHerBj1sKxI/AAAAAAAAB6o/INeRoaxvS2s7PxYBWK0qjtxRZeaGH4qEgCLcBGAs/s1600/samsho018.png)
 
-During the game we can see a 99 second countdown indicating the time left before the game ends automatically. There's also a lifespan bar for each player where we can see the life that they have left. We can also see an orange gradient KO symbol in the middle of the screen. Once a player's health start to decrease, the KO symbol starts to blink, alternating the orange gradient and white colors. At the bottom of the screen, we see the energy levels that every player has.
-# FOTO
-
 After each round, appears the points gained during that round.
 
 ![](https://1.bp.blogspot.com/-KApxksiDIX4/XHersjGfUhI/AAAAAAAAB60/xGe6YTaFYtMkRTZQWvOXRpsjwenpf4AzwCLcBGAs/s1600/samsho019.png)
@@ -68,3 +65,7 @@ The game over screen also appears in the case that you get beaten by an enemy be
 # FOTO
 
 # HUD Analysis
+
+During the game we can see a 99 second countdown indicating the time left before the game ends automatically. There's also a lifespan bar for each player where we can see the life that they have left. We can also see an orange gradient KO symbol in the middle of the screen. Once a player's health start to decrease, the KO symbol starts to blink, alternating the orange gradient and white colors. At the bottom of the screen, we see the energy levels that every player has.
+
+# FOTO
