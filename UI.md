@@ -46,7 +46,7 @@ During the game we can see a 99 second countdown indicating the time left before
 
 After each round, appears the points gained during that round.
 
-# FOTO
+![](https://1.bp.blogspot.com/-KApxksiDIX4/XHersjGfUhI/AAAAAAAAB60/xGe6YTaFYtMkRTZQWvOXRpsjwenpf4AzwCLcBGAs/s1600/samsho019.png)
 
 Once you beat all the enemies and the final boss, all the credits appear on screen and finally the Game Over screen ends the game. 
 # FOTO
