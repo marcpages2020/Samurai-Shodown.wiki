@@ -8,7 +8,7 @@
 4. [Main Wiki Index](#main-wiki-index)
 
 ##  Samurai Shodown
-[Samurai Shodown](https://en.wikipedia.org/wiki/Samurai_Shodown) (also known as Samurai Spirits in Japan) is a fighting game developed by SNK and released in 1993 for the Neo Geo, later adapted to other consoles such as the SNES, Sega Mega Drive, Sega CD, Playstation 2 and the XBOX among many others. 
+[Samurai Shodown](https://en.wikipedia.org/wiki/Samurai_Shodown) (also known as Samurai Spirits in Japan) is a fighting game developed by [SNK](https://en.wikipedia.org/wiki/SNK) and released in 1993 for the [Neo Geo](https://en.wikipedia.org/wiki/Neo_Geo_(system)), later adapted to other consoles such as the [SNES](https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System), [Sega Mega Drive](https://en.wikipedia.org/wiki/Sega_Genesis), [Sega CD](https://en.wikipedia.org/wiki/Sega_CD), [PlayStation2](https://en.wikipedia.org/wiki/PlayStation_2) and the [XBOX](https://en.wikipedia.org/wiki/Xbox_(console)) among many others. 
 The objective of the game is to beat your enemy before the time is over, in the case the time is over and both players are still alive, the player who has more health will be the winner of the round. The player who wins two rounds will be the winner of the game. 
 
 ![portada_1](https://user-images.githubusercontent.com/47534017/53528338-a74ad100-3ae9-11e9-9283-426868c21f36.png)
