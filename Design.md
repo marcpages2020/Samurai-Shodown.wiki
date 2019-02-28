@@ -9,6 +9,7 @@
    * [Tam Tam](#tam-tam)
    * [Charlotte](#charlotte)
    * [Galford](#galford)
+   * [Kyoshiro Senryo](#kyoshiro-senryo)
 3. [Technical Profile](#technical-profile)
 4. [History of the game](#history-of-the-game)
 
