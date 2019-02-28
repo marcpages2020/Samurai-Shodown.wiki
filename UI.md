@@ -4,10 +4,6 @@
    * [Start and Main Menu](#start-and-main-menu)
    * [Tutorial](#tutorial)
    * [Character Selection](#character-selection)
-2. [Team Members](#team-members)
-3. [Team Foto](#team-photo)
-4. [Main Wiki Index](#main-wiki-index)
-
 
 # Workflow
 
