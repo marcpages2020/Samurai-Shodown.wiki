@@ -11,6 +11,7 @@
    * [Galford](#galford)
    * [Kyoshiro Senryo](#kyoshiro-senryo)
 3. [Analysis of each level](#analysis-of-each-level)
+4. [Gameplay](#gameplay)
 
 # Narrative Structure
 
@@ -74,8 +75,9 @@ Kyoshiro is a master of kabuki, a classical japanese dance-drama, and he uses hi
 
 # Analysis of each level
 
-## Gameplay
+# Gameplay
 The aim of the player in Samurai Shodown is to win two rounds out of a maximum of three to win the game. The game can be played in two modes, solo and multiplayer. In solo mode the player must choose a character and win duels against the other characters of the game untill having defeated them all. In multiplayer mode both players must choose a character and fight in a duel one against the other. 
+
 ## Characters
 
 ## Controls
