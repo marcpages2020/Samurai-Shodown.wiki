@@ -15,6 +15,11 @@ After that, appears on screen is the menu, where it shows the title of the game 
 
 ![](https://2.bp.blogspot.com/-VQzunAaTGHo/XHeoR1ej6sI/AAAAAAAAB5E/WZphxBcL93APK5DAsd4aYmk4UCyMAEzhgCLcBGAs/s1600/samsho005.png)
 
+Then, appears the tutorial to know how to play the game.
+
+
+
+
 In the next screen, there is a character selection tool with 12 different options where both players select the character they want to use.
 # FOTO
 
