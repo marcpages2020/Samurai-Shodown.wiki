@@ -13,7 +13,7 @@ Just after the Neo Geo logo, appear the SNK logo and a text that talks about sam
 
 After that, appears on screen is the menu, where it shows the title of the game with a sword slaying the word "samurai", a blinking text saying "Push 1P Start" to attract the player's attention in order to start the game. There's also a 30 seconds timer, so it shows a gameplay in case the timer goes to 0. That gameplay is used to show the player what the game is about and (hopefully) make him want to play. 
 
-![](https://whataboutthegame.files.wordpress.com/2017/08/screen-shot-2017-08-14-at-22-28-15.png?w=1108&h=737&crop=1)
+![](https://2.bp.blogspot.com/-VQzunAaTGHo/XHeoR1ej6sI/AAAAAAAAB5E/WZphxBcL93APK5DAsd4aYmk4UCyMAEzhgCLcBGAs/s1600/samsho005.png)
 
 In the next screen, there is a character selection tool with 12 different options where both players select the character they want to use.
 # FOTO
