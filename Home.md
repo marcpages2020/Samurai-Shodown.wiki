@@ -5,7 +5,7 @@
 1. [Samurai Shodown](#samurai-shodown)
 2. [Team Members](#team-members)
 3. [Team Foto](#team-photo)
-4. [Wiki Index](https://github.com/marcpages2020/Samurai-Shodown/wiki#index)
+4. [Wiki Index]()
 
 ##  Samurai Shodown
 Samurai Shodown (also known as Samurai Spirits in Japan) is a fighting game developed by SNK and released in 1993 for the Neo Geo, later adapted to other consoles such as the SNES, Sega Mega Drive, Sega CD, Playstation 2 and the XBOX among many others. 
@@ -36,7 +36,7 @@ The objective of the game is to beat your enemy before the time is over, in the 
 
 #FOTO
 
-## Wiki Index 
+## Wiki Index
 1. [General Analysis](https://github.com/marcpages2020/Samurai-Shodown/wiki/General-Analysis)
 2. [Design](https://github.com/marcpages2020/Samurai-Shodown/wiki/Design)
 3. [UI](https://github.com/marcpages2020/Samurai-Shodown/wiki/UI)
