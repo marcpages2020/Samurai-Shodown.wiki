@@ -5,6 +5,7 @@
    * [Haohmaru](#haohmaru)
    * [Nakoruru](#nakoruru)
    * [Ukyo Tachibana](#ukyo-tachibana)
+   * [Wan-fu](#wan-fu)
 3. [Technical Profile](#technical-profile)
 4. [History of the game](#history-of-the-game)
 
