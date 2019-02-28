@@ -24,6 +24,10 @@ The objective of the game is to beat your enemy before the time is over, in the 
 * Responsability
 * [marcpages2020](https://github.com/marcpages2020)
 
+## Team Foto
+
+#FOTO
+
 ## Index 
 1. [General Analysis](https://github.com/marcpages2020/Samurai-Shodown/wiki/General-Analysis)
 2. [Design](https://github.com/marcpages2020/Samurai-Shodown/wiki/Design)
