@@ -2,6 +2,7 @@
 
 1. [Narrative Structure](#narrative-structure)
 2. [Charcters Storyline](#characters-storyline)
+   * [Haohmaru](#haohmaru)
 3. [Technical Profile](#technical-profile)
 4. [History of the game](#history-of-the-game)
 
