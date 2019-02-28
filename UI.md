@@ -3,6 +3,7 @@
 1. [Workflow](#workflow)
    * [Start and Main Menu](#start-and-main-menu)
    * [Tutorial](#tutorial)
+   * [Character Selection](#character-selection)
 2. [Team Members](#team-members)
 3. [Team Foto](#team-photo)
 4. [Main Wiki Index](#main-wiki-index)
@@ -39,6 +40,8 @@ Then, appears the tutorial to know how to play the game.
 ![](https://3.bp.blogspot.com/-LgqNSt28KP4/XHepyhW17CI/AAAAAAAAB50/O1wWK-5nepgcSqlGtAK32SqlyTlLA9nuACLcBGAs/s1600/samsho012.png)
 ![](https://4.bp.blogspot.com/-lSSEk6qg-ik/XHepy_bEmBI/AAAAAAAAB54/f4jObYYtJAQg5Nb4mKlugumPrsuRboisgCLcBGAs/s1600/samsho013.png)
 ![](https://2.bp.blogspot.com/-Xy7lcx6Nf1U/XHepzFWYBqI/AAAAAAAAB58/VgBWArsNNOo1conclVaC4ozouOucbWXkwCLcBGAs/s1600/samsho014.png)
+
+## Character Selection
 
 In the next screen, there is a character selection tool with 12 different options where both players select the character they want to use.
 
