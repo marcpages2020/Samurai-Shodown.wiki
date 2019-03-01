@@ -67,10 +67,14 @@ Son of a kind sheriff who was shot by a criminal while covering Galford with his
 
 ## Kyoshiro Senryo
 
-Kyoshiro is a master of kabuki, a classical japanese dance-drama, and he uses his artistic skills to perform a singular style of fighting. He travels across many places trying to spread his art and trying to improve it. 
+Kyoshiro is a master of kabuki, a classical japanese dance-drama, and he uses his artistic skills to perform a singular style of fighting. He is the son of the Kabuki legend, Nao Itsu Oba, who he is trying to surpass. He travels across many places trying to spread his art, try to improve it and teach the citizens of the world the joy of Kabuki.  
 
 ![kyoshiro](https://user-images.githubusercontent.com/47534017/53529326-89cb3680-3aec-11e9-88ed-8fe54aedb33c.png)
 
+## Earthquake
+Earthquake is a Texan ninja who trained with the same master as Galford did, Mizuki. due to his great ninja abilities, his speed and his weight he is a very dangerous warrior. He founded his own bandit gang and now dedicates to pillage the treasures of the world. 
+
+## Hanzo Hattori
 ## Endings
 
 # Analysis of each level
