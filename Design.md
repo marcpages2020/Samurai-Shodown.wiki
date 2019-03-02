@@ -13,7 +13,7 @@
    * [Earthquake](#Earthquake)
    * [Hanzo Hattori](#hanzo-hattori)
    * [Jubei Yagyu](#jubei-yagyu)
-   * [Gen-an Shiranui](#genan-shiranui)
+   * [Genan Shiranui](#genan-shiranui)
    * [Shiro Tokisada Amakusa](#shiro-tokisada-amakusa)
 3. [Analysis of each level](#analysis-of-each-level)
 4. [Gameplay](#gameplay)
@@ -94,7 +94,7 @@ Earthquake is a Texan ninja who trained with the same master as Galford did, Miz
 
 ![jubei](https://user-images.githubusercontent.com/47534017/53681423-b8fac700-3ce9-11e9-8f36-8c4061d9d18b.png)
 
-## Gen-an Shiranui
+## Genan Shiranui
 
 //Descripció
 
