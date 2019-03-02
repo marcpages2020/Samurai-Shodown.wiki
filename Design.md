@@ -34,6 +34,8 @@ When he was a child, with just 15 years old, and with no experience at all, he c
 
 ![haohmaru3](https://user-images.githubusercontent.com/47743896/53488075-8f456400-3a8d-11e9-93bb-ada2b0c60cb0.png)
 
+#Items
+
 ## Nakoruru
 Nakoruru is a 15 year old girl from Kamui Kotan, Japan. She lives there with her grandparents and her sister Rimururu until one day Mamahaha flies in holding her father's sword, then she decides to abandon the forest to go find her father sensing that he might be in danger. When she reaches Hinowa she tells Gaoh that he is hurting the planet with his war. Then Gaoh says that many people's death is implied in the creation of a new country. Gaoh is defeated by Yoshitora Tokugawa and the goddess Kamui appears before Nakoruru and tells offers her to be her successor because her father was the last Ainu warrior and he had been killed. She asks what would happen if she denied to be an Ainu warrior and Kamui tells her that another maiden will be chosen. Nakoruru is afraid of the possibility of Rimururu being chosen as a warrior and accepts to become a Kamui Warrior.  
  
@@ -120,3 +122,15 @@ The aim of the player in Samurai Shodown is to win two rounds out of a maximum o
 The controls for the original version of the game in the Neo Geo consisted in using the D-Pad or the control lever to control the movement of the character, the A,B,C and D buttons to perform attacks and a Start button to let the game begin. 
 
 ![controls](https://user-images.githubusercontent.com/47534017/53681738-11cc5e80-3cee-11e9-8efb-f28e9e394d6f.png)
+
+### Movement 
+
+If you push the lever forward the character will go forward if you push the lever bacwards the character will move backwards or he will cover himself. If you push the lever up the character will jump and if you push the lever down the character will crouch.
+If the lever is pushed forward twice the character will do the "BAKUFU BLITZ" which is a dash backwards, if he player pushes the lever backwards the character will do the "FLYING RETREAT" which is a dash backwards. 
+### Buttons
+* A: If you push the A button you attack with your sword. In the case you have lost it you can punch.
+* B: If you push the B button you can stab with your sword and in the case you have lost your sword you can do a heavy attack with your bare hands.
+* C: If you push the C button you kick your enemy.
+* D: If you push the D button you do a heavy attack with your legs.
+* A+B: If you push the A and B buttons you do a powerful attack with your weapon.
+* C+D: If you combine the C and D buttons you do a powerful attack with your legs.
