@@ -72,9 +72,36 @@ Kyoshiro is a master of kabuki, a classical japanese dance-drama, and he uses hi
 ![kyoshiro](https://user-images.githubusercontent.com/47534017/53529326-89cb3680-3aec-11e9-88ed-8fe54aedb33c.png)
 
 ## Earthquake
+
 Earthquake is a Texan ninja who trained with the same master as Galford did, Mizuki. due to his great ninja abilities, his speed and his weight he is a very dangerous warrior. He founded his own bandit gang and now dedicates to pillage the treasures of the world. 
 
+![ss_earthquake](https://user-images.githubusercontent.com/47534017/53681380-36720780-3ce9-11e9-9240-7d27dd0fd201.png)
+
 ## Hanzo Hattori
+
+//Descripció 
+
+![hanzo](https://user-images.githubusercontent.com/47534017/53681384-4689e700-3ce9-11e9-869d-b96a218e83c3.png)
+
+## Jubei Yagyu
+
+//Descripció
+
+![jubei](https://user-images.githubusercontent.com/47534017/53681423-b8fac700-3ce9-11e9-8f36-8c4061d9d18b.png)
+
+## Gen-an Shiranui
+
+//Descripció
+
+![genan](https://user-images.githubusercontent.com/47534017/53681443-fe1ef900-3ce9-11e9-979f-da9460c275df.png)
+
+## Shiro Tokisada Amakusa
+
+//Descripció
+
+![amakusa](https://user-images.githubusercontent.com/47534017/53681492-974e0f80-3cea-11e9-8750-f387282eaf3e.png)
+
+
 ## Endings
 
 # Analysis of each level
