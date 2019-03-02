@@ -34,8 +34,6 @@ When he was a child, with just 15 years old, and with no experience at all, he c
 
 ![haohmaru3](https://user-images.githubusercontent.com/47743896/53488075-8f456400-3a8d-11e9-93bb-ada2b0c60cb0.png)
 
-#Items
-
 ## Nakoruru
 Nakoruru is a 15 year old girl from Kamui Kotan, Japan. She lives there with her grandparents and her sister Rimururu until one day Mamahaha flies in holding her father's sword, then she decides to abandon the forest to go find her father sensing that he might be in danger. When she reaches Hinowa she tells Gaoh that he is hurting the planet with his war. Then Gaoh says that many people's death is implied in the creation of a new country. Gaoh is defeated by Yoshitora Tokugawa and the goddess Kamui appears before Nakoruru and tells offers her to be her successor because her father was the last Ainu warrior and he had been killed. She asks what would happen if she denied to be an Ainu warrior and Kamui tells her that another maiden will be chosen. Nakoruru is afraid of the possibility of Rimururu being chosen as a warrior and accepts to become a Kamui Warrior.  
  
@@ -118,6 +116,8 @@ The aim of the player in Samurai Shodown is to win two rounds out of a maximum o
 
 ## Characters
 
+## Items
+
 ## Controls
 The controls for the original version of the game in the Neo Geo consisted in using the D-Pad or the control lever to control the movement of the character, the A,B,C and D buttons to perform attacks and a Start button to let the game begin. 
 
@@ -134,3 +134,15 @@ If the lever is pushed forward twice the character will do the "BAKUFU BLITZ" wh
 * D: If you push the D button you do a heavy attack with your legs.
 * A+B: If you push the A and B buttons you do a powerful attack with your weapon.
 * C+D: If you combine the C and D buttons you do a powerful attack with your legs.
+
+## Rules
+
+### General rules 
+The player needs to defeat his oponent in two out of three duels to win the match. Every duel lasts for a maximum of 99 seconds, if the time ends and none of the characters has died the one with more health wins. In the case three rounds have passed and there is no winner there will be a fourth round. The winner of the match will proceed to the next opponent.
+// Bonus round
+After being defeated a countdown begins, if the looser pushes the start button the match can continue.
+### Locking swords
+If the characters lock swords th players must push repeatedly the button A, the one wo has ushhed it less times or has pushed it with less frequency will be diarmed. The disarmed player will have to go where his heapon is and get it back pressing the A button, until then the player will have to fight with his bare hands.
+The sword may shatter during the combat but it will totally restored at the end of the round. 
+
+![samsho003](https://user-images.githubusercontent.com/47534017/53684134-d3449d00-3d09-11e9-9a56-13920d8e7c18.png)
