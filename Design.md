@@ -10,6 +10,11 @@
    * [Charlotte](#charlotte)
    * [Galford](#galford)
    * [Kyoshiro Senryo](#kyoshiro-senryo)
+   * [Earthquake](#Earthquake)
+   * [Hanzo Hattori](#hanzo-hattori)
+   * [Jubei Yagyu](#jubei-yagyu)
+   * [Gen-an Shiranui](#genan-shiranui)
+   * [Shiro Tokisada Amakusa](#shiro-tokisada-amakusa)
 3. [Analysis of each level](#analysis-of-each-level)
 4. [Gameplay](#gameplay)
 
@@ -112,4 +117,6 @@ The aim of the player in Samurai Shodown is to win two rounds out of a maximum o
 ## Characters
 
 ## Controls
-The controls for the original version of the game in the Neo Geo consisted in using the D-Pad to control the movement of the character, the A,B,C and D buttons to perform attacks and a Start button to let the game begin. 
+The controls for the original version of the game in the Neo Geo consisted in using the D-Pad or the control lever to control the movement of the character, the A,B,C and D buttons to perform attacks and a Start button to let the game begin. 
+
+![controls](https://user-images.githubusercontent.com/47534017/53681738-11cc5e80-3cee-11e9-8efb-f28e9e394d6f.png)
