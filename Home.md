@@ -4,7 +4,7 @@
 
 1. [Samurai Shodown](#samurai-shodown)
 2. [Team Members](#team-members)
-3. [Team Foto](#team-photo)
+3. [Team Photo](#team-photo)
 4. [Main Wiki Index](#main-wiki-index)
 
 ##  Samurai Shodown
