@@ -66,7 +66,7 @@ The game over screen also appears in the case that you get beaten by an enemy be
 
 # HUD Analysis
 
-![]((https://user-images.githubusercontent.com/36154523/53762902-a17a3480-3ec9-11e9-9df5-d387db8eed2a.png)
+![](https://user-images.githubusercontent.com/36154523/53762902-a17a3480-3ec9-11e9-9df5-d387db8eed2a.png)
 
 This is what we can see while fighting:
 
