@@ -142,7 +142,7 @@ The player needs to defeat his oponent in two out of three duels to win the matc
 // Bonus round
 After being defeated a countdown begins, if the looser pushes the start button the match can continue.
 ### Locking swords
-If the characters lock swords th players must push repeatedly the button A, the one wo has ushhed it less times or has pushed it with less frequency will be diarmed. The disarmed player will have to go where his heapon is and get it back pressing the A button, until then the player will have to fight with his bare hands.
+If the characters lock swords the players must push repeatedly the button A, the one who has pushed it less times or has pushed it with less frequency will be disarmed. The disarmed player will have to go where his weapon is and get it back pressing the A button, until then the player will have to fight with his bare hands.
 The sword may shatter during the combat but it will totally restored at the end of the round. 
 
 ![samsho003](https://user-images.githubusercontent.com/47534017/53684134-d3449d00-3d09-11e9-9a56-13920d8e7c18.png)
