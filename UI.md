@@ -72,9 +72,12 @@ This is what we can see while fighting:
 
 * Black Rectangle: It shows the accumulated points that the player has won so far, total score.
 * Pink Rectangle: Yellow bar that represents the HP of the player and opponent. When the HP is really low, it begins to changes the color all time between yellow and red, in order to notice the player that HP is low.
+* Blue Rectangle: It just say the name of the players.
+* Purple Rectangle: It indicates the time left before the game ends auctomatically. When this happens, wins the one that has more HP.
+* Green Rectangle: It Shows the POW that has each player. POW increases whilefighting. When a player has 100% POW, he does more damage, but his defenses are lower. 
+* Yellow Rectangle: It represents the total credits that the player has. When they arribe to 0, he can not continue playing.
+* Brown Rectangle: This indicates the wins that has each player. In this example, the left player does not have a win, whereas the left player has one win as we can see with the rectangle.
 
 
-
-During the game we can see a 99 second countdown indicating the time left before the game ends automatically. There's also a lifespan bar for each player where we can see the life that they have left. We can also see an orange gradient KO symbol in the middle of the screen. Once a player's health start to decrease, the KO symbol starts to blink, alternating the orange gradient and white colors. At the bottom of the screen, we see the energy levels that every player has.
 
 
