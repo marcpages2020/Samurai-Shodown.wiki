@@ -68,6 +68,13 @@ The game over screen also appears in the case that you get beaten by an enemy be
 
 ![](https://user-images.githubusercontent.com/36154523/53762265-ea30ee00-3ec7-11e9-9110-199ca17c229f.png)
 
+This is what we can see while fighting:
+
+* Black Rectangle: It shows the accumulated points that the player has won so far, total score.
+* Pink Rectangle: Yellow bar that represents the HP of the player and opponent. When the HP is really low, it begins to changes the color all time between yellow and red, in order to notice the player that HP is low.
+
+
+
 During the game we can see a 99 second countdown indicating the time left before the game ends automatically. There's also a lifespan bar for each player where we can see the life that they have left. We can also see an orange gradient KO symbol in the middle of the screen. Once a player's health start to decrease, the KO symbol starts to blink, alternating the orange gradient and white colors. At the bottom of the screen, we see the energy levels that every player has.
 
 
