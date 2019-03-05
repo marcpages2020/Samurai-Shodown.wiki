@@ -123,6 +123,13 @@ The aim of the player in Samurai Shodown is to win two rounds out of a maximum o
 
 ## Items
 
+During the duel it is possible that the Edo Express Delivery Man appears without previous notice. He can throw three different kind of items:
+* Power items: This kind of items restore a little amount of life to the player who takes it.
+* Bonus items: This kind of items give some extra score points to the player.
+* Explosives: This kind of item will cause damage to the player. 
+
+![samsho008](https://user-images.githubusercontent.com/47534017/53843758-d5298d00-3fa3-11e9-932b-9d99579c7b55.png)
+
 ## Controls
 The controls for the original version of the game in the Neo Geo consisted in using the D-Pad or the control lever to control the movement of the character, the A,B,C and D buttons to perform attacks and a Start button to let the game begin. 
 
@@ -160,5 +167,8 @@ Every time your character receives damage repeatedly from the enemy the Rage Gau
 
 ![rage_gauge2](https://user-images.githubusercontent.com/47534017/53840411-5f6cf380-3f9a-11e9-9db8-7a4cc4dade20.png)
 
-
-
+### Points 
+During the match points will be scored every time the player hits his rival. Depending on the attack more or less points will be gained. At the end of the match the bonus points will be given, the amount depends on three parameters:
+* Time: The less the time, the bigger amount of points given.
+* Health: The more health remaining, the bigger amount of points given.
+* Attack power: This amount depends on the proportion between the amount of times the player has attacked their enemy and how many times they has been attacked.
