@@ -31,8 +31,8 @@ Although the game it is not based on levels, we can organize it in characters, b
 ## Bonus stages 
 During the game, between duels, bonus stages will appear. In the bonus stages you must slay the dummies will be periodically appearing announced by an arrow, if you cut them you will get some extra points. 
 
-##Difficulty
-
+## Difficulty
+The game is based in 4 different difficulties, EASY, NORMAL, HARD and MVS.
 
 ## Enemies/Bosses
 When talking about the enemies of the game, apart from the final boss, who is Amakusa, we must include all the characters, because during the course of the game the player must fight and kill absolutelly all of them in order to arrive at the end of the game.
@@ -162,5 +162,5 @@ The sword may shatter during the combat but it will totally restored at the end 
 
 Every time your character receives damage from the enemy the Rage Gauge increases. When it gets at its maximum the character's attack and special abilities damage will increase but its resistance to damage will decrease, so if it is attacked its health bar will decrease quicker.
 
-### Bonus stages
+
 
