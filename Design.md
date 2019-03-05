@@ -121,12 +121,6 @@ Although Amakusa is known for being the final boss of the game, he is also playa
 # Gameplay
 The aim of the player in Samurai Shodown is to win two rounds out of a maximum of three to win the game. The game can be played in two modes, solo and multiplayer. In solo mode the player must choose a character and win duels against the other characters of the game untill having defeated them all. In multiplayer mode both players must choose a character and fight in a duel one against the other. 
 
-## Characters
-### Haohmaru 
-//Description
-**Special moves**
-**Cyclone Slash**
-**Crescent Moon Slash**
 ## Items
 
 ## Controls
@@ -162,7 +156,9 @@ The sword may shatter during the combat but it will totally restored at the end 
 
 ### The rage gauge
 
-Every time your character receives damage from the enemy the Rage Gauge increases. When it gets at its maximum the character's attack and special abilities damage will increase but its resistance to damage will decrease, so if it is attacked its health bar will decrease quicker.
+Every time your character receives damage repeatedly from the enemy the Rage Gauge increases. When it gets at its maximum the character will get angry and its skin will get red. In addition its attack and special abilities damage will increase but its resistance to damage will decrease, so if it is attacked its health bar will decrease quicker. 
+
+![rage_gauge2](https://user-images.githubusercontent.com/47534017/53840411-5f6cf380-3f9a-11e9-9db8-7a4cc4dade20.png)
 
 
 
