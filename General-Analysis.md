@@ -82,4 +82,4 @@ SNK is a Japanese video game hardware and software company that was founded in 1
 
 Traditionally, SNK was a videogame developer, publisher and hardware manufacturer but as time was passing it started to work on consoles and PC games. Furthermore, some years ago it developed mobile games.
 
-
+# **Market Positioning**
