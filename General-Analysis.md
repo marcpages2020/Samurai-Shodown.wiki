@@ -4,6 +4,7 @@
 2. [Similar Games](#similar-games)
 3. [Technical Profile](#technical-profile)
 4. [History of the game](#history-of-the-game)
+5. [Market Positioning](#market-positioning)
 
 # **Genre**
 
