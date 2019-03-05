@@ -113,11 +113,19 @@ Although Amakusa is known for being the final boss of the game, he is also playa
 
 # Analysis of each level
 
+## Bonus stages 
+
+During the game, between duels, bonus stages will appear. In the bonus stages you must slay the dummies will be periodically appearing announced by an arrow, if you cut them you will get some extra points. 
+
 # Gameplay
 The aim of the player in Samurai Shodown is to win two rounds out of a maximum of three to win the game. The game can be played in two modes, solo and multiplayer. In solo mode the player must choose a character and win duels against the other characters of the game untill having defeated them all. In multiplayer mode both players must choose a character and fight in a duel one against the other. 
 
 ## Characters
-
+### Haohmaru 
+//Description
+**Special moves**
+**Cyclone Slash**
+**Crescent Moon Slash**
 ## Items
 
 ## Controls
@@ -137,14 +145,23 @@ If the lever is pushed forward twice the character will do the "BAKUFU BLITZ" wh
 * A+B: If you push the A and B buttons you do a powerful attack with your weapon.
 * C+D: If you combine the C and D buttons you do a powerful attack with your legs.
 
-## Rules
+### Rules
 
-### General rules 
 The player needs to defeat his oponent in two out of three duels to win the match. Every duel lasts for a maximum of 99 seconds, if the time ends and none of the characters has died the one with more health wins. In the case three rounds have passed and there is no winner there will be a fourth round. The winner of the match will proceed to the next opponent.
 // Bonus round
 After being defeated a countdown begins, if the looser pushes the start button the match can continue.
+
+## Mechanics 
+
 ### Locking swords
 If the characters lock swords the players must push repeatedly the button A, the one who has pushed it less times or has pushed it with less frequency will be disarmed. The disarmed player will have to go where his weapon is and get it back pressing the A button, until then the player will have to fight with his bare hands.
 The sword may shatter during the combat but it will totally restored at the end of the round. 
 
 ![samsho003](https://user-images.githubusercontent.com/47534017/53684134-d3449d00-3d09-11e9-9a56-13920d8e7c18.png)
+
+### The rage gauge
+
+Every time your character receives damage from the enemy the Rage Gauge increases. When it gets at its maximum the character's attack and special abilities damage will increase but its resistance to damage will decrease, so if it is attacked its health bar will decrease quicker.
+
+### Bonus stages
+
