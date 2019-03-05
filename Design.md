@@ -1,7 +1,7 @@
 ## **Page Index**
 
 1. [Narrative Structure](#narrative-structure)
-2. [Charcters Storyline](#characters-storyline)
+2. [Analysis of each level](#analysis-of-each-level)
    * [Haohmaru](#haohmaru)
    * [Nakoruru](#nakoruru)
    * [Ukyo Tachibana](#ukyo-tachibana)
@@ -15,8 +15,7 @@
    * [Jubei Yagyu](#jubei-yagyu)
    * [Genan Shiranui](#genan-shiranui)
    * [Shiro Tokisada Amakusa](#shiro-tokisada-amakusa)
-3. [Analysis of each level](#analysis-of-each-level)
-4. [Gameplay](#gameplay)
+3. [Gameplay](#gameplay)
 
 # Narrative Structure
 
