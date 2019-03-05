@@ -27,6 +27,7 @@ The plan of Tokisada Amakusa was to use the spiritual force of the stone "Palenq
 
 # Characters Storyline
 Apart from the general story of the game, each warrior has its own story and its own motivation to kill the others and improve.
+
 ## Haohmaru
 Haohmaru is known as the main character of the videogame series, and although it is something relevant, is a character that still appears in all the Samurai Shodown games. He is considered a swordsman with a samurai spirit inside him.
 
@@ -84,25 +85,26 @@ Earthquake is a Texan ninja who trained with the same master as Galford did, Miz
 
 ## Hanzo Hattori
 
-//Descripció 
+This character was the first ninja to be introduced in the franchise of Samurai Shodown. He is the lider and the most powerful ninja of the Iga's clan. During the story of the game he discovers that his son Shinzo is not behaving in a normal waw due to Amakus's possession.  So, he tries to save his son but he only succeds in recovering the body.
 
 ![hanzo](https://user-images.githubusercontent.com/47534017/53681384-4689e700-3ce9-11e9-869d-b96a218e83c3.png)
 
 ## Jubei Yagyu
 
-//Descripció
+Jubei Yagyu is known for being the man who teaches Tokugawa's clan how to fight with a sword, but is also known for being a very good friend of Hanzo Hattori. His aim is to become a ronin, a person without lord whose only purpose is to abandon the strict abnd regulable life to gain personal enlightenment.
 
 ![jubei](https://user-images.githubusercontent.com/47534017/53681423-b8fac700-3ce9-11e9-8f36-8c4061d9d18b.png)
 
 ## Genan Shiranui
 
-//Descripció
+Genen is a member of a clan called Shiranui Clan, which is known for being a clan that follows the "way of darkness" by the "way of evil". So, in order to do this he travels around Japan killing everyone he can. However, while he travel around the world he encounters an unknown ninja female and is slain.
+
 
 ![genan](https://user-images.githubusercontent.com/47534017/53681443-fe1ef900-3ce9-11e9-979f-da9460c275df.png)
 
 ## Shiro Tokisada Amakusa
 
-//Descripció
+Although Amakusa is known for being the final boss of the game, he is also playable character. As we had already explained in the general story of the game, Amakusa is a character who was resurrected by a god called Ambrosia, using the body of one of Hanzo's sons, Shinzo Hattori. His plan was to bring Ambrosia to the mortal world. In the end of the game Hohmaru prebents this to happen by defeating him.
 
 ![amakusa](https://user-images.githubusercontent.com/47534017/53681492-974e0f80-3cea-11e9-8750-f387282eaf3e.png)
 
