@@ -2,6 +2,9 @@
 
 1. [Narrative Structure](#narrative-structure)
 2. [Analysis of each level](#analysis-of-each-level)
+* [Bonus stages](#bonus-stages)
+* [Difficulty](#difficulty)
+* [Enemies/bosses](#enemies/bosses)
    * [Haohmaru](#haohmaru)
    * [Nakoruru](#nakoruru)
    * [Ukyo Tachibana](#ukyo-tachibana)
