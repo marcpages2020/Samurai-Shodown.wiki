@@ -37,6 +37,19 @@ There are some similar fighting games, but the ones that are more alike Samurai 
 ![](https://images.gog.com/afa3762f2882f50d6d9fac5127e7714db86084b9a5b98ed9e57c4ab42c50d907_product_card_v2_mobile_slider_639.jpg)
 ![](https://images.complex.com/complex/image/upload/c_limit,w_680/fl_lossy,pg_1,q_auto/rds0yxfd2dy7ah1ynn3f.jpg)
 
+# **Market Positioning**
+
+https://www.polygon.com/2017/4/10/15223966/the-making-of-samurai-shodown
+http://diehardgamefan.com/2009/03/20/samurai-shodown-anthology-ps2/
+
+
+
+
+
+
+
+
+
 # **Technical Profile**
 
 **Neo Geo System**
@@ -83,4 +96,4 @@ SNK is a Japanese video game hardware and software company that was founded in 1
 
 Traditionally, SNK was a videogame developer, publisher and hardware manufacturer but as time was passing it started to work on consoles and PC games. Furthermore, some years ago it developed mobile games.
 
-# **Market Positioning**
+
