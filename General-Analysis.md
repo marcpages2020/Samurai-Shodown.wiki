@@ -2,9 +2,10 @@
 
 1. [Genre](#genre)
 2. [Similar Games](#similar-games)
-3. [Technical Profile](#technical-profile)
-4. [History of the game](#history-of-the-game)
-5. [Market Positioning](#market-positioning)
+3. [Market Positioning](#market-positioning)
+4. [Technical Profile](#technical-profile)
+5. [History of the game](#history-of-the-game)
+
 
 # **Genre**
 
