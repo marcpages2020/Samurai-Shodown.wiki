@@ -138,7 +138,7 @@ The controls for the original version of the game in the Neo Geo consisted in us
 
 ### Movement 
 If you push the lever forward the character will go forward if you push the lever bacwards the character will move backwards or he will cover himself. If you push the lever up the character will jump and if you push the lever down the character will crouch.
-If the lever is pushed forward twice the character will do the "BAKUFU BLITZ" which is a dash backwards, if the player pushes the lever backwards the character will do the "FLYING RETREAT" which is a dash backwards. 
+If the lever is pushed forward twice the character will do the "BAKUFU BLITZ" which is a dash forward, if the player pushes the lever backward the character will do the "FLYING RETREAT" which is a dash backward. 
 
 ### Buttons
 * A: If you push the A button you attack with your sword. In the case you have lost it you can punch.
