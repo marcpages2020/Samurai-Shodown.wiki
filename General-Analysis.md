@@ -48,10 +48,7 @@ Samurai Shodown was initially launched at 1993. At that time, there was little c
 
 In order to appeal the foreign market and reach users from around the globe, they created not only Japanese characters but foreign ones. Also, the stages were dependent on the characters. For example, they designed a French palace stage for Charlotte, a French knight.
 
-
-
-
-
+At first, the design marketing team was separate from the development team that was in charge of promoting the game. That resulted in making the in-game visuals different from the packaging visuals. However, in later games there was an artist on the development team doing visual design for both in-game and marketing.
 
 # **Technical Profile**
 
