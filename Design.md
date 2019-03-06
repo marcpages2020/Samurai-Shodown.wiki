@@ -28,21 +28,21 @@ The plan of Tokisada Amakusa was to use the spiritual force of the stone "Palenq
 ![amakusa3](https://user-images.githubusercontent.com/47743896/53480778-2b666f80-3a7c-11e9-8793-adc93a41caa6.png)
 
 # Analysis of each level
-Although the game it is not based on levels, we can organize it in characters, because the main thing the player have to do during the game is to defeat a lot of characters, and even though at the beginning you can choose the one you want for being the good one, when the game starts the others automatically become your enemies.
+Although the game is not based on levels, we can organize it in characters, because the main thing the player has to do during the game is to defeat a lot of characters, and even though that at the beginning you can choose the one you want to be the good one, when the game starts the others automatically become your enemies.
 
 ## Bonus stages 
-During the game, between duels, bonus stages will appear. In the bonus stages you must slay the dummies will be periodically appearing announced by an arrow, if you cut them you will get some extra points. 
+During the game, between matches, bonus stages will appear. In the bonus stages you must slay the dummies shich will be periodically appearing announced by an arrow, if you cut them you will get some extra points. 
 
 ## Difficulty
 The game is based in 4 different difficulties, EASY, NORMAL, HARD and MVS.
 
 ## Enemies/Bosses
-When talking about the enemies of the game, apart from the final boss, who is Amakusa, we must include all the characters, because during the course of the game the player must fight and kill absolutelly all of them in order to arrive at the end of the game.
+When talking about the enemies of the game, apart from the final boss, Amakusa, we must include all the characters, because during the course of the game the player must fight and beat absolutelly all of them in order to reach the end of the game.
 
 ### Haohmaru
-Haohmaru is known as the main character of the videogame series, and although it is something relevant, is a character that still appears in all the Samurai Shodown games. He is considered a swordsman with a samurai spirit inside him.
+Haohmaru is known as the main character of the videogame series, and although it is something relevant, he is a character that still appears in all the Samurai Shodown games. He is considered a swordsman with a samurai spirit inside him.
 
-When he was a child, with just 15 years old, and with no experience at all, he challenged Jubei Yagyu to a duel and lost, but because of his confidence and dare Jubei took him to gain proper trainig with a former master swordsman called Nicotine Caffeine. While he was living with him, he met another orphan student that became a very good fried of him and both where supervised by Nicotine. After lots of years of training, Nicotine decided to test them by fighting with a group of other fighters to achive the treasured sword called Fugudoku. So, Haohmaru was the winner and after Genjuro left the place he was rewarded with the sword and continued improving his sword skills challenging warriors around world.
+When he was a child, being just 15 years old, and with no experience at all, he challenged Jubei Yagyu to a duel and lost, but because of his confidence and dare Jubei took him to gain proper training with a former master swordsman called Nicotine Caffeine. While he was living with him, he met another orphan student that became a very good fried of him and both where supervised by Nicotine. After lots of years of training, Nicotine decided to test them by fighting with a group of other fighters to get the treasured sword called Fugudoku. Haohmaru was the winner and after Genjuro left the place, he was rewarded with the sword and continued improving his sword skills challenging warriors around world.
 
 ![haohmaru3](https://user-images.githubusercontent.com/47743896/53488075-8f456400-3a8d-11e9-93bb-ada2b0c60cb0.png)
 
@@ -52,9 +52,9 @@ Nakoruru is a 15 year old girl from Kamui Kotan, Japan. She lives there with her
 ![nakoruru](https://user-images.githubusercontent.com/47534017/53528561-3ce66080-3aea-11e9-8fe3-8bfe18145cd8.png)
 
 ### Ukyo Tachibana
-Ukyo is originally based on the famed swordsman, Sasaki Kojiro, on of Miyamoto Musashi's most famous rivals.
+Ukyo is originally based on the famed swordsman, Sasaki Kojiro, one of Miyamoto Musashi's most famous rivals.
 
-Ukyo is an expert iaijutsu swordsman with tuberculosis. There are tons of women chasing for his affections, but he only has room for his lone confidante, Kei Odagiri. He doesn't wantto develop further feeling for her due to his limited lifespan and her noble status, but continues to fight for her to show his love. He hears news that the ultimate flower resides in Makai and decides to present it to Kei in gratitude. He continues to fight for Kei throughout the series until she marries another man.
+Ukyo is an expert iaijutsu swordsman with tuberculosis. There are tons of women chasing for his affections, but he only has room for his lone confidante, Kei Odagiri. He doesn't want to develop further feeling for her due to his limited lifespan and her noble status, but continues to fight for her to show his love. He hears news that the ultimate flower resides in Makai and decides to present it to Kei in gratitude. He continues to fight for Kei throughout the series until she marries another man.
 
 ![ss_ukyo](https://user-images.githubusercontent.com/30580652/53488118-adab5f80-3a8d-11e9-9951-2b03d4800fce.png)
 
@@ -168,7 +168,7 @@ Every time your character receives damage repeatedly from the enemy the Rage Gau
 ![rage_gauge2](https://user-images.githubusercontent.com/47534017/53840411-5f6cf380-3f9a-11e9-9db8-7a4cc4dade20.png)
 
 ### Points 
-During the match points will be scored every time the player hits his rival. Depending on the attack more or less points will be gained. At the end of the match the bonus points will be given, the amount depends on three parameters:
+During the match, points will be scored every time the player hits his rival. Depending on the attack more or less points will be gained. At the end of the match the bonus points will be given, the amount depends on three parameters:
 * Time: The less the time, the bigger amount of points given.
 * Health: The more health remaining, the bigger amount of points given.
 * Attack power: This amount depends on the proportion between the amount of times the player has attacked their enemy and how many times they has been attacked.
