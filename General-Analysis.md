@@ -42,13 +42,13 @@ There are some similar fighting games, but the ones that are more alike Samurai 
 https://www.polygon.com/2017/4/10/15223966/the-making-of-samurai-shodown
 http://diehardgamefan.com/2009/03/20/samurai-shodown-anthology-ps2/
 
-Samurai Shodown was initially launched at 1993. At that time, there was little competence in the videogames industry as there were not many companies, so they they had a lot of freedom when developing and they were focused in game development rather than market positioning and marketing. Nowadays, companies have a QA division that tweaks the game based on market research and focus group. Unlike what happened in 1993, now dev teams have to take the market research into consideration when finalizing the game.
+Samurai Shodown was initially launched at 1993. At that time, there was little competence in the videogames industry as there were not many companies, so they they had a lot of freedom when developing and they were focused in game development rather than market positioning and marketing. Nowadays, companies have a QA team that checks that everything is ok within the game based on market research. Unlike what happened in 1993, now development teams have to take the market research into consideration when finalizing the game.
 
 ![Tomoki Fukui](https://cdn.vox-cdn.com/thumbor/hbNdKDIBSpoUXU0pX7yGM_rSPig=/0x0:960x960/920x0/filters:focal(0x0:960x960):format(webp):no_upscale()/cdn.vox-cdn.com/uploads/chorus_asset/file/8317669/Fukui.jpg)
 
-In order to appeal the foreign market and reach users from around the globe, they created not only Japanese characters but foreign ones. Also, the stages were dependent on the characters. For example, they designed a French palace stage for Charlotte, a French knight.
+In order to appeal the foreign market and reach users from around the globe, they created not only Japanese characters but foreign ones. Also, the stages were based on the characters. For example, they designed a French palace stage specially for Charlotte because she is a French knight, that way they thought that they would reach a wider audience.
 
-At first, the design marketing team was separate from the development team that was in charge of promoting the game. That resulted in making the in-game visuals different from the packaging visuals. However, in later games there was an artist on the development team doing visual design for both in-game and marketing.
+At first, the design marketing team was separate from the development team that was in charge of promoting the game. That resulted in making the in-game visuals different from the packaging visuals. However, that only happened in the first version (Samurai Shodown I) because in later games there was an artist on the development team doing visual design for both in-game and marketing.
 
 # **Technical Profile**
 
