@@ -39,9 +39,6 @@ There are some similar fighting games, but the ones that are more alike Samurai 
 
 # **Market Positioning**
 
-https://www.polygon.com/2017/4/10/15223966/the-making-of-samurai-shodown
-http://diehardgamefan.com/2009/03/20/samurai-shodown-anthology-ps2/
-
 Samurai Shodown was initially launched at 1993. At that time, there was little competence in the videogames industry as there were not many companies, so they they had a lot of freedom when developing and they were focused in game development rather than market positioning and marketing. Nowadays, companies have a QA team that checks that everything is ok within the game based on market research. Unlike what happened in 1993, now development teams have to take the market research into consideration when finalizing the game.
 
 In order to appeal the foreign market and reach users from around the globe, they created not only Japanese characters but foreign ones. Also, the stages were based on the characters. For example, they designed a French palace stage specially for Charlotte because she is a French knight, that way they thought that they would reach a wider audience.
