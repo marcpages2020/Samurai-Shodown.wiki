@@ -42,6 +42,9 @@ There are some similar fighting games, but the ones that are more alike Samurai 
 https://www.polygon.com/2017/4/10/15223966/the-making-of-samurai-shodown
 http://diehardgamefan.com/2009/03/20/samurai-shodown-anthology-ps2/
 
+Samurai Shodown was initially launched at 1993. At that time, there was little competence in the videogames industry as there were not many companies, so they they had a lot of freedom when developing and they were focused in game development rather than market positioning and marketing. Nowadays, companies have a QA division that tweaks the game based on market research and focus group. Unlike what happened in 1993, now dev teams have to take the market research into consideration when finalizing the game.
+
+![](https://cdn.vox-cdn.com/thumbor/hbNdKDIBSpoUXU0pX7yGM_rSPig=/0x0:960x960/920x0/filters:focal(0x0:960x960):format(webp):no_upscale()/cdn.vox-cdn.com/uploads/chorus_asset/file/8317669/Fukui.jpg) 
 
 
 
