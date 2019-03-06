@@ -4,7 +4,8 @@
 2. [Analysis of each level](#analysis-of-each-level)
 * [Bonus stages](#bonus-stages)
 * [Difficulty](#difficulty)
-* [Enemies/bosses](#enemies/bosses)
+* [Items](#items)
+* [Enemies/Bosses](#enemies/bosses)
    * [Haohmaru](#haohmaru)
    * [Nakoruru](#nakoruru)
    * [Ukyo Tachibana](#ukyo-tachibana)
@@ -34,7 +35,16 @@ Although the game is not based on levels, we can organize it in characters, beca
 During the game, between matches, bonus stages will appear. In the bonus stages you must slay the dummies shich will be periodically appearing announced by an arrow, if you cut them you will get some extra points. 
 
 ## Difficulty
-The game is based in 4 different difficulties, EASY, NORMAL, HARD and MVS.
+The difficulty of the game is merely based on 4 different levels that can be changed by going to the menu of level select and moving the joystick up or down and pressing the A button. This 4 different difficulty levels set the strength of the computer player and are based in EASY, NORMAL, HARD and MVS. The easy level is the simplest one and is for that people who don't want a very challenging game. The normal level is more difficult than the easy one and is perfect for practicing real battle. The hard one is the most difficult level and it is for that people who has spent a lot of time in the minors and the want to challenge theirselves.
+Finally, the arcade level is an intermediate level between NORMAL and HARD based on the settings of the arcade game.
+
+## Items
+During the duel it is possible that the Edo Express Delivery Man appears without previous notice. He can throw three different kind of items:
+* Power items: This kind of items restore a little amount of life to the player who takes it.
+* Bonus items: This kind of items give some extra score points to the player.
+* Explosives: This kind of item will cause damage to the player. 
+
+![samsho008](https://user-images.githubusercontent.com/47534017/53843758-d5298d00-3fa3-11e9-932b-9d99579c7b55.png)
 
 ## Enemies/Bosses
 When talking about the enemies of the game, apart from the final boss, Amakusa, we must include all the characters, because during the course of the game the player must fight and beat absolutelly all of them in order to reach the end of the game.
@@ -120,15 +130,6 @@ Although Amakusa is known for being the final boss of the game, he is also playa
 
 # Gameplay
 The aim of the player in Samurai Shodown is to win two rounds out of a maximum of three to win the game. The game can be played in two modes, solo and multiplayer. In solo mode the player must choose a character and win duels against the other characters of the game untill having defeated them all. In multiplayer mode both players must choose a character and fight in a duel one against the other. 
-
-## Items
-
-During the duel it is possible that the Edo Express Delivery Man appears without previous notice. He can throw three different kind of items:
-* Power items: This kind of items restore a little amount of life to the player who takes it.
-* Bonus items: This kind of items give some extra score points to the player.
-* Explosives: This kind of item will cause damage to the player. 
-
-![samsho008](https://user-images.githubusercontent.com/47534017/53843758-d5298d00-3fa3-11e9-932b-9d99579c7b55.png)
 
 ## Controls
 The controls for the original version of the game in the Neo Geo consisted in using the D-Pad or the control lever to control the movement of the character, the A,B,C and D buttons to perform attacks and a Start button to let the game begin. 
