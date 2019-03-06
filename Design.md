@@ -137,9 +137,9 @@ The controls for the original version of the game in the Neo Geo consisted in us
 ![controls](https://user-images.githubusercontent.com/47534017/53681738-11cc5e80-3cee-11e9-8efb-f28e9e394d6f.png)
 
 ### Movement 
-
 If you push the lever forward the character will go forward if you push the lever bacwards the character will move backwards or he will cover himself. If you push the lever up the character will jump and if you push the lever down the character will crouch.
-If the lever is pushed forward twice the character will do the "BAKUFU BLITZ" which is a dash backwards, if he player pushes the lever backwards the character will do the "FLYING RETREAT" which is a dash backwards. 
+If the lever is pushed forward twice the character will do the "BAKUFU BLITZ" which is a dash backwards, if the player pushes the lever backwards the character will do the "FLYING RETREAT" which is a dash backwards. 
+
 ### Buttons
 * A: If you push the A button you attack with your sword. In the case you have lost it you can punch.
 * B: If you push the B button you can stab with your sword and in the case you have lost your sword you can do a heavy attack with your bare hands.
@@ -147,6 +147,16 @@ If the lever is pushed forward twice the character will do the "BAKUFU BLITZ" wh
 * D: If you push the D button you do a heavy attack with your legs.
 * A+B: If you push the A and B buttons you do a powerful attack with your weapon.
 * C+D: If you combine the C and D buttons you do a powerful attack with your legs.
+
+### Special moves and attacks
+Apart from the normal moves that all the characters can do, each of them have its own arsenal special moves and attacks. This special moves and attacks are called "THE METHODS OF MAYHEM".
+
+| CHARACTER NAME| SPECIAL MOVE OR ATTACK| HOW IS IT DONE| INFORMATION|
+| -----| -----| -----| -----|
+| Genan Shiranui| Poison cloud puff| ![poison cloud puff](https://user-images.githubusercontent.com/47743896/53909219-7f132300-4051-11e9-8795-73c35ee681ed.PNG)| mama
+
+
+
 
 ### Rules
 
