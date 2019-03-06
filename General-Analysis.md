@@ -46,7 +46,7 @@ Samurai Shodown was initially launched at 1993. At that time, there was little c
 
 ![Tomoki Fukui](https://cdn.vox-cdn.com/thumbor/hbNdKDIBSpoUXU0pX7yGM_rSPig=/0x0:960x960/920x0/filters:focal(0x0:960x960):format(webp):no_upscale()/cdn.vox-cdn.com/uploads/chorus_asset/file/8317669/Fukui.jpg)
 
-
+In order to appeal the foreign market and reach users from around the globe, they created not only Japanese characters but foreign ones. Also, the stages were dependent on the characters. For example, they designed a French palace stage for Charlotte, a French knight.
 
 
 
