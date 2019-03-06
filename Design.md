@@ -5,7 +5,7 @@
 * [Bonus stages](#bonus-stages)
 * [Difficulty](#difficulty)
 * [Items](#items)
-* [Enemies/Bosses](#enemies/bosses)
+* [Enemies/bosses](#enemies/bosses)
    * [Haohmaru](#haohmaru)
    * [Nakoruru](#nakoruru)
    * [Ukyo Tachibana](#ukyo-tachibana)
