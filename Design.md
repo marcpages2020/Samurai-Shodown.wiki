@@ -153,11 +153,11 @@ Apart from the normal moves that all the characters can do, each of them have it
 
 | CHARACTER NAME| SPECIAL MOVE OR ATTACK| HOW IS IT DONE| INFORMATION|
 | -----| -----| -----| -----------------------|
-| Genan Shiranui| Poison cloud puff| ![poison cloud puff](https://user-images.githubusercontent.com/47743896/53909219-7f132300-4051-11e9-8795-73c35ee681ed.PNG)| information|
-| Genan Shiranui| Slaughter house tumble| ![captura 1](https://user-images.githubusercontent.com/47743896/53976074-919b6400-4106-11e9-84e0-2fbaa82c0bd6.PNG)| information|
-| Galford| Head strike| ![captura 2](https://user-images.githubusercontent.com/47743896/53976468-649b8100-4107-11e9-9c38-95d3d4e51a79.PNG)| information|
-| Galford| Plasma blade| ![captura 3](https://user-images.githubusercontent.com/47743896/53976574-9c0a2d80-4107-11e9-8c80-c110f525d54a.PNG)| information|
-| Galford| Rush dog| ![captura 4](https://user-images.githubusercontent.com/47743896/53976722-e12e5f80-4107-11e9-9179-abc2e8d18d41.PNG)| information|
+| Genan Shiranui| Poison cloud puff| ![poison cloud puff](https://user-images.githubusercontent.com/47743896/53909219-7f132300-4051-11e9-8795-73c35ee681ed.PNG)| The Poison cloud puff consists on throwing a poisonous gas that hearts the oponents.|
+| Genan Shiranui| Slaughter house tumble| ![captura 1](https://user-images.githubusercontent.com/47743896/53976074-919b6400-4106-11e9-84e0-2fbaa82c0bd6.PNG)| With this special attack Genan has the capacity of surrounding all his body with a fiery energy and trow a roll attack to the oponent.|
+| Galford| Head strike| ![captura 2](https://user-images.githubusercontent.com/47743896/53976468-649b8100-4107-11e9-9c38-95d3d4e51a79.PNG)| Head strike provides Galford use attacks with electricity.|
+| Galford| Plasma blade| ![captura 3](https://user-images.githubusercontent.com/47743896/53976574-9c0a2d80-4107-11e9-8c80-c110f525d54a.PNG)| Plasma blade is the only attack of the game that uses kunai(a type of ninja weapon)|
+| Galford| Rush dog| ![captura 4](https://user-images.githubusercontent.com/47743896/53976722-e12e5f80-4107-11e9-9179-abc2e8d18d41.PNG)| With help of his dog, Puppy, he create a mirror edge and attacks the opponent from both sides.|
 | Haohmaru| Cyclone slash| ![captura 5](https://user-images.githubusercontent.com/47743896/53976864-26eb2800-4108-11e9-8c76-33672d195c0d.PNG)| information|
 | Haohmaru| Crescent moon slash| ![captura 6](https://user-images.githubusercontent.com/47743896/53976980-5f8b0180-4108-11e9-8d9c-9e6c66b07b1b.PNG)| information|
 | Ukyo Tachibana| Snowfall slash| ![captura 7](https://user-images.githubusercontent.com/47743896/53977137-a5e06080-4108-11e9-8262-a6ec324c08a1.PNG)| information|
