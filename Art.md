@@ -14,7 +14,7 @@
     * [Japan Kōka Ukyo Tachibana](#Japan-Kōka-Ukyo-Tachibana)
     * [Japan Mountains of Deva Hanzo Hattori](#Japan-Mountains-of-Deva-Hanzo-Hattori)
     * [Japan Onigami Isle Genan Shiranui](#Japan Onigami Isle Genan Shiranui)
-    * [San Francisco Galford D. Weller](#San-Francisco-Galford-D.-Weller)
+    * [San Francisco Galford D. Weller](#San-Francisco-Galford-D-Weller)
 
 # Mood Analysis and Concept Art
 
