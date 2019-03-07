@@ -20,7 +20,7 @@
    * [Genan Shiranui](#genan-shiranui)
    * [Shiro Tokisada Amakusa](#shiro-tokisada-amakusa)
 3. [Gameplay](#gameplay)
-   * [Controls](#controls)
+* [Controls](#controls)
    * [Movement](#movement)
    * [Buttons](#buttons)
    * [Special moves and attacks](#special-moves-and-attacks)
