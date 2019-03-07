@@ -25,6 +25,11 @@ We couldn't find a Neo-Geo cover that included the back cover, that's why we hav
 ![](https://cloud10.todocoleccion.online/videojuegos-consola-megadrive/tc/2014/01/18/15/41060487.jpg)
 
 ## Game Manual
+The front page of the game manual shows a picture like the cover of Samurai Shodown, and in the next one we can see the contents of the manual.
+![01](https://user-images.githubusercontent.com/30580652/53981397-be557880-4112-11e9-8978-65e00fdf1e1a.PNG)
+![02](https://user-images.githubusercontent.com/30580652/53981403-c01f3c00-4112-11e9-8911-57274072e9f1.PNG)
+
+This page shows the basics of the game, such as fundamental controlers and in-game user interface (Score, life metter, remaining time...).
 
 ![03](https://user-images.githubusercontent.com/30580652/53980893-c234cb00-4111-11e9-9b34-16a3d15f0c29.PNG)
 ![05](https://user-images.githubusercontent.com/30580652/53980925-d7a9f500-4111-11e9-981c-ab62ac641527.PNG)
