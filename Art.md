@@ -6,7 +6,7 @@
 2. [How we did it?](#how-we-did-it)
 3. [Sprites](#sprites)
 4. [Level Art](#level-art)
-    * [China Seian Wan-Fu](#china-ceian-wan-fu)
+    * [China Seian Wan-Fu](#china-seian-wan-fu)
 
 
 # Mood Analysis and Concept Art
