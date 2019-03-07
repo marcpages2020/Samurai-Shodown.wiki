@@ -8,7 +8,8 @@
 4. [Level Art](#level-art)
     * [China Seian Wan-Fu](#china-seian-wan-fu)
     * [France Paris Charlotte Christine de Colde](#France-Paris-Charlotte-Christine-de-Colde)
-
+    * [Japan Edo Kyoshiro Senryo](#Japan-Edo-Kyoshiro-Senryo)
+    * [Japan Hokkaido Nakoruru](#Japan-Hokkaido-Nakoruru)
 
 # Mood Analysis and Concept Art
 
@@ -48,3 +49,5 @@ Throughout the manual we can see concept art about the characters.
 ## China Seian Wan-Fu
 
 ## France Paris Charlotte Christine de Colde
+
+## Japan Edo Kyoshiro Senryo
