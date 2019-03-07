@@ -26,6 +26,7 @@
    * [Special moves and attacks](#special-moves-and-attacks)
    * [Rules](#rules)
 * [Mechanics](#mechanics)
+   * [Locking swords](#locking-swords)
 
 # Narrative Structure
 
