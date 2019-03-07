@@ -1,12 +1,14 @@
 ## **Page Index**
 
 1. [Mood Analysis and Concept Art](#mood-analysis-and-concept-art)
+    * [Covers](#covers)
+    *[Game Manual](#game-manual)
 2. [How we did it?](#how-we-did-it)
 3. [Sprites](#sprites)
 4. [Level Art](#level-art)
 
 
-## Mood Analysis and Concept Art
+# Mood Analysis and Concept Art
 
 Samurai Shodown is a pixel art game. Its artistic appearance reflects the end of the 19th century, the time of samurais. This can be seen in the dress of the characters and their weapons, as they use mainly melee weapons. 
 
@@ -39,4 +41,4 @@ Throughout the manual we can see concept art about the characters.
 ![09](https://user-images.githubusercontent.com/30580652/53981228-6a4a9400-4112-11e9-9811-00e70ab50804.PNG)
 ![10](https://user-images.githubusercontent.com/30580652/53981230-6a4a9400-4112-11e9-873a-a20f0a41dc72.PNG)
 
-## Level Art
+# Level Art
