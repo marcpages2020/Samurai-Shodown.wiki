@@ -4,21 +4,21 @@
 
 | Level | Name | Screenshot |
 | :--- | :--- | :---: |
-| Intro | [Neo Geo Logo](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Game%20Music/Neo%20Geo%20Logo.ogg) | ![samsho011](https://user-images.githubusercontent.com/47534017/53878714-df33a600-400c-11e9-8bc1-06b4e110c7d3.png)|
-| Introduction | Static and Dynamic | ![samsho012](https://user-images.githubusercontent.com/47534017/53879240-3ede8100-400e-11e9-8462-77fe8498ee31.png) |
-|Character selection|Twelve swordsmen|![samsho014](https://user-images.githubusercontent.com/47534017/53880180-a1388100-4010-11e9-8ed6-7f528300cf4f.png)|
-|Map|Wanderings|![samsho015](https://user-images.githubusercontent.com/47534017/53880412-38053d80-4011-11e9-8064-465f797dbfe7.png)|
-| Genan | Ogre | ![samsho013](https://user-images.githubusercontent.com/47534017/53910713-d49cff00-4054-11e9-9d51-02ddf69c5d69.png)|
-| Galford | Tunny | ![samsho011](https://user-images.githubusercontent.com/47534017/53910574-707a3b00-4054-11e9-9ca7-b6dd48f9054d.png)|
-|Haohmaru| Masculine Song-Sun| Photo|
-|Ukyo Tachibana|Masculine Song-Moon|Photo|
-|Charlotte|Foreign Lady| Photo|
-|Tam Tam|Barbarian|Photo|
-|Earthquake|Earth|![samsho016](https://user-images.githubusercontent.com/47534017/53911342-6a855980-4056-11e9-9a4d-80aea32034b9.png)|
-|Nakoruru| Banket of Nature | ![samsho015](https://user-images.githubusercontent.com/47534017/53911162-f6e34c80-4055-11e9-8718-1b8eccb7eb31.png)|
-|Wan-fu|Wan-Fu|Photo|
-|Jubei Yagyu|Bamboo Thicket|Photo|
-|Hanzo Hattori|Shadow|Photo| 
-|Kyoshiro Senryo| Comma-Shaped Bead | ![samsho014](https://user-images.githubusercontent.com/47534017/53910979-7f152200-4055-11e9-9897-22afa4de9ec6.png)|
+| Intro | [Neo Geo Logo](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Songs/Neo%20Geo%20Logo.ogg) | ![samsho011](https://user-images.githubusercontent.com/47534017/53878714-df33a600-400c-11e9-8bc1-06b4e110c7d3.png)|
+| Introduction | [Static and Dynamic](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Songs/Title%2C%20menu%20and%20map/Static%20and%20Dynamic%20(Title).ogg) | ![samsho012](https://user-images.githubusercontent.com/47534017/53879240-3ede8100-400e-11e9-8462-77fe8498ee31.png) |
+|Character selection|[Twelve swordsmen](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Songs/Title%2C%20menu%20and%20map/Twelve%20Swordsmen%20(Player%20Select).ogg)|![samsho014](https://user-images.githubusercontent.com/47534017/53880180-a1388100-4010-11e9-8ed6-7f528300cf4f.png)|
+|Map|[Wanderings](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Songs/Title%2C%20menu%20and%20map/Wanderings%20(Map).ogg)|![samsho015](https://user-images.githubusercontent.com/47534017/53880412-38053d80-4011-11e9-8064-465f797dbfe7.png)|
+| Genan | [Ogre](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Songs/Characters/Ogre%20(Gen-an%20Shiranui).ogg) | ![samsho013](https://user-images.githubusercontent.com/47534017/53910713-d49cff00-4054-11e9-9d51-02ddf69c5d69.png)|
+| Galford | [Tunny](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Songs/Characters/Tunny%20(Galford).ogg) | ![samsho011](https://user-images.githubusercontent.com/47534017/53910574-707a3b00-4054-11e9-9ca7-b6dd48f9054d.png)|
+|Haohmaru| [Masculine Song-Sun](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Songs/Characters/Masculine%20Song%20-Sun-%20(Haohmaru).ogg)| Photo|
+|Ukyo Tachibana|[Masculine Song-Moon](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Songs/Characters/Masculine%20Song%20-Moon-%20(Ukyo%20Tachibana).ogg)|Photo|
+|Charlotte|[Foreign Lady](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Songs/Characters/Foreign%20Lady%20(Charlotte).ogg)| Photo|
+|Tam Tam|[Barbarian](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Songs/Characters/Barbarian%20(Tam%20Tam).ogg)|Photo|
+|Earthquake|[Earth](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Songs/Characters/Earth%20(Earthquake).ogg)|![samsho016](https://user-images.githubusercontent.com/47534017/53911342-6a855980-4056-11e9-9a4d-80aea32034b9.png)|
+|Nakoruru| [Banket of Nature](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Songs/Characters/Banquet%20of%20Nature%20(Nakoruru).ogg) | ![samsho015](https://user-images.githubusercontent.com/47534017/53911162-f6e34c80-4055-11e9-8718-1b8eccb7eb31.png)|
+|Wan-fu|[Wan-Fu](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Songs/Characters/Wan-Fu%20(Wan-Fu).ogg)|Photo|
+|Jubei Yagyu|[Bamboo Thicket](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Songs/Characters/Bamboo%20Thicket%20(Jubei%20Yagyu).ogg)|Photo|
+|Hanzo Hattori|[Shadow](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Songs/Characters/Shadow%20(Hanzo%20Hattori).ogg)|Photo| 
+|Kyoshiro Senryo| [Comma-Shaped Bead](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Songs/Characters/Comma-Shaped%20Bead%20(Kyoshiro%20Senryo).ogg) | ![samsho014](https://user-images.githubusercontent.com/47534017/53910979-7f152200-4055-11e9-9897-22afa4de9ec6.png)|
 
 
