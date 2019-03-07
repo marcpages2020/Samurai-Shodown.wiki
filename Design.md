@@ -20,6 +20,8 @@
    * [Genan Shiranui](#genan-shiranui)
    * [Shiro Tokisada Amakusa](#shiro-tokisada-amakusa)
 3. [Gameplay](#gameplay)
+   * [Controlls](#controlls)
+   * [Movement](#movement)
 
 # Narrative Structure
 
