@@ -23,3 +23,8 @@ We couldn't find a Neo-Geo cover that included the back cover, that's why we hav
 
 ![](https://i.ebayimg.com/images/g/3dwAAOSwU8hY72OX/s-l300.jpg)
 ![](https://cloud10.todocoleccion.online/videojuegos-consola-megadrive/tc/2014/01/18/15/41060487.jpg)
+
+## Game Manual
+![](https://www.gamesdatabase.org/Media/SYSTEM/Arcade/Manual/formated/Samurai_Shodown_-_Samurai_Spirits_-_1993_-_SNK_Corporation.pdf)
+
+
