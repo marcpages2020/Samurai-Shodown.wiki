@@ -151,21 +151,44 @@ If the lever is pushed forward twice the character will do the "BAKUFU BLITZ" wh
 ### Special moves and attacks
 Apart from the normal moves that all the characters can do, each of them have its own arsenal special moves and attacks. This special moves and attacks are called "THE METHODS OF MAYHEM".
 
-| CHARACTER NAME| SPECIAL MOVE OR ATTACK| HOW IS IT DONE| INFORMATION| PLAYING STYLE|
-| -----| -----| -----| -----| -----|
-| Genan Shiranui| Poison cloud puff| ![poison cloud puff](https://user-images.githubusercontent.com/47743896/53909219-7f132300-4051-11e9-8795-73c35ee681ed.PNG)| mama
-| -----| -----| -----| -----| -----|
-| -----| -----| -----| -----| -----|
-| -----| -----| -----| -----| -----|
-| -----| -----| -----| -----| -----|
-| -----| -----| -----| -----| -----|
-| -----| -----| -----| -----| -----|
-| -----| -----| -----| -----| -----|
-| -----| -----| -----| -----| -----|
-| -----| -----| -----| -----| -----|
-| -----| -----| -----| -----| -----|
-| -----| -----| -----| -----| -----|
-| -----| -----| -----| -----| -----|
+| CHARACTER NAME| SPECIAL MOVE OR ATTACK| HOW IS IT DONE| INFORMATION|
+| -----| -----| -----| -----|
+| Genan Shiranui| Poison cloud puff| ![poison cloud puff](https://user-images.githubusercontent.com/47743896/53909219-7f132300-4051-11e9-8795-73c35ee681ed.PNG)| information|
+| Genan Shiranui| Slaughter house tumble| ![captura 1](https://user-images.githubusercontent.com/47743896/53976074-919b6400-4106-11e9-84e0-2fbaa82c0bd6.PNG)| information|
+| Galford| Head strike| ![captura 2](https://user-images.githubusercontent.com/47743896/53976468-649b8100-4107-11e9-9c38-95d3d4e51a79.PNG)| information|
+| Galford| Plasma blade| ![captura 3](https://user-images.githubusercontent.com/47743896/53976574-9c0a2d80-4107-11e9-8c80-c110f525d54a.PNG)| information|
+| Galford| Rush dog| ![captura 4](https://user-images.githubusercontent.com/47743896/53976722-e12e5f80-4107-11e9-9179-abc2e8d18d41.PNG)| information|
+| Haohmaru| Cyclone slash| ![captura 5](https://user-images.githubusercontent.com/47743896/53976864-26eb2800-4108-11e9-8c76-33672d195c0d.PNG)| information|
+| Haohmaru| Crescent moon slash| ![captura 6](https://user-images.githubusercontent.com/47743896/53976980-5f8b0180-4108-11e9-8d9c-9e6c66b07b1b.PNG)| information|
+| Ukyo Tachibana| Snowfall slash| ![captura 7](https://user-images.githubusercontent.com/47743896/53977137-a5e06080-4108-11e9-8262-a6ec324c08a1.PNG)| information|
+| Ukyo Tachibana| Swallow swipe| ![captura 8](https://user-images.githubusercontent.com/47743896/53977225-da541c80-4108-11e9-8af8-97efc6e34c62.PNG)| information|
+| Charlotte| Slash fount| ![captura 9](https://user-images.githubusercontent.com/47743896/53977365-28692000-4109-11e9-8447-aa3ebe18775d.PNG)| information|
+| Charlotte| Power gradation| ![captura 10](https://user-images.githubusercontent.com/47743896/53977438-4fbfed00-4109-11e9-8a56-4db85ceb3368.PNG)| information|
+| Tam Tam| Moora Gaboora| ![captura 11](https://user-images.githubusercontent.com/47743896/53977575-9d3c5a00-4109-11e9-9108-4cb800edbbcb.PNG)| information|
+| Tam Tam| Paguna dios| ![captura 12](https://user-images.githubusercontent.com/47743896/53977633-ba712880-4109-11e9-954d-0788a5eebc6b.PNG)| information|
+| Tam Tam| Paguna Paguna| ![captura 13](https://user-images.githubusercontent.com/47743896/53977690-df659b80-4109-11e9-8749-39656dc5700c.PNG)| information|
+| Earthquake| Fat hound| ![captura 14](https://user-images.githubusercontent.com/47743896/53978080-aaa61400-410a-11e9-8734-111ae2a808e2.PNG)| information|
+| Earthquake| Fat Chainsaw| ![captura 15](https://user-images.githubusercontent.com/47743896/53978194-ec36bf00-410a-11e9-947c-3824e84ecd52.PNG)| information|
+| Earthquake| Triangle jump| ![captura 16](https://user-images.githubusercontent.com/47743896/53978235-040e4300-410b-11e9-87ff-115484932036.PNG)| information|
+| Nakoruru| Annu matsube| ![captura 17](https://user-images.githubusercontent.com/47743896/53978388-5c454500-410b-11e9-96f5-e9292949e802.PNG)| information|
+| Nakoruru| Lela matsube| ![captura 18](https://user-images.githubusercontent.com/47743896/53978423-75e68c80-410b-11e9-8daf-bf35c1889e4c.PNG)| information|
+| Nokoruru| Amube yatoro| ![captura 19](https://user-images.githubusercontent.com/47743896/53978473-97e00f00-410b-11e9-9d95-35adc06cc0a1.PNG)| information|
+| Wan-Fu| Coufucious thunder bomb| ![captura 20](https://user-images.githubusercontent.com/47743896/53979027-ef32af00-410c-11e9-9ae5-619c2b2a69ce.PNG)| information|
+| Wan-Fu| Confucious Whirlwing| ![captura 21](https://user-images.githubusercontent.com/47743896/53979076-14272200-410d-11e9-9355-b9817606283e.PNG)| information|
+| Jubei Yagyu| Tsunami sabre| ![captura 22](https://user-images.githubusercontent.com/47743896/53979183-60726200-410d-11e9-9d4b-8b2d1d34e988.PNG)| information|
+| Jubei Yagyu| Geyser thrust| ![captura 23](https://user-images.githubusercontent.com/47743896/53979229-85ff6b80-410d-11e9-8071-46eefc91a137.PNG)| information|
+| Jubei Yagyu| Sabre thrash| ![captura 24](https://user-images.githubusercontent.com/47743896/53979268-9fa0b300-410d-11e9-9cfa-99ce66c1b669.PNG)| information|
+| Hanzo Hattori| Flying spikeball| ![captura 25](https://user-images.githubusercontent.com/47743896/53979382-f0b0a700-410d-11e9-976e-f247ced2ed65.PNG)| information|
+| Hanzo Hattori| Ninja teleportation jig| ![captura 26](https://user-images.githubusercontent.com/47743896/53979413-13db5680-410e-11e9-8098-01e060b64c0b.PNG)| information|
+| Hanzo Hattori| Shrike dash| ![captura 27](https://user-images.githubusercontent.com/47743896/53979451-2eadcb00-410e-11e9-8631-6175ac64c1bd.PNG)| information|
+| Kyoshiro Senryo| Jumping lion| ![captura 28](https://user-images.githubusercontent.com/47743896/53979569-84827300-410e-11e9-9ac0-a81787953df6.PNG)| information|
+| Kyoshiro Senryo| Kabuki crunch dance| ![captura 29](https://user-images.githubusercontent.com/47743896/53979619-a2e86e80-410e-11e9-8098-5c693fc05e00.PNG)| information|
+| Kyoshiro Senryo| Twirling flame| ![captura 30](https://user-images.githubusercontent.com/47743896/53979661-babff280-410e-11e9-906a-413d2c87180f.PNG)| information|
+ 
+
+
+
+ 
 
 
 
