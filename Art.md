@@ -51,3 +51,5 @@ Throughout the manual we can see concept art about the characters.
 ## France Paris Charlotte Christine de Colde
 
 ## Japan Edo Kyoshiro Senryo
+
+## Japan Hokkaido Nakoruru
