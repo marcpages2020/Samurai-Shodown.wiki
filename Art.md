@@ -13,8 +13,13 @@
     * [Japan Jōkamachi Haohmaru](#Japan-Jōkamachi-Haohmaru)
     * [Japan Kōka Ukyo Tachibana](#Japan-Kōka-Ukyo-Tachibana)
     * [Japan Mountains of Deva Hanzo Hattori](#Japan-Mountains-of-Deva-Hanzo-Hattori)
-    * [Japan Onigami Isle Genan Shiranui](#Japan Onigami Isle Genan Shiranui)
+    * [Japan Onigami Isle Genan Shiranui](#japan-onigami-isle-genan-shiranui)
     * [San Francisco Galford D. Weller](#San-Francisco-Galford-D-Weller)
+    * [Shiro Tokisada Amakusa 1](#Shiro-Tokisada-Amakusa-1)
+    * [Shiro Tokisada Amakusa 2](#Shiro-Tokisada-Amakusa-2)
+    * [Shiro Tokisada Amakusa End](#Shiro-Tokisada-Amakusa-End)
+    * [South America Green Hell Tam Tam](#South-America-Green-Hell-Tam-Tam)
+    * [Texas Earthquake](#Texas-Earthquake)
 
 # Mood Analysis and Concept Art
 
@@ -68,3 +73,13 @@ Throughout the manual we can see concept art about the characters.
 ## Japan Onigami Isle Genan Shiranui
 
 ## San Francisco Galford D. Weller
+
+## Shiro Tokisada Amakusa 1
+
+## Shiro Tokisada Amakusa 2
+
+## Shiro Tokisada Amakusa End
+
+## South America Green Hell Tam Tam
+
+## Texas Earthquake
