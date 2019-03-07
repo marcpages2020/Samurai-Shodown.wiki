@@ -8,7 +8,7 @@
 
 ## Mood Analysis and Concept Art
 
-Samurai Shodown is a pixel art game. His art reproduces the end of the 19th century, the time of samurais. This can be seen in the dress of the characters and their weapons, as they use mainly melee weapons. 
+Samurai Shodown is a pixel art game. Its artistic appearance reflects the end of the 19th century, the time of samurais. This can be seen in the dress of the characters and their weapons, as they use mainly melee weapons. 
 
 In 1994, they published "Samurai Shodown: The Motion Picture", a 1h length anime movie based in the game. 
 
