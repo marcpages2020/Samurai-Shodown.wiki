@@ -18,5 +18,6 @@ These pictures are the cover for the Neo-Geo console. The first ones are in engl
 ![](https://www.mobygames.com/images/covers/l/236107-samurai-shodown-neo-geo-cd-front-cover.jpg)
 
 We couldn't find a Neo-Geo cover that included the back part, that's why we have added this Genesis and Mega Drive Samurai Shodown's cover.
+
 ![](https://i.ebayimg.com/images/g/3dwAAOSwU8hY72OX/s-l300.jpg)
 ![](https://cloud10.todocoleccion.online/videojuegos-consola-megadrive/tc/2014/01/18/15/41060487.jpg)
