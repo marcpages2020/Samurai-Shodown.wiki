@@ -152,7 +152,7 @@ If the lever is pushed forward twice the character will do the "BAKUFU BLITZ" wh
 Apart from the normal moves that all the characters can do, each of them have its own arsenal special moves and attacks. This special moves and attacks are called "THE METHODS OF MAYHEM".
 
 | CHARACTER NAME| SPECIAL MOVE OR ATTACK| HOW IS IT DONE| INFORMATION|
-| -----| -----| -----| -----|
+| -----| -----| -----| -----------------------|
 | Genan Shiranui| Poison cloud puff| ![poison cloud puff](https://user-images.githubusercontent.com/47743896/53909219-7f132300-4051-11e9-8795-73c35ee681ed.PNG)| information|
 | Genan Shiranui| Slaughter house tumble| ![captura 1](https://user-images.githubusercontent.com/47743896/53976074-919b6400-4106-11e9-84e0-2fbaa82c0bd6.PNG)| information|
 | Galford| Head strike| ![captura 2](https://user-images.githubusercontent.com/47743896/53976468-649b8100-4107-11e9-9c38-95d3d4e51a79.PNG)| information|
