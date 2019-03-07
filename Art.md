@@ -9,7 +9,8 @@
 ## Mood Analysis and Concept Art
 
 Samurai Shodown is a pixel art game. His art reproduces the end of the 19th century, the time of samurais. This can be seen in the dress of the characters and their weapons, as they use mainly melee weapons. 
-In 1994, they published "Samurai Shodown: The movie", a 1h length movie based in the game. 
+
+In 1994, they published "Samurai Shodown: The Motion Picture", a 1h length anime movie based in the game. 
 
 ### Covers
 These pictures are the cover for the Neo-Geo console. The first ones are in english and the third one is in japanese. At the front of the cover we can see Hahmaru, the main character of the game, with his sword.
