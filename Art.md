@@ -7,6 +7,7 @@
 3. [Sprites](#sprites)
 4. [Level Art](#level-art)
     * [China Seian Wan-Fu](#china-seian-wan-fu)
+    * [France Paris Charlotte Christine de Colde](#France-Paris-Charlotte-Christine-de-Colde)
 
 
 # Mood Analysis and Concept Art
@@ -46,3 +47,4 @@ Throughout the manual we can see concept art about the characters.
 
 ## China Seian Wan-Fu
 
+## France Paris Charlotte Christine de Colde
