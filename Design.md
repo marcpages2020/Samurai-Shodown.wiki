@@ -23,6 +23,7 @@
    * [Controls](#controls)
    * [Movement](#movement)
    * [Buttons](#buttons)
+   * [Special moves and attacks](#special-moves-and-attacks)
 
 # Narrative Structure
 
