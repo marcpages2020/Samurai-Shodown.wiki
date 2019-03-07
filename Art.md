@@ -7,3 +7,5 @@
 
 
 ## Mood Analysis and Concept Art
+
+![](https://upload.wikimedia.org/wikipedia/en/thumb/7/70/Samurai_Shodown_cover.jpg/220px-Samurai_Shodown_cover.jpg)
