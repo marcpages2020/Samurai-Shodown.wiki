@@ -10,6 +10,11 @@
     * [France Paris Charlotte Christine de Colde](#France-Paris-Charlotte-Christine-de-Colde)
     * [Japan Edo Kyoshiro Senryo](#Japan-Edo-Kyoshiro-Senryo)
     * [Japan Hokkaido Nakoruru](#Japan-Hokkaido-Nakoruru)
+    * [Japan Jōkamachi Haohmaru](#Japan-Jōkamachi-Haohmaru)
+    * [Japan Kōka Ukyo Tachibana](#Japan-Kōka-Ukyo-Tachibana)
+    * [Japan Mountains of Deva Hanzo Hattori](#Japan-Mountains-of-Deva-Hanzo-Hattori)
+    * [Japan Onigami Isle Genan Shiranui](#Japan Onigami Isle Genan Shiranui)
+    * [San Francisco Galford D. Weller](#San-Francisco-Galford-D.-Weller)
 
 # Mood Analysis and Concept Art
 
@@ -53,3 +58,13 @@ Throughout the manual we can see concept art about the characters.
 ## Japan Edo Kyoshiro Senryo
 
 ## Japan Hokkaido Nakoruru
+
+## Japan Jōkamachi Haohmaru
+
+## Japan Kōka Ukyo Tachibana
+
+## Japan Mountains of Deva Hanzo Hattori
+
+## Japan Onigami Isle Genan Shiranui
+
+## San Francisco Galford D. Weller
