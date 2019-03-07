@@ -27,6 +27,8 @@
    * [Rules](#rules)
 * [Mechanics](#mechanics)
    * [Locking swords](#locking-swords)
+   * [The rage gauge](#the-rage-gauge)
+   * [Points](#Points)
 
 # Narrative Structure
 
