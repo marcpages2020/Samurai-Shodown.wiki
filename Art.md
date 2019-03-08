@@ -32,10 +32,6 @@ These pictures are the cover for the Neo-Geo console. The first ones are in engl
 
 ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Art/127559-samurai-shodown-ii-neo-geo-cd-back-cover.jpg)
 
-We couldn't find a Neo-Geo cover that included the back cover, that's why we have added this Genesis and Mega Drive Samurai Shodown's cover.
-
-![](https://i.ebayimg.com/images/g/3dwAAOSwU8hY72OX/s-l300.jpg)
-![](https://cloud10.todocoleccion.online/videojuegos-consola-megadrive/tc/2014/01/18/15/41060487.jpg)
 
 ## Game Manual
 The front page of the game manual shows a picture like the cover of Samurai Shodown, and in the next one we can see the contents of the manual.
