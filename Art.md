@@ -28,7 +28,7 @@ Samurai Shodown is a pixel art game. Its artistic appearance reflects the end of
 In 1994, they published "Samurai Shodown: The Motion Picture", a 1h length anime movie based in the game. 
 
 ### Covers
-This picture is the cover for the Neo-Geo console. It's the english version. At the front of the cover we can see Haohmaru, the main character of the game, with his sword.
+This picture is the cover for the Neo-Geo console. It's the english version. At the front of the cover we can see Haohmaru, the main character of the game, with his sword. At the back cover, we can see some characters from the game as well as some in-game screenshots where we see four different level scenarios.
 
 ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Art/127559-samurai-shodown-ii-neo-geo-cd-back-cover.jpg)
 
