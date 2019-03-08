@@ -23,7 +23,9 @@
 
 # Mood Analysis and Concept Art
 
-Samurai Shodown is a pixel art game. Its artistic appearance reflects the end of the 19th century, the time of samurais. This can be seen in the dress of the characters and their weapons, as they use mainly melee weapons. 
+Samurai Shodown is a pixel art game, being the main character (Haohmaru) a strong samurai. Its artistic appearance reflects the end of the 19th century, the time of samurais. This can be seen in the dress of the characters and their weapons, as they use mainly melee weapons. 
+
+In general, the levels are similar to each other, being mostly of them coumpounded by colourful scenarios. However, there are also somo levels that pretend to be darker, such as Japan Onigami Isle Genan Shiranui or Japan Kōka Ukyo Tachibana, which can be seen below on this page.
 
 In 1994, they published "Samurai Shodown: The Motion Picture", a 1h length anime movie based in the game. 
 
