@@ -63,6 +63,8 @@ Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets
 
 INFO
 
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/France%20Paris%20Charlotte%20Christine%20de%20Colde) to see this stage.
+
 ![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-France-Paris-Charlotte-Christine-de-Colde-Stage-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
 
 ## Japan Edo Kyoshiro Senryo
