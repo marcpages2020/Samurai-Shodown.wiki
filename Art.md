@@ -30,8 +30,7 @@ In 1994, they published "Samurai Shodown: The Motion Picture", a 1h length anime
 ### Covers
 These pictures are the cover for the Neo-Geo console. The first ones are in english and the third one is in japanese. At the front of the cover we can see Hahmaru, the main character of the game, with his sword.
 
-![](https://upload.wikimedia.org/wikipedia/en/thumb/7/70/Samurai_Shodown_cover.jpg/220px-Samurai_Shodown_cover.jpg)
-
+![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Art/127559-samurai-shodown-ii-neo-geo-cd-back-cover.jpg)
 
 We couldn't find a Neo-Geo cover that included the back cover, that's why we have added this Genesis and Mega Drive Samurai Shodown's cover.
 
