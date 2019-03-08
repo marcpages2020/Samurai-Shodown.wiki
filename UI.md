@@ -55,7 +55,7 @@ Now, it's time for the battle: En garde, duel 1, begin!
 
 ![](https://2.bp.blogspot.com/-nesyudwwywA/XHerBj1sKxI/AAAAAAAAB6o/INeRoaxvS2s7PxYBWK0qjtxRZeaGH4qEgCLcBGAs/s1600/samsho018.png)
 
-After each round, appears the points gained during that round.
+After each round, the points gained during that round show up on screen.
 
 ![](https://1.bp.blogspot.com/-KApxksiDIX4/XHersjGfUhI/AAAAAAAAB60/xGe6YTaFYtMkRTZQWvOXRpsjwenpf4AzwCLcBGAs/s1600/samsho019.png)
 
