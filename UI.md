@@ -59,10 +59,23 @@ After each round, the points gained during that round show up on screen.
 
 ![](https://1.bp.blogspot.com/-KApxksiDIX4/XHersjGfUhI/AAAAAAAAB60/xGe6YTaFYtMkRTZQWvOXRpsjwenpf4AzwCLcBGAs/s1600/samsho019.png)
 
-Once you beat all the enemies and the final boss, all the credits appear on screen and finally the Game Over screen ends the game. 
+If you get beaten (losing 2 rounds), it appears this screen.
 
-# FOTO
-The game over screen also appears in the case you get beaten by an enemy before ending the game.
+![](https://user-images.githubusercontent.com/36154523/54024342-d1f6f280-4197-11e9-84af-ad9cefc761cd.png)
+
+If you do not have more credits, you can not continue so Game Over.
+
+![](https://user-images.githubusercontent.com/36154523/54024400-ff43a080-4197-11e9-83a1-46df2c4c7d9d.png)
+
+But, if you have more credits and you use them, you go again to the character selection.
+
+![](https://user-images.githubusercontent.com/36154523/54024502-36b24d00-4198-11e9-926a-919390468a7b.png)
+
+Once you have selected the character, you have to beat the one that has beaten you before.
+
+![](https://user-images.githubusercontent.com/36154523/54024541-55184880-4198-11e9-862b-5c63203fa844.png)
+
+Once you beat all the enemies and the final boss, all the credits appear on screen and finally the Game Over screen ends the game. 
 
 # FOTO
 
