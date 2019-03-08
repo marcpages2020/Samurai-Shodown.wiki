@@ -21,4 +21,6 @@
 |Hanzo Hattori|[Shadow](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Songs/Characters/Shadow%20(Hanzo%20Hattori).ogg)|![](https://user-images.githubusercontent.com/36154523/54025555-28196500-419b-11e9-8316-e24b6b95df96.png)| 
 |Kyoshiro Senryo| [Comma-Shaped Bead](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Songs/Characters/Comma-Shaped%20Bead%20(Kyoshiro%20Senryo).ogg) | ![samsho014](https://user-images.githubusercontent.com/47534017/53910979-7f152200-4055-11e9-9897-22afa4de9ec6.png)|
 
+#FX
+
 
