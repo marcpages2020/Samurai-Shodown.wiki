@@ -18,7 +18,7 @@
 |Nakoruru| [Banket of Nature](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Songs/Characters/Banquet%20of%20Nature%20(Nakoruru).ogg) | ![samsho015](https://user-images.githubusercontent.com/47534017/53911162-f6e34c80-4055-11e9-8718-1b8eccb7eb31.png)|
 |Wan-fu|[Wan-Fu](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Songs/Characters/Wan-Fu%20(Wan-Fu).ogg)|![](https://user-images.githubusercontent.com/36154523/54025150-f05ded80-4199-11e9-92e7-599b9be72d36.png)|
 |Jubei Yagyu|[Bamboo Thicket](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Songs/Characters/Bamboo%20Thicket%20(Jubei%20Yagyu).ogg)|![](https://user-images.githubusercontent.com/36154523/54025350-8d208b00-419a-11e9-9a82-e49dc0ba7caf.png)|
-|Hanzo Hattori|[Shadow](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Songs/Characters/Shadow%20(Hanzo%20Hattori).ogg)|Photo| 
+|Hanzo Hattori|[Shadow](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Songs/Characters/Shadow%20(Hanzo%20Hattori).ogg)|![](https://user-images.githubusercontent.com/36154523/54025555-28196500-419b-11e9-8316-e24b6b95df96.png)| 
 |Kyoshiro Senryo| [Comma-Shaped Bead](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Songs/Characters/Comma-Shaped%20Bead%20(Kyoshiro%20Senryo).ogg) | ![samsho014](https://user-images.githubusercontent.com/47534017/53910979-7f152200-4055-11e9-9897-22afa4de9ec6.png)|
 
 
