@@ -63,7 +63,7 @@ Haohmaru is known as the main character of the videogame series, and although it
 
 When he was a child, being just 15 years old, and with no experience at all, he challenged Jubei Yagyu to a duel and lost, but because of his confidence and dare Jubei took him to gain proper training with a former master swordsman called Nicotine Caffeine. While he was living with him, he met another orphan student that became a very good fried of him and both where supervised by Nicotine. After lots of years of training, Nicotine decided to test them by fighting with a group of other fighters to get the treasured sword called Fugudoku. Haohmaru was the winner and after Genjuro left the place, he was rewarded with the sword and continued improving his sword skills challenging warriors around world.
 
-####Fighting style
+#### Fighting style
 The fighting style of this player consists on a mix of agile sword play and power created with the sword that can create projectiles to throw it to the opponent.
 
 ![haohmaru3](https://user-images.githubusercontent.com/47743896/53488075-8f456400-3a8d-11e9-93bb-ada2b0c60cb0.png)
@@ -71,7 +71,7 @@ The fighting style of this player consists on a mix of agile sword play and powe
 ### Nakoruru
 Nakoruru is a 15 year old girl from Kamui Kotan, Japan. She lives there with her grandparents and her sister Rimururu until one day Mamahaha flies in holding her father's sword, then she decides to abandon the forest to go find her father sensing that he might be in danger. When she reaches Hinowa she tells Gaoh that he is hurting the planet with his war. Then Gaoh says that many people's death is implied in the creation of a new country. Gaoh is defeated by Yoshitora Tokugawa and the goddess Kamui appears before Nakoruru and tells offers her to be her successor because her father was the last Ainu warrior and he had been killed. She asks what would happen if she denied to be an Ainu warrior and Kamui tells her that another maiden will be chosen. Nakoruru is afraid of the possibility of Rimururu being chosen as a warrior and accepts to become a Kamui Warrior.  
 
-##Fighting style
+#### Fighting style
 This warrior is known for fighting with a kodachi, which is a  type of Japanese weapon, and of course with a hawk called Mamahaha. Due to his short  weapon range, this player is one of the quickest players of the game when talcking about punishing the opponents.
 
 ![nakoruru](https://user-images.githubusercontent.com/47534017/53528561-3ce66080-3aea-11e9-8fe3-8bfe18145cd8.png)
@@ -81,7 +81,7 @@ Ukyo is originally based on the famed swordsman, Sasaki Kojiro, one of Miyamoto 
 
 Ukyo is an expert iaijutsu swordsman with tuberculosis. There are tons of women chasing for his affections, but he only has room for his lone confidante, Kei Odagiri. He doesn't want to develop further feeling for her due to his limited lifespan and her noble status, but continues to fight for her to show his love. He hears news that the ultimate flower resides in Makai and decides to present it to Kei in gratitude. He continues to fight for Kei throughout the series until she marries another man.
 
-####Fighting style
+#### Fighting style
 Ukyo is considered a relatively defensive warrior due to his quick sword trikes focused on battojutsu and iaijutsu, which are martial arts disciplines from Japan.
 
 ![ss_ukyo](https://user-images.githubusercontent.com/30580652/53488118-adab5f80-3a8d-11e9-9951-2b03d4800fce.png)
@@ -90,7 +90,7 @@ Ukyo is considered a relatively defensive warrior due to his quick sword trikes 
 Wan-fu is one of the only characters that has a joke ending, because he breaks the fourth wall and admits that there is no ending to his story. 
 He is from China and belongs to a very powerfull family that work as a general in the Qing Dynasty. Wan-fu's aim is to unify China by recruiting all the warriors that are gathering in Japan. After Amakusa's defeat, a prophet appears and inform him about the existance of the "Seed of Destruction" which allow the person who have it to control the whole world. So, now the dream of Wan-fu of unifying China is not only a dream, it is something that can become real.
 
-####Fighting style
+#### Fighting style
 Wan-Fu  is a relatively big warrior, not very fast and fights with a known Chinese weapon called dao.
 
 ![wan-fu2](https://user-images.githubusercontent.com/47743896/53489084-77231400-3a90-11e9-8c15-bb9086d52e5c.png)
@@ -99,7 +99,7 @@ Wan-Fu  is a relatively big warrior, not very fast and fights with a known Chine
 Tam Tam is the greatest warrior of his village, Green Hell. The mask he wears gives him divine powers he can use to fight fiercely against his enemies. 
 One day the elders tell him that the sacred artifact of the village, the Palenke Stone has been stolen what makes him start a journey to get it back. 
 
-####Fighting style
+#### Fighting style
 Tam Tam is a player that rearely stands up during a battle, because he always stays in a crouched way. His fighting abillities are basically his long limbs and his scimitar(backsword). So, he is a player who is based in fast and long distance attacks.
 
 ![tam tam](https://user-images.githubusercontent.com/47534017/53488836-be5cd500-3a8f-11e9-8a20-073d44d89e33.png)
@@ -109,7 +109,7 @@ She is a minor french noble who prefers the company of commoners. She is a proud
 She has four powers: Multiple attacks, energy projectile, sense and energy attacks.
 Common with most fencers, most of her slashing attacks revolve around stabbing from a distance, avoiding body contact as much as possible. Her most powerful strike is a three-point slash, forming a triangle when completely drawn.
 
-####Fighting style
+#### Fighting style
 Charlotte is considered a very good fencer and, as well as Tam Tam, her abilities are based in long distance attacks, avoiding body contact as much as possible.
 
 ![descarga](https://user-images.githubusercontent.com/30580652/53488580-09c2b380-3a8f-11e9-9252-ada72372041c.png)
@@ -117,7 +117,7 @@ Charlotte is considered a very good fencer and, as well as Tam Tam, her abilitie
 ### Galford
 Son of a kind sheriff who was shot by a criminal while covering Galford with his body, he dedicates his life to acomplish his father's last wish: to become strong. He took the bullet which ended his father's life and carried it with him and left his home to become a sailor. He heared about the ninjas and decided to learn more about them. While learning his ninjato, Justice Blade, he fuses the bullet that killed his father into the metal and carved the names of their relatives on his blade. 
 
-####Fighting style
+#### Fighting style
 Galford is a very similar warrior of Hanzo, because both of them use the capacity of confusing their enemies by the use of teletransportation, illusions, and surprise piledriving. His main difference of Hanzo is that he has a dog called Puppy, with whom he can do some special attacks.
 
 ![galford](https://user-images.githubusercontent.com/47534017/53497521-a2176300-3aa4-11e9-9cfe-bfdf78f75037.png)
@@ -126,7 +126,7 @@ Galford is a very similar warrior of Hanzo, because both of them use the capacit
 
 Kyoshiro is a master of kabuki, a classical japanese dance-drama, and he uses his artistic skills to perform a singular style of fighting. He is the son of the Kabuki legend, Nao Itsu Oba, who he is trying to surpass. He travels across many places trying to spread his art, try to improve it and teach the citizens of the world the joy of Kabuki.  
 
-###Fighting style
+#### Fighting style
 The fighting style of Kyoshiro is based in a spear and fans, which are his main weapons. His style is based in long distance attacks and when the opponent is not aware he use the power of his special attacks and his spear hits.
 
 ![kyoshiro](https://user-images.githubusercontent.com/47534017/53529326-89cb3680-3aec-11e9-88ed-8fe54aedb33c.png)
@@ -135,7 +135,7 @@ The fighting style of Kyoshiro is based in a spear and fans, which are his main 
 
 Earthquake is a Texan ninja who trained with the same master as Galford did, Mizuki. due to his great ninja abilities, his speed and his weight he is a very dangerous warrior. He founded his own bandit gang and now dedicates to pillage the treasures of the world. 
 
-####Fighting style
+#### Fighting style
 The main advantage of Earthquake's style is that he uses a lot the incredible reach of his kusarigama, which is a tipical Japanese weapon. On the one hand, his attacks are not very fast and he is a very tall warrior, so this makes him an easy target if he mises the attack. In the other side, his attacks are extremely powerfull, so that the slowlyness is not that much important.
 
 ![ss_earthquake](https://user-images.githubusercontent.com/47534017/53681380-36720780-3ce9-11e9-9240-7d27dd0fd201.png)
@@ -144,7 +144,7 @@ The main advantage of Earthquake's style is that he uses a lot the incredible re
 
 This character was the first ninja to be introduced in the franchise of Samurai Shodown. He is the lider and the most powerful ninja of the Iga's clan. During the story of the game he discovers that his son Shinzo is not behaving in a normal waw due to Amakus's possession.  So, he tries to save his son but he only succeds in recovering the body.
 
-####Fighting style
+#### Fighting style
 The fighting style of Hanzo is focused on the mystical properties of ninjutsu instead of the fighting techniques. He also possesses the ability to teleport and trick their opponents.
 
 ![hanzo](https://user-images.githubusercontent.com/47534017/53681384-4689e700-3ce9-11e9-869d-b96a218e83c3.png)
@@ -153,7 +153,7 @@ The fighting style of Hanzo is focused on the mystical properties of ninjutsu in
 
 Jubei Yagyu is known for being the man who teaches Tokugawa's clan how to fight with a sword, but is also known for being a very good friend of Hanzo Hattori. His aim is to become a ronin, a person without lord whose only purpose is to abandon the strict abnd regulable life to gain personal enlightenment.
 
-####Fighting style
+#### Fighting style
 Jubei Yagyu fights basically with a katana plus wakizashi set, and although the attacks are not very fast, they are very powerfull.
 
 ![jubei](https://user-images.githubusercontent.com/47534017/53681423-b8fac700-3ce9-11e9-8f36-8c4061d9d18b.png)
@@ -162,7 +162,7 @@ Jubei Yagyu fights basically with a katana plus wakizashi set, and although the 
 
 Genen is a member of a clan called Shiranui Clan, which is known for being a clan that follows the "way of darkness" by the "way of evil". So, in order to do this he travels around Japan killing everyone he can. However, while he travel around the world he encounters an unknown ninja female and is slain.
 
-####Fighting style
+#### Fighting style
 genan fights with a claw, which can also be extended with a hidden chain and he can also throw gas poisons that affects the opponents. Apart from that, something that really characterize him are his powerfull kicks.
 
 ![genan](https://user-images.githubusercontent.com/47534017/53681443-fe1ef900-3ce9-11e9-979f-da9460c275df.png)
@@ -171,7 +171,7 @@ genan fights with a claw, which can also be extended with a hidden chain and he 
 
 Although Amakusa is known for being the final boss of the game, he is also playable character. As we had already explained in the general story of the game, Amakusa is a character who was resurrected by a god called Ambrosia, using the body of one of Hanzo's sons, Shinzo Hattori. His plan was to bring Ambrosia to the mortal world. In the end of the game Hohmaru prebents this to happen by defeating him.
 
-####Fighting style
+#### Fighting style
 Amakusa's main item is a levitating gem able to hit his opponents from nearly any distance. Apart from that, he also has the ability to hit with his hands that are also very powerfull.
 
 ![amakusa](https://user-images.githubusercontent.com/47534017/53681492-974e0f80-3cea-11e9-8750-f387282eaf3e.png)
