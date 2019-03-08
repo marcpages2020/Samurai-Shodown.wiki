@@ -59,26 +59,78 @@ INFO
 
 ## France Paris Charlotte Christine de Colde
 
+INFO
+
+![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-France-Paris-Charlotte-Christine-de-Colde-Stage-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
+
 ## Japan Edo Kyoshiro Senryo
+
+INFO
+
+![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-Japan-Edo-Kyoshiro-Senryo-Stage-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
 
 ## Japan Hokkaido Nakoruru
 
+INFO
+
+![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-Japan-Hokkaido-Nakoruru-Stage-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
+
 ## Japan Jōkamachi Haohmaru
+
+INFO
+
+![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-Japan-J%C5%8Dkamachi-Haohmaru-Stage-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
 
 ## Japan Kōka Ukyo Tachibana
 
+INFO
+
+![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-Japan-K%C5%8Dka-Ukyo-Tachibana-Stage-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
+
 ## Japan Mountains of Deva Hanzo Hattori
+
+INFO
+
+![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-Japan-Mountains-of-Deva-Hanzo-Hattori-Stage-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
 
 ## Japan Onigami Isle Genan Shiranui
 
+INFO
+
+![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-Japan-Onigami-Isle-Genan-Shiranui-Stage-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
+
 ## San Francisco Galford D. Weller
+
+INFO
+
+![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-USA-San-Francisco-Galford-D.-Weller-Stage-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
 
 ## Shiro Tokisada Amakusa 1
 
+INFO
+
+![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-Shiro-Tokisada-Amakusa-Stage-1-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
+
 ## Shiro Tokisada Amakusa 2
+
+INFO
+
+![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-Shiro-Tokisada-Amakusa-Stage-2-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
 
 ## Shiro Tokisada Amakusa End
 
+INFO
+
+![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-Shiro-Tokisada-Amakusa-Stage-3-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
+
 ## South America Green Hell Tam Tam
 
+INFO
+
+![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-South-America-Green-Hell-Tam-Tam-Stage-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
+
 ## Texas Earthquake
+
+INFO
+
+![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-USA-Spanish-Texas-Earthquake-Stage-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
