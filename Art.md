@@ -40,6 +40,7 @@ We couldn't find a Neo-Geo cover that included the back cover, that's why we hav
 
 ## Game Manual
 The front page of the game manual shows a picture like the cover of Samurai Shodown, and in the next one we can see the contents of the manual.
+
 ![01](https://user-images.githubusercontent.com/30580652/53981397-be557880-4112-11e9-8978-65e00fdf1e1a.PNG)
 ![02](https://user-images.githubusercontent.com/30580652/53981403-c01f3c00-4112-11e9-8911-57274072e9f1.PNG)
 
