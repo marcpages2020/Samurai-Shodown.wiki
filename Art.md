@@ -71,7 +71,7 @@ Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets
 
 INFO
 
-Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/France%20Paris%20Charlotte%20Christine%20de%20Colde) to see this stage.
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/Japan%20Edo%20Kyoshiro%20Senryo) to see this stage.
 
 ![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-Japan-Edo-Kyoshiro-Senryo-Stage-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
 
@@ -79,11 +79,15 @@ Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets
 
 INFO
 
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/Japan%20Hokkaido%20Nakoruru) to see this stage.
+
 ![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-Japan-Hokkaido-Nakoruru-Stage-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
 
 ## Japan Jōkamachi Haohmaru
 
 INFO
+
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/Japan%20J%C5%8Dkamachi%20Haohmaru) to see this stage.
 
 ![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-Japan-J%C5%8Dkamachi-Haohmaru-Stage-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
 
@@ -91,11 +95,15 @@ INFO
 
 INFO
 
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/Japan%20K%C5%8Dka%20Ukyo%20Tachibana) to see this stage.
+
 ![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-Japan-K%C5%8Dka-Ukyo-Tachibana-Stage-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
 
 ## Japan Mountains of Deva Hanzo Hattori
 
 INFO
+
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/Japan%20Mountains%20of%20Deva%20Hanzo%20Hattori) to see this stage.
 
 ![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-Japan-Mountains-of-Deva-Hanzo-Hattori-Stage-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
 
@@ -103,11 +111,15 @@ INFO
 
 INFO
 
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/Japan%20Onigami%20Isle%20Genan%20Shiranui) to see this stage.
+
 ![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-Japan-Onigami-Isle-Genan-Shiranui-Stage-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
 
 ## San Francisco Galford D. Weller
 
 INFO
+
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/San%20Francisco%20Galford%20D.%20Weller) to see this stage.
 
 ![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-USA-San-Francisco-Galford-D.-Weller-Stage-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
 
@@ -115,11 +127,15 @@ INFO
 
 INFO
 
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/Shiro%20Tokisada%20Amakusa%20Stage%201) to see this stage.
+
 ![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-Shiro-Tokisada-Amakusa-Stage-1-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
 
 ## Shiro Tokisada Amakusa 2
 
 INFO
+
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/Shiro%20Tokisada%20Amakusa%20Stage%202) to see this stage.
 
 ![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-Shiro-Tokisada-Amakusa-Stage-2-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
 
@@ -127,16 +143,22 @@ INFO
 
 INFO
 
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/Shiro%20Tokisada%20Amakusa%20Stage%20End) to see this stage.
+
 ![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-Shiro-Tokisada-Amakusa-Stage-3-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
 
 ## South America Green Hell Tam Tam
 
 INFO
 
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/South%20America%20Green%20Hell%20Tam%20Tam) to see this stage.
+
 ![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-South-America-Green-Hell-Tam-Tam-Stage-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
 
 ## Texas Earthquake
 
 INFO
+
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/Texas%20Earthquake) to see this stage.
 
 ![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-USA-Spanish-Texas-Earthquake-Stage-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
