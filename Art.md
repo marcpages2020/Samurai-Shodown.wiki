@@ -53,6 +53,10 @@ Throughout the manual we can see concept art about the characters.
 
 ## China Seian Wan-Fu
 
+INFO
+
+![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-Samurai-Shodown-China-Seian-Wan-Fu-Stage-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
+
 ## France Paris Charlotte Christine de Colde
 
 ## Japan Edo Kyoshiro Senryo
