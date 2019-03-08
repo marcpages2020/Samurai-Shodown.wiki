@@ -75,7 +75,7 @@ Once you have selected the character, you have to beat the one that has beaten y
 
 ![](https://user-images.githubusercontent.com/36154523/54024541-55184880-4198-11e9-862b-5c63203fa844.png)
 
-Once you beat all the enemies and the final boss, all the credits appear on screen and finally the Game Over screen ends the game. 
+Once you beat all the enemies and the final boss, all the credits appear on screen.
 
 # FOTO
 
