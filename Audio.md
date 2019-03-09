@@ -26,6 +26,7 @@
 ## Menu
 ## Characters
 ### Genan
+* 
 ### Galford
 ### Haohmaru
 ### Ukyo Tachibana
@@ -37,6 +38,7 @@
 ### Jubei Yagyu
 ### Hanzo Hattori
 ### Kyoshiro Senryo
+### Amakusa
 
 
 
