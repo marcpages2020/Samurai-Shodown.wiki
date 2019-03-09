@@ -25,7 +25,7 @@
 
 ## Menu
 ## Characters
-### Genan
+### Gen-an
 * [Buzz Saw 1](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Gen-an/Gen%20An%20-%20Buzz%20Saw%201.wav)
 * [Buzz Saw 2](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Gen-an/Gen%20An%20-%20Buzz%20Saw%202.wav)
 * [Celebration 1](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Gen-an/Gen%20An%20-%20Celebration%201.wav)
