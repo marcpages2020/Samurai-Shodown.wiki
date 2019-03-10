@@ -87,7 +87,7 @@ Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets
 
 ## Japan Jōkamachi Haohmaru
 
-INFO
+This stage takes place seaside in which the characters fight on a rocky ground. The sea waves breaks when they hit the rocks. At the sea there are two small island with vegetation and in the middle of them it is situated the Mount Fuji. Here is where Haohmaru fights.
 
 Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/Japan%20J%C5%8Dkamachi%20Haohmaru) to see this stage.
 
