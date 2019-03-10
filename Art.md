@@ -79,7 +79,7 @@ Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets
 
 ## Japan Hokkaido Nakoruru
 
-INFO
+This place is at the northern tip of Japan and is surrounded by a snowy forest. At the center there is a cottage in which there are two villagers and in each side of the cottage there are many animals watching the fight. This stage is where Nakoruru fights.
 
 Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/Japan%20Hokkaido%20Nakoruru) to see this stage.
 
