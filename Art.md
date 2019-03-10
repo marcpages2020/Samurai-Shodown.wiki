@@ -111,7 +111,7 @@ Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets
 
 ## Japan Onigami Isle Genan Shiranui
 
-INFO
+This stage takes place inside a greem cave which is the Genan's lair. There are four lighted bonfires that can be destoried when hitted by a slash and the fire goes out leaving smoke. Here is where Genan fights.
 
 Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/Japan%20Onigami%20Isle%20Genan%20Shiranui) to see this stage.
 
