@@ -11,13 +11,13 @@
 
 [Samurai Shodown](https://en.wikipedia.org/wiki/Samurai_Shodown_(video_game)) is a [fighting game](https://en.wikipedia.org/wiki/Fighting_game), this means that the player controls a character who engages in close combat with an opponent that is controlled by an IA or by another player. This type of games typically have some rounds that take place in an arena. Most of these games have different characters with different special abilities/attacks that the player must master in order to beat the opponent. Furthermore, the player has the option to block attacks, counter-attack and do combos, but only if he does the movement perfectly timed with the other movements. Fighting games require the player to be really focused on the game and know all the attacks of each character.   
 
-![](https://i.ytimg.com/vi/3co8wB6ojQM/maxresdefault.jpg)
-![](https://i.ytimg.com/vi/9d_gLHnn28s/hqdefault.jpg)
+![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/General%20Analysis/samurai_shodown_VI.jpg)
+![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/General%20Analysis/selection_screen.png)
 
 The first apperance of fighting games is found in boxing games which evolved towards battles between characters. [Sega](https://en.wikipedia.org/wiki/Sega) released in 1976 [Heavyweight Champ](https://en.wikipedia.org/wiki/Heavyweight_Champ#Gameplay), which is considered to be the first fighting game in which the player fights against another players in a black and white screen. 
 
-![](https://upload.wikimedia.org/wikipedia/en/9/9a/Heavyweight_Champ_arcade_flyer.jpg)
-![](https://upload.wikimedia.org/wikipedia/en/9/96/Heavyweight_Champ_screenshot.jpg)
+![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/General%20Analysis/heavyweight_champ.jpg)
+![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/General%20Analysis/black%20and%20white.jpg)
 
 # **Similar Games**
 
@@ -25,17 +25,17 @@ There are some similar fighting games, but the ones that are more alike Samurai 
 
 * **[Fatal Fury King of Fighters](https://es.wikipedia.org/wiki/Fatal_Fury_(serie)#Historia_(juegos)):** This game was released in 1991 by [SNK](https://en.wikipedia.org/wiki/SNK) for the [Neo Geo](https://en.wikipedia.org/wiki/Neo_Geo_(system)). Fatal Fury as well as Samurai Shodown is a fighting game which has a similar plot because in both the player participates in a tournament he must win.  
 
-![](https://i.ytimg.com/vi/fzxWM8TJIKU/hqdefault.jpg)
+https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/General%20Analysis/you%20win.jpg
 
 * **[Street Fighter II](https://en.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior):** This game was developed by [Capcom](https://en.wikipedia.org/wiki/Capcom) in 1991 for arcades. The game achieved World Fame and popularized the fighting game genre and nowadays this game appears on several lists of the greatest video games of all time. 
 
-![](https://i.blogs.es/f476ec/streetfighter/450_1000.jpg)
-![](http://wiki.shoryuken.com/images/b/bf/Sf2fight.png)
+![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/General%20Analysis/street%20fighter%202.jpg)
+![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/General%20Analysis/fight.png)
 
 * **[Mortal Kombat](https://en.wikipedia.org/wiki/Mortal_Kombat_(1992_video_game)):** This game is an arcade fighting game published by [Midway](https://en.wikipedia.org/wiki/Midway_Games) and released in 1992 by [Acclaim Entertainment](https://en.wikipedia.org/wiki/Acclaim_Entertainment). As all the other fighting games, the player has an objective that can only be achieved fighting. In Fatay Fury, the player saves Earthrealm. This game added something special, finishing moves called [fatality](https://en.wikipedia.org/wiki/Fatality_(Mortal_Kombat)). They ara a very litle cinematic that show the kill. 
 
-![](https://images.gog.com/afa3762f2882f50d6d9fac5127e7714db86084b9a5b98ed9e57c4ab42c50d907_product_card_v2_mobile_slider_639.jpg)
-![](https://images.complex.com/complex/image/upload/c_limit,w_680/fl_lossy,pg_1,q_auto/rds0yxfd2dy7ah1ynn3f.jpg)
+![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/General%20Analysis/mortal%20kombat.jpg)
+![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/General%20Analysis/fatality.jpg)
 
 # **Market Positioning**
 
@@ -51,9 +51,9 @@ At first, the design marketing team was separate from the development team that 
 
 * **Processor:** The main processor was a [Motorola 68000](https://en.wikipedia.org/wiki/Motorola_68000) with 12 MHz, the co-processor was the [Zilog Z80](https://en.wikipedia.org/wiki/Zilog_Z80) with 4 MHz and the sound-chip was the [Yamaha YM2610](https://en.wikipedia.org/wiki/Yamaha_YM2608) with 15 sound channels (7 digital, 4 FM synthesis, 3 PSG, and 1 Noise Channel).
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/KL_Motorola_MC68000_CLCC.jpg/330px-KL_Motorola_MC68000_CLCC.jpg)
-![](https://upload.wikimedia.org/wikipedia/commons/4/40/Z84C0010FEC_LQFP.png)
-![](https://upload.wikimedia.org/wikipedia/commons/6/63/YM2610.jpg)
+![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/General%20Analysis/motorola.jpg)
+![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/General%20Analysis/zilog.png)
+![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/General%20Analysis/yamaha.jpg)
 
 * **Memory:** The RAM memory was divided in: 64KB for the main processor, 74KB for the main video memory and 2KB for the sound.
 
@@ -87,7 +87,7 @@ Samurai Shodown was released in 1993 by SNK for arcade (only in Japan and North 
 
 SNK is a Japanese video game hardware and software company that was founded in 1978 by [Eikichi Kawasaki](https://snk.fandom.com/wiki/Eikichi_Kawasaki). Also, SNK is the creator of Neo Geo. 
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/SNK_logo.svg/1280px-SNK_logo.svg.png)
+![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/General%20Analysis/snk.png)
 
 Traditionally, SNK was a videogame developer, publisher and hardware manufacturer but as time was passing it started to work on consoles and PC games. Furthermore, some years ago it developed mobile games.
 
