@@ -151,7 +151,7 @@ Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets
 
 ## South America Green Hell Tam Tam
 
-INFO
+It the center of stage there is a yellow carpet with black lines and figures that forms a symbol from Tam Tam's tribe. At the back of the stage there is a small lake with three waterfalls and two jumping fish. This stage its a sanctuary for the tribe which Tam Tam belongs,and that is why Tam Tam fights here.
 
 Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/South%20America%20Green%20Hell%20Tam%20Tam) to see this stage.
 
