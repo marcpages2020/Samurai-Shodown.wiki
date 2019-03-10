@@ -95,7 +95,7 @@ Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets
 
 ## Japan Kōka Ukyo Tachibana
 
-INFO
+This is the same stage as the one seen before, but it has a difference, it takes place during night where stars and moon are shining. The brightness of the moon is reflected in the sea and sometimes appear fireworks while fighting.  
 
 Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/Japan%20K%C5%8Dka%20Ukyo%20Tachibana) to see this stage.
 
