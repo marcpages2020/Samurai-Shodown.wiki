@@ -36,10 +36,6 @@ This picture is the cover for the Neo-Geo console. It's the english version. At 
 
 
 ## Game Manual
-The front page of the game manual shows a picture like the cover of Samurai Shodown, and in the next one we can see the contents of the manual.
-
-![01](https://user-images.githubusercontent.com/30580652/53981397-be557880-4112-11e9-8978-65e00fdf1e1a.PNG)
-![02](https://user-images.githubusercontent.com/30580652/53981403-c01f3c00-4112-11e9-8911-57274072e9f1.PNG)
 
 This page shows the basics of the game, such as fundamental controlers and in-game user interface (Score, life metter, remaining time...). 
 Throughout the manual we can see concept art about the characters.
