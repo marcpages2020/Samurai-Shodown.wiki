@@ -34,7 +34,7 @@ The objective of the game is to beat your enemy before the time is over, in the 
 
 ## Team Photo
 
-#FOTO
+![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Home/20190311_122730.jpg)
 
 ## Main Wiki Index
 
