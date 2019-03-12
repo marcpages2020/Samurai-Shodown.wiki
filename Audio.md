@@ -1,4 +1,20 @@
 # Page Index
+*  [Music](#Music)
+* [FX](#FX)
+ * [Menu](#Menu)
+ * [Characters](#Characters)
+ * [Gen-an](#Gen-an)
+ * [Galford](#Galford)
+ * [Haohmaru](#Haohmaru)
+ * [Ukyo Tachibana](#Ukyo-Tachibana)
+ * [Charlotte](#Charlotte)
+ * [Earthquake](#Earthquake)
+ * [Nakoruru](#Nakoruru)
+ * [Wan-Fu](#Wan-Fu)
+ * [Jubei Yagyu](#Jubei-Yagyu)
+ * [Hanzo Hattori](#Hanzo-Hattori)
+ * [Kyoshiro Senryo](#Kyoshiro-Senryo)
+ * [Amakusa](#Amakusa)
 
 # Music
 
