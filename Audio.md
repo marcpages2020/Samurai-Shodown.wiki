@@ -109,6 +109,7 @@
 * [Hit 5](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Charlotte/Charlotte%20-%20Hit%205.wav)
 * [Hit 6](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Charlotte/Charlotte%20-%20Hit%206.wav)
 * [Jumping Attack](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Charlotte/Charlotte%20-%20Jumping%20Attack.wav)
+* [Power Gradiation](https://github.com/deiridh-studios/Samurai-Shodown--Project-1/blob/master/Audio/Characters%20Sounds/Charlotte/Samurai%20Shodown%20-%20Charlotte%20-%20Power%20Gradiation.wav/)
 * [Splash Fount](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Charlotte/Charlotte%20-%20Splash%20Fount.wav)
 ### Tam Tam
 * [Ahau Gabara](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Tam%20Tam/Tam%20Tam%20-%20Ahau%20Gabara.wav)
