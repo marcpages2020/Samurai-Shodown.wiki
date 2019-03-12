@@ -1,7 +1,7 @@
 # Page Index
 *  [Music](#Music)
 * [FX](#FX)
- * [Menu](#Menu)
+ * [Menus](#Menus)
  * [Characters](#Characters)
  * [Gen-an](#Gen-an)
  * [Galford](#Galford)
@@ -40,7 +40,13 @@
 
 # FX
 
-## Menu
+## Menus
+* [Enter in Menu](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Menus/Samurai%20Shodown%20-%20Enter%20in%20Menu.wav)
+* [Selecting in menu](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Menus/Samurai%20Shodown%20-%20SELECTING%20IN%20MENU.wav)
+* [Life Drop](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Menus/Samurai%20Shodown%20-%20Life%20Drop.wav)
+* [End of time](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Menus/Samurai%20Shodown%20-%20End%20of%20Time.wav)
+* [Lost match](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Menus/Samurai%20Shodown%20-%20Lost%20match.wav)
+* [End combat points](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Menus/Samurai%20Shodown%20-%20End%20Combat%20Points.wav)
 ## Characters
 ### Gen-an
 * [Buzz Saw 1](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Gen-an/Gen%20An%20-%20Buzz%20Saw%201.wav)
