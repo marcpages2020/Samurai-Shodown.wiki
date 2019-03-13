@@ -1,7 +1,7 @@
 # Page Index
 *  [Music](#Music)
 * [FX](#FX)
- * [Menus](#Menus)
+  * [Menus](#Menus)
  * [Characters](#Characters)
  * [Gen-an](#Gen-an)
  * [Galford](#Galford)
