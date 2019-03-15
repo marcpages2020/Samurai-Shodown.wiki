@@ -24,6 +24,7 @@
     * [Hanzo Hattori](#Hanzo-Hattori)
     * [Kyoshiro Senryo](#Kyoshiro-Senryo)
     * [Amakusa](#Amakusa)
+    * [Slick Sukihiro - Judge](#Slick-Sukihiro-Judge)
 
 # Music
 
@@ -269,6 +270,22 @@
 * [Holy Spirit Slicer](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Amakusa/Amakusa%20-%20Holy%20Spirit%20Slicer.wav)
 * [Judgement Blow](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Amakusa/Amakusa%20-%20Judgment%20Blow.wav)
 * [Miasma Plasma](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Amakusa/Amakusa%20-%20Miasma%20Plasma.wav)
+### Slick Sukihiro-Judge
+* [01](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Slick%20Sukihiro%20-%20Judge/Judge%2001.wav)
+* [02](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Slick%20Sukihiro%20-%20Judge/Judge%2002.wav)
+* [03](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Slick%20Sukihiro%20-%20Judge/Judge%2003.wav)
+* [04](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Slick%20Sukihiro%20-%20Judge/Judge%2004.wav)
+* [05](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Slick%20Sukihiro%20-%20Judge/Judge%2005.wav)
+* [06](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Slick%20Sukihiro%20-%20Judge/Judge%2006.wav)
+* [07](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Slick%20Sukihiro%20-%20Judge/Judge%2007.wav)
+* [08](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Slick%20Sukihiro%20-%20Judge/Judge%2008.wav)
+* [09](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Slick%20Sukihiro%20-%20Judge/Judge%2009.wav)
+* [10](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Slick%20Sukihiro%20-%20Judge/Judge%2010.wav)
+* [11](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Slick%20Sukihiro%20-%20Judge/Judge%2011.wav)
+* [12](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Slick%20Sukihiro%20-%20Judge/Judge%2012.wav)
+* [13](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Slick%20Sukihiro%20-%20Judge/Judge%2013.wav)
+* [14](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Slick%20Sukihiro%20-%20Judge/Judge%2014.wav)
+* [15](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Slick%20Sukihiro%20-%20Judge/Judge%2015.wav)
 
 
 
