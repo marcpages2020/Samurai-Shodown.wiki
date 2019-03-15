@@ -2,6 +2,15 @@
 *  [Music](#Music)
 * [FX](#FX)
   * [Menus](#Menus)
+  * [Story](#Story)
+    * [01](#01)
+    * [02](#02)
+    * [03](#03)
+    * [04](#04)
+    * [05](#05)
+    * [06](#06)
+    * [07](#07)
+    * [08](#08)
   * [Characters](#Characters)
     * [Gen-an](#Gen-an)
     * [Galford](#Galford)
@@ -47,6 +56,17 @@
 * [End of time](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Menus/Samurai%20Shodown%20-%20End%20of%20Time.wav)
 * [Lost match](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Menus/Samurai%20Shodown%20-%20Lost%20match.wav)
 * [End combat points](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Menus/Samurai%20Shodown%20-%20End%20Combat%20Points.wav)
+
+## Story
+* [01](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Story/Samurai%20Shodown%20-%20Story%20-%2001.wav)
+* [02](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Story/Samurai%20Shodown%20-%20Story%20-%2002.wav)
+* [03](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Story/Samurai%20Shodown%20-%20Story%20-%2003.wav)
+* [04](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Story/Samurai%20Shodown%20-%20Story%20-%2004.wav)
+* [05](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Story/Samurai%20Shodown%20-%20Story%20-%2005.wav)
+* [06](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Story/Samurai%20Shodown%20-%20Story%20-%2006.wav)
+* [07](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Story/Samurai%20Shodown%20-%20Story%20-%2007.wav)
+* [08](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Story/Samurai%20Shodown%20-%20Story%20-%2008.wav)
+
 ## Characters
 ### Gen-an
 * [Buzz Saw 1](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Gen-an/Gen%20An%20-%20Buzz%20Saw%201.wav)
@@ -249,6 +269,8 @@
 * [Holy Spirit Slicer](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Amakusa/Amakusa%20-%20Holy%20Spirit%20Slicer.wav)
 * [Judgement Blow](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Amakusa/Amakusa%20-%20Judgment%20Blow.wav)
 * [Miasma Plasma](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/FX/Characters/Amakusa/Amakusa%20-%20Miasma%20Plasma.wav)
+
+
 
 
 
