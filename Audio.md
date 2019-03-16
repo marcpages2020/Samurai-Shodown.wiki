@@ -31,6 +31,8 @@
 | Galford | [Tunny](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Game%20Music/Characters/Tunny%20(Galford).ogg) | ![samsho011](https://user-images.githubusercontent.com/47534017/53910574-707a3b00-4054-11e9-9ca7-b6dd48f9054d.png)|
 |Haohmaru| [Masculine Song-Sun](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Game%20Music/Characters/Masculine%20Song%20-Sun-%20(Haohmaru).ogg)| ![samsho004](https://user-images.githubusercontent.com/47534017/53980545-db894780-4110-11e9-96f8-b179ea1fd4dd.png)|
 |Ukyo Tachibana|[Masculine Song-Moon](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Game%20Music/Characters/Masculine%20Song%20-Moon-%20(Ukyo%20Tachibana).ogg)|![samsho005](https://user-images.githubusercontent.com/47534017/53980930-db3d7c00-4111-11e9-8e56-96a9fc231cdb.png)|
+|Bonus Stage|[Hard Work](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Game%20Music/Hard%20Work%20(Bonus%20Stage).ogg)|![]()|
+|Amakusa Demo|[Drum Roll 1](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Game%20Music/Drum%20Roll%201%20(Amakusa%20Demo).ogg)|![]()|
 |Charlotte|[Foreign Lady](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Game%20Music/Characters/Foreign%20Lady%20(Charlotte).ogg)|![samsho006](https://user-images.githubusercontent.com/47534017/53982063-3a9c8b80-4114-11e9-968f-ee43f42476a3.png)|
 |Tam Tam|[Barbarian](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Game%20Music/Characters/Barbarian%20(Tam%20Tam).ogg)|![](https://user-images.githubusercontent.com/36154523/54025478-f1dbe580-419a-11e9-9450-fda37dbd8407.png)|
 |Earthquake|[Earth](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Game%20Music/Characters/Earth%20(Earthquake).ogg)|![samsho016](https://user-images.githubusercontent.com/47534017/53911342-6a855980-4056-11e9-9a4d-80aea32034b9.png)|
@@ -38,8 +40,17 @@
 |Wan-fu|[Wan-Fu](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Game%20Music/Characters/Wan-Fu%20(Wan-Fu).ogg)|![](https://user-images.githubusercontent.com/36154523/54025150-f05ded80-4199-11e9-92e7-599b9be72d36.png)|
 |Jubei Yagyu|[Bamboo Thicket](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Game%20Music/Characters/Bamboo%20Thicket%20(Jubei%20Yagyu).ogg)|![](https://user-images.githubusercontent.com/36154523/54025350-8d208b00-419a-11e9-9a82-e49dc0ba7caf.png)|
 |Hanzo Hattori|[Shadow](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Game%20Music/Characters/Shadow%20(Hanzo%20Hattori).ogg)|![](https://user-images.githubusercontent.com/36154523/54025555-28196500-419b-11e9-8316-e24b6b95df96.png)| 
-|Kyoshiro Senryo| [Comma-Shaped Bead](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Game%20Music/Characters/Comma-Shaped%20Bead%20(Kyoshiro%20Senryo).ogg) | ![samsho014](https://user-images.githubusercontent.com/47534017/53910979-7f152200-4055-11e9-9897-22afa4de9ec6.png)|
+|Kyoshiro Senryo|[Comma-Shaped Bead](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Game%20Music/Characters/Comma-Shaped%20Bead%20(Kyoshiro%20Senryo).ogg) | ![samsho014](https://user-images.githubusercontent.com/47534017/53910979-7f152200-4055-11e9-9897-22afa4de9ec6.png)|
+|Amakusa Shiro Tokisada 1|[Heartbeat](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Game%20Music/Heartbeat%20(Amakusa%20Shiro%20Tokisada%201).ogg)|
+|Amakusa Shiro Tokisada 2|[Darkness](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Game%20Music/Darkness%20(Amakusa%20Shiro%20Tokisada%202).ogg)|
+|Ending 1|[Shout](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Game%20Music/Endings/Shout%20(Ending%201).ogg)|![]()|
+|Ending 2|[Peace](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Game%20Music/Endings/Peace%20(Ending%202).ogg)|![]()|
+|Charlotte Ending|[Revolutionary Lady](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Game%20Music/Endings/Revolutionary%20Lady%20(Charlotte%20Ending).ogg)|![]()|
 |Win duel| [Conclusion(Winning Demo)](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Game%20Music/Conclusion%20(Winning%20Demo).ogg)|![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Audio/samsho017.png)|
+|Game Over|[Curtain Fall](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Game%20Music/Curtain%20Fall%20(Game%20Over).ogg)|![]()|
+|Continue|[Encore](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Game%20Music/Encore%20(Continue).ogg)|![]()|
+|Credits Roll|[Festival Music](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Audio/Game%20Music/Festival%20Music%20(Credits%20Roll).ogg)|
+
 
 # FX
 
