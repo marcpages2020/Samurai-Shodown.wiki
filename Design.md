@@ -38,7 +38,7 @@ The plan of Tokisada Amakusa was to use the spiritual force of the stone "Palenq
 ![amakusa3](https://user-images.githubusercontent.com/47743896/53480778-2b666f80-3a7c-11e9-8793-adc93a41caa6.png)
 
 # Analysis of each level
-Although the game is not based on levels, we can organize it in characters, because the main thing the player has to do during the game is to defeat a lot of characters, and even though that at the beginning you can choose the one you want to be the good one, when the game starts the others automatically become your enemies.
+Due to that this videogame is based in killing all the characters in order to arrive at the final boss and is not totally based in levels, we have organized this part in a way that each character you have to overcome is a "level". So, to sum upwe will describe all the characters that have the game as if they were all a level to pass.
 
 ## Bonus stages 
 During the game, between matches, bonus stages will appear. In the bonus stages you must slay the dummies shich will be periodically appearing announced by an arrow, if you cut them you will get some extra points. 
@@ -208,29 +208,29 @@ Apart from the normal moves that all the characters can do, each of them have it
 | Galford| Rush dog| ![captura 4](https://user-images.githubusercontent.com/47743896/53976722-e12e5f80-4107-11e9-9179-abc2e8d18d41.PNG)| With help of his dog, Puppy, he create a mirror edge and attacks the opponent from both sides.|
 | Haohmaru| Cyclone slash| ![captura 5](https://user-images.githubusercontent.com/47743896/53976864-26eb2800-4108-11e9-8c76-33672d195c0d.PNG)| This attack consists on creating a small hurrican with a slash of his sword and sending it to the enemy.|
 | Haohmaru| Crescent moon slash| ![captura 6](https://user-images.githubusercontent.com/47743896/53976980-5f8b0180-4108-11e9-8d9c-9e6c66b07b1b.PNG)| Crescent moon slash use ki energy to increase the damage of the slashing attacks.|
-| Ukyo Tachibana| Snowfall slash| ![captura 7](https://user-images.githubusercontent.com/47743896/53977137-a5e06080-4108-11e9-8262-a6ec324c08a1.PNG)| |
-| Ukyo Tachibana| Swallow swipe| ![captura 8](https://user-images.githubusercontent.com/47743896/53977225-da541c80-4108-11e9-8af8-97efc6e34c62.PNG)| information|
-| Charlotte| Slash fount| ![captura 9](https://user-images.githubusercontent.com/47743896/53977365-28692000-4109-11e9-8447-aa3ebe18775d.PNG)| information|
-| Charlotte| Power gradation| ![captura 10](https://user-images.githubusercontent.com/47743896/53977438-4fbfed00-4109-11e9-8a56-4db85ceb3368.PNG)| information|
-| Tam Tam| Moora Gaboora| ![captura 11](https://user-images.githubusercontent.com/47743896/53977575-9d3c5a00-4109-11e9-9108-4cb800edbbcb.PNG)| information|
-| Tam Tam| Paguna dios| ![captura 12](https://user-images.githubusercontent.com/47743896/53977633-ba712880-4109-11e9-954d-0788a5eebc6b.PNG)| information|
-| Tam Tam| Paguna Paguna| ![captura 13](https://user-images.githubusercontent.com/47743896/53977690-df659b80-4109-11e9-8749-39656dc5700c.PNG)| information|
-| Earthquake| Fat hound| ![captura 14](https://user-images.githubusercontent.com/47743896/53978080-aaa61400-410a-11e9-8734-111ae2a808e2.PNG)| information|
-| Earthquake| Fat Chainsaw| ![captura 15](https://user-images.githubusercontent.com/47743896/53978194-ec36bf00-410a-11e9-947c-3824e84ecd52.PNG)| information|
-| Earthquake| Triangle jump| ![captura 16](https://user-images.githubusercontent.com/47743896/53978235-040e4300-410b-11e9-87ff-115484932036.PNG)| information|
-| Nakoruru| Annu matsube| ![captura 17](https://user-images.githubusercontent.com/47743896/53978388-5c454500-410b-11e9-96f5-e9292949e802.PNG)| information|
+| Ukyo Tachibana| Snowfall slash| ![captura 7](https://user-images.githubusercontent.com/47743896/53977137-a5e06080-4108-11e9-8262-a6ec324c08a1.PNG)| While doing this special attack, Ukyo Tachibana throws snowballs while he does slashes.|
+| Ukyo Tachibana| Swallow swipe| ![captura 8](https://user-images.githubusercontent.com/47743896/53977225-da541c80-4108-11e9-8af8-97efc6e34c62.PNG)| This special attack consists on trowing a snow expansive wave to the opponent, the one has benn created with the sword.|
+| Charlotte| Splash fount| ![captura 9](https://user-images.githubusercontent.com/47743896/53977365-28692000-4109-11e9-8447-aa3ebe18775d.PNG)| Splash fount consists on making the basic slash attack repeatedly and very fast.|
+| Charlotte| Power gradation| ![captura 10](https://user-images.githubusercontent.com/47743896/53977438-4fbfed00-4109-11e9-8a56-4db85ceb3368.PNG)| While jumping, with the sword she creates a power column the hurts the rival.|
+| Tam Tam| Moora Gaboora| ![captura 11](https://user-images.githubusercontent.com/47743896/53977575-9d3c5a00-4109-11e9-9108-4cb800edbbcb.PNG)| This special attack consists on throwing a skull to the opponents in order to hurt them.|
+| Tam Tam| Paguna dios| ![captura 12](https://user-images.githubusercontent.com/47743896/53977633-ba712880-4109-11e9-954d-0788a5eebc6b.PNG)| In this attack Tam Tam starts to spin and hits the opponents with his sword|
+| Tam Tam| Paguna Paguna| ![captura 13](https://user-images.githubusercontent.com/47743896/53977690-df659b80-4109-11e9-8749-39656dc5700c.PNG)| Paguna Paguna consists on strarting to spin his sword and trying to hit the opponent.|
+| Earthquake| Fat hound| ![captura 14](https://user-images.githubusercontent.com/47743896/53978080-aaa61400-410a-11e9-8734-111ae2a808e2.PNG)| Starts jumping with his ass and while doing this he can hurt the opponent.|
+| Earthquake| Fat Chainsaw| ![captura 15](https://user-images.githubusercontent.com/47743896/53978194-ec36bf00-410a-11e9-947c-3824e84ecd52.PNG)| He starts to spin forward very fast and like this he can hit the opponent.|
+| Earthquake| Triangle jump| ![captura 16](https://user-images.githubusercontent.com/47743896/53978235-040e4300-410b-11e9-87ff-115484932036.PNG)| If he is near a side of the screen, you jump to this side and you press the joystick button to the other side he bounces on this side of the screen as if it was a wall.|
+| Nakoruru| Annu matsube| ![captura 17](https://user-images.githubusercontent.com/47743896/53978388-5c454500-410b-11e9-96f5-e9292949e802.PNG)| |
 | Nakoruru| Lela matsube| ![captura 18](https://user-images.githubusercontent.com/47743896/53978423-75e68c80-410b-11e9-8daf-bf35c1889e4c.PNG)| information|
-| Nokoruru| Amube yatoro| ![captura 19](https://user-images.githubusercontent.com/47743896/53978473-97e00f00-410b-11e9-9d95-35adc06cc0a1.PNG)| information|
-| Wan-Fu| Coufucious thunder bomb| ![captura 20](https://user-images.githubusercontent.com/47743896/53979027-ef32af00-410c-11e9-9ae5-619c2b2a69ce.PNG)| information|
-| Wan-Fu| Confucious Whirlwing| ![captura 21](https://user-images.githubusercontent.com/47743896/53979076-14272200-410d-11e9-9355-b9817606283e.PNG)| information|
+| Nokoruru| Amube yatoro| ![captura 19](https://user-images.githubusercontent.com/47743896/53978473-97e00f00-410b-11e9-9d95-35adc06cc0a1.PNG)| With this attack, Nokoruru is helped by her bird, because it throws a fire ball to the opponent.|
+| Wan-Fu| Coufucious thunder bomb| ![captura 20](https://user-images.githubusercontent.com/47743896/53979027-ef32af00-410c-11e9-9ae5-619c2b2a69ce.PNG)| While he is jumping backwards he throws a fire ball to the opponent.|
+| Wan-Fu| Confucious Whirlwing| ![captura 21](https://user-images.githubusercontent.com/47743896/53979076-14272200-410d-11e9-9355-b9817606283e.PNG)| |
 | Jubei Yagyu| Tsunami sabre| ![captura 22](https://user-images.githubusercontent.com/47743896/53979183-60726200-410d-11e9-9d4b-8b2d1d34e988.PNG)| information|
 | Jubei Yagyu| Geyser thrust| ![captura 23](https://user-images.githubusercontent.com/47743896/53979229-85ff6b80-410d-11e9-8071-46eefc91a137.PNG)| information|
 | Jubei Yagyu| Sabre thrash| ![captura 24](https://user-images.githubusercontent.com/47743896/53979268-9fa0b300-410d-11e9-9cfa-99ce66c1b669.PNG)| information|
-| Hanzo Hattori| Flying spikeball| ![captura 25](https://user-images.githubusercontent.com/47743896/53979382-f0b0a700-410d-11e9-976e-f247ced2ed65.PNG)| information|
-| Hanzo Hattori| Ninja teleportation jig| ![captura 26](https://user-images.githubusercontent.com/47743896/53979413-13db5680-410e-11e9-8098-01e060b64c0b.PNG)| information|
-| Hanzo Hattori| Shrike dash| ![captura 27](https://user-images.githubusercontent.com/47743896/53979451-2eadcb00-410e-11e9-8631-6175ac64c1bd.PNG)| information|
-| Kyoshiro Senryo| Jumping lion| ![captura 28](https://user-images.githubusercontent.com/47743896/53979569-84827300-410e-11e9-9ac0-a81787953df6.PNG)| information|
-| Kyoshiro Senryo| Kabuki crunch dance| ![captura 29](https://user-images.githubusercontent.com/47743896/53979619-a2e86e80-410e-11e9-8098-5c693fc05e00.PNG)| information|
+| Hanzo Hattori| Flying spikeball| ![captura 25](https://user-images.githubusercontent.com/47743896/53979382-f0b0a700-410d-11e9-976e-f247ced2ed65.PNG)| As the name itself indicates Hanzo throws a spikeball to the opponent.|
+| Hanzo Hattori| Ninja teleportation jig| ![captura 26](https://user-images.githubusercontent.com/47743896/53979413-13db5680-410e-11e9-8098-01e060b64c0b.PNG)| Consists on teleporting to another side of the stage.|
+| Hanzo Hattori| Shrike dash| ![captura 27](https://user-images.githubusercontent.com/47743896/53979451-2eadcb00-410e-11e9-8631-6175ac64c1bd.PNG)| This attack consists on catching the opponent, jumping with him and while they are going down, spin and hit the opponent against the floor.|
+| Kyoshiro Senryo| Jumping lion| ![captura 28](https://user-images.githubusercontent.com/47743896/53979569-84827300-410e-11e9-9ac0-a81787953df6.PNG)| Consists on jumping with the help of his weapon as if it was a pole.|
+| Kyoshiro Senryo| Kabuki crunch dance| ![captura 29](https://user-images.githubusercontent.com/47743896/53979619-a2e86e80-410e-11e9-8098-5c693fc05e00.PNG)| |
 | Kyoshiro Senryo| Twirling flame| ![captura 30](https://user-images.githubusercontent.com/47743896/53979661-babff280-410e-11e9-906a-413d2c87180f.PNG)| information|
  
 
