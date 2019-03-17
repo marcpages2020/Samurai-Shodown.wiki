@@ -62,6 +62,8 @@ Throughout the manual we can see artwork about the characters. On the first page
 
 ## Haohmaru
 
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Characters/Haohmaru) to see Haohmaru sprites.
+
 ## Nakoruru
 
 ## Ukyo Tachibana
