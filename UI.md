@@ -76,7 +76,37 @@ Once you have selected the character, you have to beat the one that has beaten y
 
 ![](https://user-images.githubusercontent.com/36154523/54024541-55184880-4198-11e9-862b-5c63203fa844.png)
 
-Once you beat all the enemies and the final boss, all the credits appear on screen.
+When you just need to kill Amakusa in order to finish the game, he starts talking.
+
+![](https://github.com/marcpages2020/Samurai-Shodown/raw/master/Assets/Images/Wiki/Audio/samsho025.png)
+
+Then, the battle starts normally.
+
+![](https://github.com/marcpages2020/Samurai-Shodown/raw/master/Assets/Images/Wiki/Audio/samsho027.png)
+
+But, if you win one round, an earthquake appears and Amakusa is being transformed.
+
+![](https://github.com/marcpages2020/Samurai-Shodown/raw/master/Assets/Images/Wiki/Audio/samsho028.png)
+
+When the earthquake has finished, the stage has been destroied.
+
+![](https://github.com/marcpages2020/Samurai-Shodown/raw/master/Assets/Images/Wiki/Audio/samsho029.png)
+
+After Amakusa has lost a second round, he talks again.
+
+![](https://github.com/marcpages2020/Samurai-Shodown/raw/master/Assets/Images/Wiki/Audio/samsho030.png)
+
+After that, depending on the player's character, it will appear a different cinematic. 
+
+When this cinematic has finished, it appears some screen to let player know that the game has finished.
+
+![samsho051](https://user-images.githubusercontent.com/36154523/54494207-20af3580-48d8-11e9-98de-063061e79272.png)
+![Congraturation](https://user-images.githubusercontent.com/36154523/54494208-20af3580-48d8-11e9-9cfe-2d6589eed067.png)
+![GameClear](https://user-images.githubusercontent.com/36154523/54494209-2147cc00-48d8-11e9-8048-289a09ea6e69.png)
+![samsho035](https://user-images.githubusercontent.com/36154523/54494210-2147cc00-48d8-11e9-9de9-5729090d0186.png)
+![samsho050](https://user-images.githubusercontent.com/36154523/54494212-21e06280-48d8-11e9-8455-0178779db1f3.png)
+
+Once this finishes, all the credits appear on screen.
 
 ![](https://github.com/marcpages2020/Samurai-Shodown/raw/master/Assets/Images/Wiki/Audio/samsho044.png)
 
