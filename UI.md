@@ -77,7 +77,7 @@ Once you have selected the character, you have to beat the one that has beaten y
 
 Once you beat all the enemies and the final boss, all the credits appear on screen.
 
-# FOTO
+![](https://github.com/marcpages2020/Samurai-Shodown/raw/master/Assets/Images/Wiki/Audio/samsho044.png)
 
 # HUD Analysis
 
