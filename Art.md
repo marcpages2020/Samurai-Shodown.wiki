@@ -98,7 +98,7 @@ Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets
 
 ## Japan Mountains of Deva Hanzo Hattori
 
-INFO
+Statge located in a Japan mountain where the sky has red waves. At the middle right there are old wooden fences and one old tree trunk on which is posing a crow. This stage is where Hanzo Hattori fights. 
 
 Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/Japan%20Mountains%20of%20Deva%20Hanzo%20Hattori) to see this stage.
 
