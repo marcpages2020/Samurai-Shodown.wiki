@@ -58,7 +58,7 @@ Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets
 
 ## France Paris Charlotte Christine de Colde
 
-INFO
+This battle takes place in an elegant place hall in which the floor is made with black and white marble. There is a big picture at the center of the stage and in each side a breakable statue. In this stage, Charlotte fights. 
 
 Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/France%20Paris%20Charlotte%20Christine%20de%20Colde) to see this stage.
 
