@@ -66,7 +66,7 @@ Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets
 
 ## Japan Edo Kyoshiro Senryo
 
-INFO
+This battle takes place inside a Kabuki Theater, which tries to recreate many aspects from classics kabuki theaters. In the middle there are 8 musicians playing songs during the battle. Kyoshiro Senryo is the one that fights here.
 
 Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/Japan%20Edo%20Kyoshiro%20Senryo) to see this stage.
 
