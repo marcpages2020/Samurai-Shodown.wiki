@@ -17,19 +17,19 @@ The objective of the game is to beat your enemy before the time is over, in the 
 
 ## Team Members 
  **Oriol Capdevila**
-* Responsability 
+* General analysis/UI
 * [OriolCS2](https://github.com/OriolCS2)
 
  **Pablo Galve** 
-* Responsability 
+* Art
 * [pablogalve](https://github.com/pablogalve)
 
  **Silvino Medina**
-* Responsability
+* Design
 * [silvino00](https://github.com/silvino00)
 
  **Marc Pagès**
-* Responsability
+* Audio
 * [marcpages2020](https://github.com/marcpages2020)
 
 ## Team Photo
