@@ -23,7 +23,7 @@
 
 # Mood Analysis and Concept Art
 
-Samurai Shodown is a pixel art game, being the main character (Haohmaru) a strong samurai. Its artistic appearance reflects the end of the 19th century, the time of samurais. This can be seen in the dress of the characters and their weapons, as they use mainly melee weapons. 
+Samurai Shodown is a fight game , being the main character (Haohmaru) a strong samurai. Its artistic appearance reflects the end of the 19th century, the time of samurais. This can be seen in the dress of the characters and their weapons, as they use mainly melee weapons and even their own hands. However, most of the characters are not samurai, ase they come from other countries rather than Japan. Some of the foreign characters didn't exict at that time or even fictional monsters are part of the game.
 
 In general, the levels are similar to each other, being mostly of them coumposed of colourful scenarios. However, there are also somo levels that pretend to be darker, such as Japan Onigami Isle Genan Shiranui or Japan Kōka Ukyo Tachibana, which can be seen below on this page.
 
@@ -38,7 +38,7 @@ This picture is the cover for the Neo-Geo console. It's the english version. At 
 ## Game Manual
 
 This page shows the basics of the game, such as fundamental controlers and in-game user interface (Score, life metter, remaining time...). 
-Throughout the manual we can see artwork about the characters. On the first page we see a cartoon based picture of all the characters. However, on the next pictures we see one character per page, being all of them the same models used for the game. 
+Throughout the manual we can see artwork about the characters. On the first page there is a cartoon based picture of all the characters. However, on the next pictures we see one character per page, being all of them the same models used for the game. 
 
 ![03](https://user-images.githubusercontent.com/30580652/53980893-c234cb00-4111-11e9-9b34-16a3d15f0c29.PNG)
 ![05](https://user-images.githubusercontent.com/30580652/53980925-d7a9f500-4111-11e9-981c-ab62ac641527.PNG)
