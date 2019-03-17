@@ -84,11 +84,11 @@ Then, the battle starts normally.
 
 ![](https://github.com/marcpages2020/Samurai-Shodown/raw/master/Assets/Images/Wiki/Audio/samsho027.png)
 
-But, if you win one round, an earthquake appears and Amakusa is being transformed.
+But, if you win one round, an earthquake appears and Amakusa transforms himself.
 
 ![](https://github.com/marcpages2020/Samurai-Shodown/raw/master/Assets/Images/Wiki/Audio/samsho028.png)
 
-When the earthquake has finished, the stage has been destroied.
+When the earthquake has finished, the stage has been destroyed.
 
 ![](https://github.com/marcpages2020/Samurai-Shodown/raw/master/Assets/Images/Wiki/Audio/samsho029.png)
 
