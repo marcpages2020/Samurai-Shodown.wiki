@@ -114,7 +114,7 @@ Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets
 
 ## San Francisco Galford D. Weller
 
-INFO
+This stage takes place in the Port of San Francisco during the sunset. The dock is made of wood and on it there are 3 breakable barrels. Also, there is a group of spectators watching the fight that could be the tripulation of the two big boats. This stage is wehre Galford fights.  
 
 Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/San%20Francisco%20Galford%20D.%20Weller) to see this stage.
 
