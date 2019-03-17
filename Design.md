@@ -19,6 +19,7 @@
    * [Jubei Yagyu](#jubei-yagyu)
    * [Genan Shiranui](#genan-shiranui)
    * [Shiro Tokisada Amakusa](#shiro-tokisada-amakusa)
+* [Collision Layout](#collision-layout)
 3. [Gameplay](#gameplay)
 * [Controls](#controls)
    * [Movement](#movement)
@@ -175,6 +176,11 @@ Although Amakusa is known for being the final boss of the game, he is also playa
 Amakusa's main item is a levitating gem able to hit his opponents from nearly any distance. Apart from that, he also has the ability to hit with his hands that are also very powerfull.
 
 ![amakusa](https://user-images.githubusercontent.com/47534017/53681492-974e0f80-3cea-11e9-8750-f387282eaf3e.png)
+
+## Collision Layout
+First of all, it is necessary to know that a collision is the computational problem of detecting the intersection of two or more objects, so we can consider that hardly all the games have a collision layout and Samurai Shodown is not an exception.
+In this game the collision layout is based in hitboxes, which are rectangular areas that define the width and height of each character, and more concretly each one has one hitbox for the area of the body that the opponent can hit and another for the area that can hurt the opponent. The image below is a very good example:
+
 
 # Gameplay
 The aim of the player in Samurai Shodown is to win two rounds out of a maximum of three to win the game. The game can be played in two modes, solo and multiplayer. In solo mode the player must choose a character and win duels against the other characters of the game untill having defeated them all. In multiplayer mode both players must choose a character and fight in a duel one against the other. 
