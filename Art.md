@@ -16,7 +16,6 @@
     * [San Francisco Galford D. Weller](#San-Francisco-Galford-D-Weller)
     * [Shiro Tokisada Amakusa 1](#Shiro-Tokisada-Amakusa-1)
     * [Shiro Tokisada Amakusa 2](#Shiro-Tokisada-Amakusa-2)
-    * [Shiro Tokisada Amakusa End](#Shiro-Tokisada-Amakusa-End)
     * [South America Green Hell Tam Tam](#South-America-Green-Hell-Tam-Tam)
     * [Texas Earthquake](#Texas-Earthquake)
 
@@ -122,7 +121,7 @@ Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets
 
 ## Shiro Tokisada Amakusa 1
 
-This stage is divided is som parts, before and after Amakusa lose a round.  It takes place in a courtyard in which in the center of the floor there is a red symbol, also in the middle of the stage there is a big stone with numerous engraved symbols and protected by many Shide.
+This stage is divided is two parts, before and after Amakusa lose a round.  It takes place in a courtyard in which in the center of the floor there is a red symbol, also in the middle of the stage there is a big stone with numerous engraved symbols and protected by many Shide.
 
 Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/Shiro%20Tokisada%20Amakusa%20Stage%201) to see this stage.
 
@@ -135,14 +134,6 @@ This stage is the second part (when Amakusa has lost one round). The big stone h
 Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/Shiro%20Tokisada%20Amakusa%20Stage%202) to see this stage.
 
 ![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-Shiro-Tokisada-Amakusa-Stage-2-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
-
-## Shiro Tokisada Amakusa End
-
-INFO
-
-Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/Shiro%20Tokisada%20Amakusa%20Stage%20End) to see this stage.
-
-![](https://www.emugifs.net/wp-content/uploads/2019/02/Samurai-Shodown-Animated-GIF-Shiro-Tokisada-Amakusa-Stage-3-Background-Sprites-Wallpaper-SNK-Neo-Geo-1993.gif)
 
 ## South America Green Hell Tam Tam
 
