@@ -19,6 +19,7 @@
    * [Jubei Yagyu](#jubei-yagyu)
    * [Genan Shiranui](#genan-shiranui)
    * [Shiro Tokisada Amakusa](#shiro-tokisada-amakusa)
+* [Endings](#endings)
 * [Collision Layout](#collision-layout)
 3. [Gameplay](#gameplay)
 * [Controls](#controls)
@@ -176,6 +177,47 @@ Although Amakusa is known for being the final boss of the game, he is also playa
 Amakusa's main item is a levitating gem able to hit his opponents from nearly any distance. Apart from that, he also has the ability to hit with his hands that are also very powerfull.
 
 ![amakusa](https://user-images.githubusercontent.com/47534017/53681492-974e0f80-3cea-11e9-8750-f387282eaf3e.png)
+## Endings
+Although when you play with absolutely all the characters and you then play with the final boss (Amakusa) it seems the game has finished, every character has its own story ending. So, we are going to explain all of them bellow.
+
+### Charlotte
+Charlotte stands in front of the rock. "Far East tour... what a let down!" A carrier pigeon flies in. "Pierre? What's this?" Charlotte reads the note.  "Well, uh... A revolution! I will lead the proles." Cut to the palace area where an aristocrat is battling with three peasants with rakes and hoes.  He says, "Desist all!!  Go back to your huts." Charlotte rushes in very fast and mows down the noble ("SPLASH FOUNT!" ch-ch-ch-ch-ching! and the noble flies back).  She says, "We 
+face the enemy.  Forward." The peasants cheer and follow her.
+
+### Earthquake
+Earthquake stands victorious, and looks around himself, saying: "Now this is a treasure!" Three little Earthquake-ninja wannabes (ie three fat, smaller, bald white guys, dressed like EQ!) teleport in, kneeling behind EQ.  EQ says, "Well?  What are you waiting for?" The "ninjas" disappear and proceed to zap in and out, building up a pile of loot behind EQ. After a few seconds, they all reappear behind EQ and say, "We got it all boss". EQ says something like "Let's go, rogues." They may disappear I'm not sure. 
+
+### Galford
+Flash to Amakusa's stage with galford in a pose without his sword. "Whew that was a tough battle."  Amakusa's ball floats down. "So this was the source of the madness" Galford does an AB slash and shatters the ball. A light beams down, much like the one Amakusa uses when he dissapears, and another Amakusa, not as dangerous looking, says "Now the spell is broken. Be praised". Then he disappears, as 3 small poppies join Galford and Poppy.  "We're history. Let's go Poppy." as he leaps to the upper left and the dogs follow.
+
+### Genan
+Genan says, "The same path as I, yet not as good."  (Gen-An and Amakusa are both sorcerors) A skinny, greenish woman walks in on the left.  He sees her and says, "Azami!  The path of a sorceror is not for woman. Scram!"  She cries out, "Gen-An!"  He turns his back on her and cries a little, then leaps off. Cut to the cave area where we see him and Mai Shiranui.  He says, "You'll get no favors from me." She replies, "Stop whining and attack!" Gen-An executes a Butcher Thrust, but is 
+stopped by Mai's flame fandango technique.  Gen-An cries out and falls to the ground.  His last word is, "A... Azami".  The screen darkens and it says, "1858 - Gen-An Shiranui dies".
+
+### Hanzo Hattori
+Hanzo stands before the stone. "Oh no, my Amakusa.  Stolen from me by death. My son... life means nothing to me now. Poor soul. I shall follow you to death." He readies his sword for seppuku (ritual suicide). Suddenly, about 5 ninjas appear around him.  One of them speaks, "Wait! We need you to teach us your skills." Hanzo contemplates, "Hmmm."  The other guy speaks again, "Do not take this offer lightly."  "Very well." Cut to a small room with a student on the left and a straw target on the right.  Hanzo is by the student and says, "Act like a volcano and blow."  The student executes a Bakuen-Ryu and immolates the target. The student says, "yeah!" and raises his fist in the air. Hanzo gives a nod of approval.
+
+### Haohmaru
+After defeating Amakusa, Haohmaru purifies his sword (drinks sake and spits it on his sword). "You should have practiced more, arrogant fool." Then, his girlfriend comes in from the right. "Oshizu." "Haohmaru." He turns toward the screen and says, "I am a samurai, a rebel guy. We must part."  She says, "Haohmaru" again.  He turns his back on her and says, "Be brave, Oshizu."  Then he jumps off to the left. Cut to Gairyu Isle.  Haohmaru faces Mai Shiranui on the right. He says, "You'll get no favors from me." She replies, "Stop whining and attack."  Haohmaru leaps at her, and the screen freezes as he executes an aerial slash and Mai executes her flame fandango.
+
+### Jubei Yagyu
+Jubei sheathes his weapons. "Unh. I thought I had found a worthy opponent." The guy who kept running in the background delivering food, money and bombs appears. Jubei asks, "You are?" The guy says, "Pardon sire.  My sister was abducted by Amakusa."  His sister, in a red kimono, comes in from the right. "I brought you this."  The man hands Jubei a letter and says, "A thousand pardons. I know I got in your way before. Please forgive me." The letter says  "Rui Shosetsi terrorizes Roshiki Castle." He looks up, laughs, and says, "My legend begins a new chapter!" He then puts on a big round straw hat and as he crouches to run off, the screen blacks out...
+
+### Kyoshiro Senryo
+Kyoshiro says, "Having been trounced, you realize the sublimity of Kabuki." He looks at the background. "Hey, what a great place. Why, of course..." Cut to a big curtain on the screen. "Lords, Ladies, come hither." It opens up, revealing the musicians from Tokyo sitting around Amakusa's area and a big audience at the bottom of the screen. Kyoshiro comes out and starts dancing and whipping his hair around.
+
+### Nakoruru
+It shows Nakoruru with the hawk on her shoulder.. it is panting like crazy, and she says, "Thou foul despoiler of nature.  Thou just desserts." A ton of animals come in, including bunnies and even a poppy or two. She says, "That done, I return to fair Kamui Koran (not too shure on the last word)". Cut to Nakoruru's stage. Nakoruru's dressed in a full robe and
+is walking towards the old men.  She jumps in the air before she gets to the men, lifting the dress and showing her rather skinny legs. 
+
+### Tam tam
+Tam Tam says, "The Pherenx stone!  At last I have recovered it." Tam Tam holds Amakusa's sphere and teleports back to South America. "Quetzalcoatl, restore light to out land once again. The sphere moves throughout huts of various people, healing the sick and invigorating the old. "Oh, well. Now that things are back to normal, I guess I can get rid of this."  Tam Tam throws off his mask.  The mask flies off, but it is at such an angle that you still can't see his face.
+
+### Ukyo Tachibana
+Ukyo looks at the screen with a big grin on his face. The women that have been following him everywhere enter stage left.  They call out, "Sir Ukyo!  What a hunk!" He turns away and walks to the right side where a woman in a red kimono is staring at him (it's his girlfriend Kei Odagiri). She says, "What?  What are you doing here?" Ukyo turns to her and says, "To present you with these." He pulls out some long-stemmed flowers and tosses them at her. As they fly towards her, he draws out his sword, twirls it, and trims the stems. The flowers land neatly around her head.
+
+### Wan-Fu
+Wan-fu folds his arms in disgust and says, "No worthy adversary was to be found in Japan."  He pauses, then continues, "...no warriors, only sushi."  Cut to his palace - a Chinese soldier carrying a spear runs in, kneels and says, "Lord Wan Fu!  The enemy is attacking and have breached our front!"  Another comes in, kneels, and says, "Sire! The enemy has reached Jyu-ri and is approaching!"   Wan Fu nods and says "Very well.  I shall enter the fray myself."  Picking up his sword, he runs off saying, "Come fools, feel my wrath!"  The screen dims, and it shows, "The fight was over. Few people remember Wan Fu now." 
 
 ## Collision Layout
 First of all, it is necessary to know that a collision is the computational problem of detecting the intersection of two or more objects, so we can consider that hardly all the games have a collision layout and Samurai Shodown is not an exception.
