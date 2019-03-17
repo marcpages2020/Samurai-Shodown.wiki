@@ -94,6 +94,8 @@ Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets
 
 ## Earthquake
 
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Characters/Earthquake) to see Earthquake sprites.
+
 ## Hanzo Hattori
 
 Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Characters/Hanzo%20Hattori) to see Hanzo Hattori sprites.
