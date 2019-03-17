@@ -122,7 +122,7 @@ Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets
 
 ## Shiro Tokisada Amakusa 1
 
-INFO
+This stage is divided is som parts, before and after Amakusa lose a round.  It takes place in a courtyard in which in the center of the floor there is a red symbol, also in the middle of the stage there is a big stone with numerous engraved symbols and protected by many Shide.
 
 Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/Shiro%20Tokisada%20Amakusa%20Stage%201) to see this stage.
 
@@ -130,7 +130,7 @@ Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets
 
 ## Shiro Tokisada Amakusa 2
 
-INFO
+This stage is the second part (when Amakusa has lost one round). The big stone has been broken by an earthquake and the demon Ambrosia is emerging. All the buildings has been destroied and the sky shows waves that change the color.
 
 Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/Shiro%20Tokisada%20Amakusa%20Stage%202) to see this stage.
 
