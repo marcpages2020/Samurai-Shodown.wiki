@@ -36,6 +36,11 @@ The objective of the game is to beat your enemy before the time is over, in the 
 
 ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Home/20190311_122730.jpg)
 
+### References
+https://snk.fandom.com/wiki/Samurai_Shodown
+https://www.mikesarcade.com/cgi-bin/spies.cgi?action=url&type=info&page=samurai.tx
+http://samurai.mania.cx/ss/kihon/p_hanzo.html
+
 ## Main Wiki Index
 
 1. [General Analysis](https://github.com/marcpages2020/Samurai-Shodown/wiki/General-Analysis)
