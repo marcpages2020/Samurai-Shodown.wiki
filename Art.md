@@ -82,11 +82,15 @@ Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets
 
 ## Charlotte
 
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Characters/Charlotte) to see Charlotte sprites
+
 ## Galford
 
 Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Characters/Galford) to see Galford sprites.
 
 ## Kyoshiro Senryo
+
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Characters/Kyoshiro%20Senryo) to see Kyoshiro Senryo sprites.
 
 ## Earthquake
 
