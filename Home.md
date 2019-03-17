@@ -38,7 +38,9 @@ The objective of the game is to beat your enemy before the time is over, in the 
 
 ### References
 https://snk.fandom.com/wiki/Samurai_Shodown
+
 https://www.mikesarcade.com/cgi-bin/spies.cgi?action=url&type=info&page=samurai.tx
+
 http://samurai.mania.cx/ss/kihon/p_hanzo.html
 
 ## Main Wiki Index
