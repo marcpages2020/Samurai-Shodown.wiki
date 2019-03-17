@@ -154,7 +154,7 @@ Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets
 
 ## Texas Earthquake
 
-INFO
+This stage is located in texas in which its background is amoung the mountains that try to resemble a Grand Canyon. The ground is cracked and dry. Two tumbleweeds appear rolling through the stage from right to left. Earthquake is the character that fights here.
 
 Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/Texas%20Earthquake) to see this stage.
 
