@@ -177,6 +177,7 @@ Although Amakusa is known for being the final boss of the game, he is also playa
 Amakusa's main item is a levitating gem able to hit his opponents from nearly any distance. Apart from that, he also has the ability to hit with his hands that are also very powerfull.
 
 ![amakusa](https://user-images.githubusercontent.com/47534017/53681492-974e0f80-3cea-11e9-8750-f387282eaf3e.png)
+
 ## Endings
 Although when you play with absolutely all the characters and you then play with the final boss (Amakusa) it seems the game has finished, every character has its own story ending. So, we are going to explain all of them bellow.
 
