@@ -50,7 +50,7 @@ Throughout the manual we can see artwork about the characters. On the first page
 
 ## China Seian Wan-Fu
 
-INFO
+This stage is inside a Chinese place of the Dynasties era open to the outside. While fighting, a strong storm is striking the town. In the center of the stage there is a big jade vessel with a small gorilla statue at the top. This stage is where Wan-Fu fights. 
 
 Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Maps/China%20Seian%20Wan-Fu) to see this stage.
 
