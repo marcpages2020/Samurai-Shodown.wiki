@@ -181,6 +181,48 @@ Amakusa's main item is a levitating gem able to hit his opponents from nearly an
 First of all, it is necessary to know that a collision is the computational problem of detecting the intersection of two or more objects, so we can consider that hardly all the games have a collision layout and Samurai Shodown is not an exception.
 In this game the collision layout is based in hitboxes, which are rectangular areas that define the width and height of each character, and more concretly each one has one hitbox for the area of the body that the opponent can hit and another for the area that can hurt the opponent. The image below is a very good example:
 
+![Captura](https://user-images.githubusercontent.com/47743896/54490634-ba1a1f80-48b7-11e9-96fb-cc1a75751a6f.PNG)
+
+So, bellow we are going to add some of the characters hitboxes, because depending on the attack that the character is doing the size of the hitbox can change:
+
+| CHARACTER NAME| TYPE OF MOVEMENT| HITBOX IMAGE|
+| -----| -----| -----|
+| Genan Shiranui| Light slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Genan%201.PNG)|
+| Genan Shiranui| Medium slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Genan%202.PNG)|
+| Genan Shiranui| Hard slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Genan%203.PNG)|
+| Galford| Light slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Galford%201.PNG)|
+| Galford| Medium slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Galford%201.PNG)|
+| Galford| Hard slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Galford%203.PNG)|
+| Haohmaru| Light slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Haohmaru%201.PNG)|
+| Haohmaru| Medium slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Haohmaru%202.PNG)|
+| Haohmaru| Hard slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Haohmaru%203.PNG)|
+| Ukyo Tachibana| Light slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Ukyo%201.PNG)|
+| Ukyo Tachibana| Medium slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Ukyo%202.PNG)|
+| Ukyo Tachibana| Hard slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Ukyo%203.PNG)|
+| Charlotte| Light slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Charlotte%201.PNG)|
+| Charlotte| Medium slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Charlotte%202.PNG)|
+| Charlotte| Hard slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Charlotte%203.PNG)|
+| Tam Tam| Light slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Tam%20tam%201.PNG)|
+| Tam Tam| Medium slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Tam%20tam%202.PNG)|
+| Tam Tam| Hard slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Tam%20tam%203.PNG)|
+| Earthquake| Light slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Earthquake%201.PNG)|
+| Earthquake| Medium slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Earthquake%201.PNG)|
+| Earthquake| Hard slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Earthquake%202.PNG)|
+| Nakoruru| Light slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Nokoruru%201.PNG)|
+| Nakoruru| Medium slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Nokoruru%202.PNG)|
+| Nokoruru| Hard slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Nokoruru%203.PNG)|
+| Wan-Fu| Light slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Wan%20Fu%201.PNG)|
+| Wan-Fu| Medium slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Wan%20fu%202.PNG)|
+| Wan-Fu| Hard slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Wan%20fu%203.PNG)|
+| Jubei Yagyu| Light slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Jubei%201.PNG)|
+| Jubei Yagyu| Medium slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Jubei%202.PNG)|
+| Jubei Yagyu| Hard slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Jubei%203.PNG)|
+| Hanzo Hattori| Light slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Hanzo%201.PNG)|
+| Hanzo Hattori| Medium slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Hanzo%202.PNG)|
+| Hanzo Hattori| Hard slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Hanzo%203.PNG)|
+| Kyoshiro Senryo| Light slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Kyoshiro%201.PNG)|
+| Kyoshiro Senryo| Medium slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Kyoshiro%202.PNG)|
+| Kyoshiro Senryo| Hard slash| ![](https://github.com/marcpages2020/Samurai-Shodown/blob/master/Assets/Images/Wiki/Design/Kyoshiro%203.PNG)|
 
 # Gameplay
 The aim of the player in Samurai Shodown is to win two rounds out of a maximum of three to win the game. The game can be played in two modes, solo and multiplayer. In solo mode the player must choose a character and win duels against the other characters of the game untill having defeated them all. In multiplayer mode both players must choose a character and fight in a duel one against the other. 
@@ -239,12 +281,6 @@ Apart from the normal moves that all the characters can do, each of them have it
 | Kyoshiro Senryo| Kabuki crunch dance| ![captura 29](https://user-images.githubusercontent.com/47743896/53979619-a2e86e80-410e-11e9-8098-5c693fc05e00.PNG)| It consists on starting to spin on its axis and trying to hit the rival while he is spinning.|
 | Kyoshiro Senryo| Twirling flame| ![captura 30](https://user-images.githubusercontent.com/47743896/53979661-babff280-410e-11e9-906a-413d2c87180f.PNG)| Twirling flame consists on throwing a fire by his mouth and trying to hurt the opponent.|
  
-
-
-
- 
-
-
 
 ### Rules
 
