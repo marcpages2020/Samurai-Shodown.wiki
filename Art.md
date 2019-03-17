@@ -60,6 +60,32 @@ Throughout the manual we can see artwork about the characters. On the first page
 
 # Characters Sprites
 
+## Haohmaru
+
+## Nakoruru
+
+## Ukyo Tachibana
+
+## Wan-fu
+
+## Tam Tam
+
+## Charlotte
+
+## Galford
+
+## Kyoshiro Senryo
+
+## Earthquake
+
+## Hanzo Hattori
+
+## Jubei Yagyu
+
+## Genan Shiranui
+
+## Shiro Tokisada Amakusa
+
 # Level Art
 
 ## China Seian Wan-Fu
