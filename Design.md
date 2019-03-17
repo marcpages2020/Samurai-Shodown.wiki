@@ -218,20 +218,20 @@ Apart from the normal moves that all the characters can do, each of them have it
 | Earthquake| Fat hound| ![captura 14](https://user-images.githubusercontent.com/47743896/53978080-aaa61400-410a-11e9-8734-111ae2a808e2.PNG)| Starts jumping with his ass and while doing this he can hurt the opponent.|
 | Earthquake| Fat Chainsaw| ![captura 15](https://user-images.githubusercontent.com/47743896/53978194-ec36bf00-410a-11e9-947c-3824e84ecd52.PNG)| He starts to spin forward very fast and like this he can hit the opponent.|
 | Earthquake| Triangle jump| ![captura 16](https://user-images.githubusercontent.com/47743896/53978235-040e4300-410b-11e9-87ff-115484932036.PNG)| If he is near a side of the screen, you jump to this side and you press the joystick button to the other side he bounces on this side of the screen as if it was a wall.|
-| Nakoruru| Annu matsube| ![captura 17](https://user-images.githubusercontent.com/47743896/53978388-5c454500-410b-11e9-96f5-e9292949e802.PNG)| |
-| Nakoruru| Lela matsube| ![captura 18](https://user-images.githubusercontent.com/47743896/53978423-75e68c80-410b-11e9-8daf-bf35c1889e4c.PNG)| information|
+| Nakoruru| Annu matsube| ![captura 17](https://user-images.githubusercontent.com/47743896/53978388-5c454500-410b-11e9-96f5-e9292949e802.PNG)| Annu matsube is an attack that consists on doing a very quik forward dash in order to hit the opponent.|
+| Nakoruru| Lela matsube| ![captura 18](https://user-images.githubusercontent.com/47743896/53978423-75e68c80-410b-11e9-8daf-bf35c1889e4c.PNG)| Lela matsube is the same as Annu matsube but instead of doing it close to the groung doing it while jumping.|
 | Nokoruru| Amube yatoro| ![captura 19](https://user-images.githubusercontent.com/47743896/53978473-97e00f00-410b-11e9-9d95-35adc06cc0a1.PNG)| With this attack, Nokoruru is helped by her bird, because it throws a fire ball to the opponent.|
 | Wan-Fu| Coufucious thunder bomb| ![captura 20](https://user-images.githubusercontent.com/47743896/53979027-ef32af00-410c-11e9-9ae5-619c2b2a69ce.PNG)| While he is jumping backwards he throws a fire ball to the opponent.|
-| Wan-Fu| Confucious Whirlwing| ![captura 21](https://user-images.githubusercontent.com/47743896/53979076-14272200-410d-11e9-9355-b9817606283e.PNG)| |
-| Jubei Yagyu| Tsunami sabre| ![captura 22](https://user-images.githubusercontent.com/47743896/53979183-60726200-410d-11e9-9d4b-8b2d1d34e988.PNG)| information|
-| Jubei Yagyu| Geyser thrust| ![captura 23](https://user-images.githubusercontent.com/47743896/53979229-85ff6b80-410d-11e9-8071-46eefc91a137.PNG)| information|
-| Jubei Yagyu| Sabre thrash| ![captura 24](https://user-images.githubusercontent.com/47743896/53979268-9fa0b300-410d-11e9-9cfa-99ce66c1b669.PNG)| information|
+| Wan-Fu| Confucious Whirlwing| ![captura 21](https://user-images.githubusercontent.com/47743896/53979076-14272200-410d-11e9-9355-b9817606283e.PNG)| This special attack consists on jumping very high and catching momentum for then hitting the opponent.|
+| Jubei Yagyu| Tsunami sabre| ![captura 22](https://user-images.githubusercontent.com/47743896/53979183-60726200-410d-11e9-9d4b-8b2d1d34e988.PNG)| The aim of this attack is to create a kind of sunami with the sword and at the same time that he is jumping, with this "tsunami" he can hurt a lot the enemie.|
+| Jubei Yagyu| Geyser thrust| ![captura 23](https://user-images.githubusercontent.com/47743896/53979229-85ff6b80-410d-11e9-8071-46eefc91a137.PNG)| With this attack he can throw a kind of wave that goes through the ground and can hurt the opponent.|
+| Jubei Yagyu| Sabre thrash| ![captura 24](https://user-images.githubusercontent.com/47743896/53979268-9fa0b300-410d-11e9-9cfa-99ce66c1b669.PNG)| Consists on doing a lot of slashes in a very short period of time.|
 | Hanzo Hattori| Flying spikeball| ![captura 25](https://user-images.githubusercontent.com/47743896/53979382-f0b0a700-410d-11e9-976e-f247ced2ed65.PNG)| As the name itself indicates Hanzo throws a spikeball to the opponent.|
 | Hanzo Hattori| Ninja teleportation jig| ![captura 26](https://user-images.githubusercontent.com/47743896/53979413-13db5680-410e-11e9-8098-01e060b64c0b.PNG)| Consists on teleporting to another side of the stage.|
 | Hanzo Hattori| Shrike dash| ![captura 27](https://user-images.githubusercontent.com/47743896/53979451-2eadcb00-410e-11e9-8631-6175ac64c1bd.PNG)| This attack consists on catching the opponent, jumping with him and while they are going down, spin and hit the opponent against the floor.|
 | Kyoshiro Senryo| Jumping lion| ![captura 28](https://user-images.githubusercontent.com/47743896/53979569-84827300-410e-11e9-9ac0-a81787953df6.PNG)| Consists on jumping with the help of his weapon as if it was a pole.|
-| Kyoshiro Senryo| Kabuki crunch dance| ![captura 29](https://user-images.githubusercontent.com/47743896/53979619-a2e86e80-410e-11e9-8098-5c693fc05e00.PNG)| |
-| Kyoshiro Senryo| Twirling flame| ![captura 30](https://user-images.githubusercontent.com/47743896/53979661-babff280-410e-11e9-906a-413d2c87180f.PNG)| information|
+| Kyoshiro Senryo| Kabuki crunch dance| ![captura 29](https://user-images.githubusercontent.com/47743896/53979619-a2e86e80-410e-11e9-8098-5c693fc05e00.PNG)| It consists on starting to spin on its axis and trying to hit the rival while he is spinning.|
+| Kyoshiro Senryo| Twirling flame| ![captura 30](https://user-images.githubusercontent.com/47743896/53979661-babff280-410e-11e9-906a-413d2c87180f.PNG)| Twirling flame consists on throwing a fire by his mouth and trying to hurt the opponent.|
  
 
 
