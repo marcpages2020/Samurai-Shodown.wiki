@@ -3,7 +3,20 @@
 1. [Mood Analysis and Concept Art](#mood-analysis-and-concept-art)
     * [Covers](#covers)
     * [Game Manual](#game-manual)
-2. [Sprites](#sprites)
+2. [Characters sprites](#characters-sprites)
+   * [Haohmaru](#haohmaru)
+   * [Nakoruru](#nakoruru)
+   * [Ukyo Tachibana](#ukyo-tachibana)
+   * [Wan-fu](#wan-fu)
+   * [Tam Tam](#tam-tam)
+   * [Charlotte](#charlotte)
+   * [Galford](#galford)
+   * [Kyoshiro Senryo](#kyoshiro-senryo)
+   * [Earthquake](#Earthquake)
+   * [Hanzo Hattori](#hanzo-hattori)
+   * [Jubei Yagyu](#jubei-yagyu)
+   * [Genan Shiranui](#genan-shiranui)
+   * [Shiro Tokisada Amakusa](#shiro-tokisada-amakusa)
 3. [Level Art](#level-art)
     * [China Seian Wan-Fu](#china-seian-wan-fu)
     * [France Paris Charlotte Christine de Colde](#France-Paris-Charlotte-Christine-de-Colde)
@@ -44,6 +57,8 @@ Throughout the manual we can see artwork about the characters. On the first page
 ![08](https://user-images.githubusercontent.com/30580652/53981144-47b87b00-4112-11e9-966d-ede0032af73b.PNG)
 ![09](https://user-images.githubusercontent.com/30580652/53981228-6a4a9400-4112-11e9-9811-00e70ab50804.PNG)
 ![10](https://user-images.githubusercontent.com/30580652/53981230-6a4a9400-4112-11e9-873a-a20f0a41dc72.PNG)
+
+# Characters Sprites
 
 # Level Art
 
