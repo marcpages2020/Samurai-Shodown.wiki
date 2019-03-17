@@ -66,15 +66,25 @@ Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets
 
 ## Nakoruru
 
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Characters/Nakoruru) to see Nakoruru sprites.
+
 ## Ukyo Tachibana
+
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Characters/Ukyo%20Tachibana) to see Ukyo Tachibana sprites.
 
 ## Wan-fu
 
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Characters/Wan-fu) to see Wan-fu sprites.
+
 ## Tam Tam
+
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Characters/Tam%20Tam) to see Tam Tam sprites.
 
 ## Charlotte
 
 ## Galford
+
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Characters/Galford) to see Galford sprites.
 
 ## Kyoshiro Senryo
 
@@ -82,11 +92,19 @@ Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets
 
 ## Hanzo Hattori
 
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Characters/Hanzo%20Hattori) to see Hanzo Hattori sprites.
+
 ## Jubei Yagyu
+
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Characters/Jubei%20Yagyu) to see Jubei Yagyu sprites.
 
 ## Genan Shiranui
 
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Characters/Genan%20Shiranui) to see Genan Shiranui sprites.
+
 ## Shiro Tokisada Amakusa
+
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/Characters/Shiro%20Tokisada%20Amakusa) to see Shiro Tokisada Amakus sprites.
 
 # Level Art
 
