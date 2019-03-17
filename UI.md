@@ -127,4 +127,5 @@ This is what we can see while fighting:
 # UI Sprites
 
 Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/UI/Intro) to see UI intro sprites.
+
 Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/UI/In-Game) to see UI Sprites in-game.
