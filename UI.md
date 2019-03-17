@@ -6,6 +6,7 @@
    * [Character Selection](#character-selection)
    * [In-Game](#in-game)
 2. [HUD Analysis](#hud-analysis)
+3. [UI Sprites](#ui-sprites)
 
 # Workflow
 
@@ -93,6 +94,6 @@ This is what we can see while fighting:
 * Yellow Rectangle: It represents the total credits that the player has. When they arribe to 0, he cannot continue playing.
 * Brown Rectangle: This indicates the number of rounds that each player has won. In this example, the left player hasn't won any round, whereas the right player has won one round.
 
+# UI Sprites
 
-
-
+Click [here](https://github.com/marcpages2020/Samurai-Shodown/tree/master/Assets/Sprites/UI/In-Game) to see UI Sprites in-game.
